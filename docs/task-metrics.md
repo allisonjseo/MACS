@@ -116,3 +116,6 @@ separate, explicitly configured change.
 
 Tests cover the conditional denominator, ties and zero-calorie meals, undefined
 conditional means, one-sided Gaussian quantiles, dominance, and population checks.
+
+For the cleaned test population, validation-NLL-selected sweep winners, and a
+matched cached Luna comparison, see [recipe-disjoint task comparisons](recipe-disjoint-plots.md).
