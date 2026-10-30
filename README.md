@@ -5,6 +5,11 @@ fat (g) from one RGB food photograph. Nutrition5k remains the default benchmark;
 other datasets plug into the same runner through a common manifest or the
 `import-csv` command. See [dataset recommendations and the import interface](docs/datasets.md)
 for SNAPMe, SimpleFood45, MetaFood3D, label requirements, and example commands.
+Before evaluating a new population, inspect it in the [shared dataset review viewer](docs/image-browser.md):
+`.venv/bin/python image_browser.py --host 127.0.0.1 --port 8000`
+The viewer includes source labels,
+retained/excluded samples, integrity checks, and separate human review notes.
+
 Dependencies are managed by
 [`uv`](https://docs.astral.sh/uv/), with exact versions in `uv.lock` and Python
 3.13 selected by `.python-version` (Python 3.12+ supported). Pydantic validates

@@ -1,0 +1,44 @@
+# Paths are relative to the repository root. The viewer never launches inference.
+review_file = "runs/dataset-review/reviews.json"
+
+[[datasets]]
+id = "nutrition5k"
+name = "Nutrition5k · recipe-disjoint"
+manifest = "data/nutrition5k-test-recipe-disjoint/manifest.json"
+parent_manifest = "data/nutrition5k-test-full/manifest.json"
+kind = "nutrition5k"
+source_dir = "data/nutrition5k"
+filter_report = "data/nutrition5k-test-recipe-disjoint/filter_report.json"
+label_scope = "Weighed ingredients and nutrient-table totals. Exact ingredient-set matches with official training are excluded; partial overlap remains possible."
+
+[[datasets]]
+id = "simplefood45"
+name = "SimpleFood45"
+manifest = "data/simplefood45-eval/manifest.json"
+kind = "simplefood45"
+source_dir = "data/simplefood45"
+native_labels = "data/simplefood45/ordered_dataset/labels.csv"
+provenance = "data/simplefood45/input-provenance.json"
+label_scope = "Measured weight and database-derived energy for individual foods. Macro labels are unavailable. Repeated views share inferred annotation groups."
+
+[[datasets]]
+id = "snapme"
+name = "SNAPMe"
+manifest = "data/snapme-eval-before/manifest.json"
+kind = "snapme"
+source_dir = "data/snapme"
+native_labels = "data/snapme/archive-master_SNAPME_linkfile.csv"
+provenance = "data/snapme/input-provenance.json"
+label_scope = "ASA24 reported intake linked to before-meal photographs. Intake can differ from food visible or served; these are not independently weighed plate labels."
+
+[[datasets]]
+id = "nutritionverse"
+name = "NutritionVerse-Real"
+manifest = "data/nutritionverse-real-eval-one-view/manifest.json"
+parent_manifest = "data/nutritionverse-real-review-all/manifest.json"
+kind = "nutritionverse"
+source_dir = "data/nutritionverse-real"
+native_labels = "data/nutritionverse-real/raw/nutritionverse_dish_metadata3.csv"
+provenance = "data/nutritionverse-real/input-provenance.json"
+audit = "data/nutritionverse-real/ingredient-alignment-audit.json"
+label_scope = "Source dish totals from ingredient weights and nutrient tables. One predetermined view per dish is in the evaluation; alternate views and source annotation conflicts are available for review. Portion weights need visual verification."
