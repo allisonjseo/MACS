@@ -83,3 +83,38 @@ An aggregate CSV containing only `model`, `quantile`, `p_under`, and
 curves with the matched Luna results as if they shared one evaluation population.
 Keep full curves when combining compatible sources and recompute their pooled
 Pareto frontier; previously computed frontiers can change when models are added.
+
+## Combined nine-model comparison
+
+The friend's `per-image-calorie-gaussians.csv` now supplies means and standard
+deviations for ResNet/Swin/DINO + CLIPSeg and SIFT. The importer verifies all 253
+IDs and calorie labels against our cleaned manifest, then reproduces all four
+original aggregate curves using those sigmas as standard deviations. Only after
+these checks does it subset every model to the same 96 cached Luna images.
+
+```sh
+.venv/bin/python plot_combined_tradeoff.py \
+  --baselines runs/imported/segmentation-253/per-image-calorie-gaussians.csv \
+  --aggregate runs/imported/segmentation-253/plot-data.csv \
+  --source runs/babel/recipe-disjoint-luna-shared96 \
+  --output runs/babel/combined-tradeoff-shared96
+```
+
+The plot pairs backbone colors, using solid lines for our validation-calorie-NLL
+winners and dashed lines for the untuned CLIPSeg references. The latter used a
+frozen food segmenter with threshold 0.05, excluded 43 train/validation mask
+failures, and selected checkpoints by five-target standardized validation NLL
+(ResNet epoch 5, Swin epoch 8, DINO epoch 15). These different training and
+selection settings mean the curves do not isolate a causal segmentation effect.
+
+Luna uses the Gaussian interval approximation described above; SIFT uncertainty
+is heuristic. The training Gaussian uses the original 2,204-example training
+partition moments. All nine curves share the existing 200 quantiles and zero
+floor. Stars mark nominal q=0.95, which need not yield 95% empirical coverage.
+The pooled sampled frontier is recomputed across all nine curves. No inference,
+refitting, test-driven checkpoint selection, or quantile optimization is run.
+
+Outputs include full-range and low-risk PNG/PDF/SVG plots, the 864 matched
+per-image predictions, all 1,800 sampled operating points, q=0.95 metrics, the
+pooled frontier, and a report recording source hashes, ID list, and validation
+results. The imported source files and generated results remain gitignored.
