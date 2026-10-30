@@ -1,0 +1,22 @@
+population_manifest = "data/nutrition5k-test-recipe-disjoint/manifest.json"
+manifest_sha256 = "930a20f57b9bd7f174467b4717178c095243b9cf62acce97cd659d21830237b4"
+filter_report = "data/nutrition5k-test-recipe-disjoint/filter_report.json"
+baseline = "constant Gaussian using stored training-only calorie mean/population std"
+
+[[models]]
+name = "ResNet-152"
+trial = 3
+training_run = "runs/babel/optuna-pilot/resnet/trial-003"
+prediction_run = "runs/babel/recipe-disjoint-evaluations/resnet"
+
+[[models]]
+name = "Swin V2"
+trial = 3
+training_run = "runs/babel/optuna-pilot/swin/trial-003"
+prediction_run = "runs/babel/recipe-disjoint-evaluations/swin"
+
+[[models]]
+name = "DINOv3"
+trial = 0
+training_run = "runs/babel/optuna-pilot/dino/trial-000"
+prediction_run = "runs/babel/recipe-disjoint-evaluations/dino"
