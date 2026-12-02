@@ -151,6 +151,9 @@ Enter the R2 Access Key ID and Secret Access Key, set the default region to
 `auto`, and leave the output format blank. Keep credentials out of Git and
 share them privately. This key can upload, replace, or delete files in this
 bucket; use a unique run name to avoid overwriting someone else's checkpoint.
+The owner can read the two saved values locally with
+`aws configure get aws_access_key_id --profile mlip-r2` and
+`aws configure get aws_secret_access_key --profile mlip-r2`.
 
 Upload a run directory containing `.pt` checkpoints and `config.json`:
 
@@ -189,9 +192,10 @@ repository's Python dependencies.
 
 The public download base is
 `https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/`.
-The Babel archive uses the `runs/`, `optuna-pilot/`, and
-`optuna-preempted/` paths under that base URL. To upload a checkpoint directly
-from a machine with the `mlip-r2` profile, use:
+The [Babel archive index](https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/index.json)
+lists the initial 196 uploaded objects and their sizes. The archive uses the `runs/`,
+`optuna-pilot/`, and `optuna-preempted/` paths under that base URL. To upload
+a checkpoint directly from a machine with the `mlip-r2` profile, use:
 
 ```sh
 aws --profile mlip-r2 --region auto \
