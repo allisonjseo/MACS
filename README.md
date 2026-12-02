@@ -259,6 +259,8 @@ Generic Food*, CVPR 2021. The Codex adapter follows the
 [official SDK documentation](https://developers.openai.com/codex/sdk/).
 Downloaded data and generated run artifacts are gitignored.
 
+For sharing checkpoints with repo users, see [R2 checkpoint links](deploy/README.md#shared-checkpoint-links).
+
 For matched frozen-head hyperparameter searches with early pruning, see the
 [Optuna pilot protocol](docs/optuna-sweep.md) and
 [sweep configuration](configs/sweep-gaussian.toml).

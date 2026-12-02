@@ -134,6 +134,60 @@ may require a PyTorch/CUDA build with Volta support; verify the chosen environme
 and disclose that environment change before launching. The supplied environment
 uses `uv.lock` and does not load PSC's older PyTorch modules automatically.
 
+## Shared checkpoint links
+
+MLIP checkpoints are stored in the separate `mlip-checkpoints` R2 bucket under
+`babble/`. Downloads work through public links. To let someone upload without
+a Cloudflare account or an R2 key, a maintainer with the local `mlip-r2` AWS
+profile creates a temporary link for one file:
+
+Create the local profile once with an Object Read & Write R2 key scoped to
+`mlip-checkpoints`:
+
+```sh
+aws configure --profile mlip-r2
+```
+
+Enter the R2 Access Key ID and Secret Access Key, set the default region to
+`auto`, and leave the output format blank. Keep credentials out of Git.
+
+Then create a link:
+
+```sh
+uv run --locked python deploy/checkpoint_upload_link.py RUN_NAME best.pt
+```
+
+Send the `Upload URL` to the contributor. They upload the file with:
+
+```sh
+curl --fail --show-error --upload-file best.pt 'UPLOAD_URL'
+```
+
+The command also prints the corresponding public `Download URL`. Use a unique
+`RUN_NAME` for each run and generate separate links for `best.pt`, `last.pt`,
+and `config.json` as needed. An upload link can replace its exact object until
+it expires, so share it only with the intended contributor. The default expiry
+is 24 hours and `--expires` can set a shorter duration. The linked upload is
+a single PUT for one file up to 5 GiB. Contributors need `curl` and the link;
+only the maintainer needs the R2 profile and `boto3`.
+
+The public download base is
+`https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/`.
+The Babel archive uses the `runs/`, `optuna-pilot/`, and
+`optuna-preempted/` paths under that base URL. To upload a checkpoint directly
+from a machine with the `mlip-r2` profile, use:
+
+```sh
+aws --profile mlip-r2 --region auto \
+  --endpoint-url https://d397c97e690b326793c9671f315a1ba8.r2.cloudflarestorage.com \
+  s3 cp runs/example-run/best.pt \
+  s3://mlip-checkpoints/babble/runs/example-run/best.pt
+```
+
+R2's Standard class includes 10 GB-month of free storage per month across the
+account and charges for usage above that allowance. See
+[R2 pricing](https://developers.cloudflare.com/r2/pricing/).
+
 ## Babel (Babble)
 
 The cluster connection is `cyrils@login.babel.cs.cmu.edu` with
