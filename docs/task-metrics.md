@@ -27,6 +27,13 @@ fingerprints, complete successful predictions, unique matching IDs, and matching
 labels. It rejects partial/failed runs rather than quietly changing denominators.
 Prediction-file and checkpoint fingerprints are recorded.
 
+SIFT may also be included as a Gaussian series using its heuristic
+`backend_metadata.gaussian_mean` and `gaussian_std`. Add an entry under
+`[[gaussian]]` with `name = "SIFT"` and its `test_run`, omitting `training_run`.
+The plotter includes its quantile trade-offs and calibration but skips it in
+the training-validation NLL figure. Its Gaussian uncertainty is a fixed
+training-reference heuristic, not learned or calibrated; see [SIFT](sift.md).
+
 The separate `saved_200/` figures use only the earlier 200-image test subset.
 Those include the saved Luna/low point estimates; no new paid inference was
 performed. Its reported interval half-widths are not assumed to define a Gaussian

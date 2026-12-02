@@ -58,5 +58,6 @@ coverage.xml
 # Downloaded evaluation data and run artifacts
 /data/
 /runs/
+/pilot/
 data
 runs

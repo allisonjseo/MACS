@@ -52,13 +52,14 @@ match. `--sift-neighbors`, `--sift-ratio-threshold`, and `--sift-max-features`
 are recorded in the run configuration; tune them on a held-out part of the
 training split, not on the test subset.
 
-SIFT also reports a heuristic range for each nutrient. Its center is the
-similarity-weighted estimate and its half-width is the largest of the weighted
-standard deviation of selected neighbor labels, 25% of the estimate, or a fixed
-minimum (50 kcal, 3 g protein, 5 g carbohydrates, 3 g fat). Lower bounds are
-clipped at zero. With no reliable matches, the center is the training-label mean
-and the spread is the standard deviation of reference labels. These ranges are
-not calibrated confidence or prediction intervals.
+SIFT also reports a heuristic Gaussian for each nutrient, preserving the
+similarity-weighted mean. Its variance blends weighted neighbor-label variance
+with training-reference variance using effective neighbor count and a fixed
+prior strength of one. Standard deviation is floored at 25% of the mean and
+50 kcal / 3 g protein / 5 g carbs / 3 g fat. With no matches it uses the
+training-label mean and reference variance. Actual Gaussian means, standard
+deviations, and variances are saved in backend metadata for quantile plots.
+These distributions are not calibrated; see the [SIFT method](docs/sift.md).
 
 Method notes for the implemented evaluation backends are in [`docs/`](docs/):
 the [training mean](docs/mean.md), [SIFT retrieval](docs/sift.md), and
@@ -128,9 +129,10 @@ for macros. It is not a standard deviation. The prompt asks the model to account
 for uncertain food identity, hidden ingredients, and portions. These are
 model-estimated prediction intervals; their actual coverage is measured against
 the labels, not assumed to be 95%. Bounds are symmetric and are not clipped at
-zero. Mean/classical baselines return `sigma=None`. SIFT also returns
-`sigma=None`, but reports its separate heuristic bounds as `prediction_interval`;
-those ranges do not claim 95% coverage.
+zero. Mean/classical baselines return `sigma=None`. SIFT returns its Gaussian's
+nominal 95% half-width in `sigma` and explicit untruncated bounds in
+`prediction_interval`; actual std and variance live in backend metadata. Its
+heuristic distribution does not guarantee 95% coverage.
 
 ## Classical computer vision baseline
 
@@ -191,7 +193,7 @@ Each run creates a new `runs/<timestamp>-<backend>/` directory containing:
   Each nutrient also records `interval_count`, `interval_coverage_pct` (the
   percentage of labels inside the reported interval), and `mean_interval_width`.
   Codex uses `mean ± sigma` with width `2 * sigma`; SIFT uses its explicit bounds
-  with width `upper - lower` after clipping. Only successful predictions with uncertainty enter
+  with width `upper - lower`, without clipping. Only successful predictions with uncertainty enter
   interval metrics; unavailable metrics are null.
 
 Datasets may provide only some nutrition labels. Each nutrient is scored only

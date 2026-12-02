@@ -10,10 +10,19 @@ import random
 import sys
 from collections import Counter, defaultdict
 from pathlib import Path
+from typing import TypedDict
+
+
+class DishMetadata(TypedDict):
+    kcal: float
+    mass: float
+    weights: dict[str, float]
+    names: dict[str, str]
+    set: frozenset[str]
+
 
 data = Path(sys.argv[1])
-
-meta = {}
+meta: dict[str, DishMetadata] = {}
 for name in ("dish_metadata_cafe1.csv", "dish_metadata_cafe2.csv"):
     with (data / name).open(newline="") as stream:
         for row in csv.reader(stream):
@@ -35,7 +44,8 @@ for name in ("dish_metadata_cafe1.csv", "dish_metadata_cafe2.csv"):
 train_ids = set((data / "rgb_train_ids.txt").read_text().split())
 test_ids = set((data / "rgb_test_ids.txt").read_text().split())
 available = {
-    line.split()[0] for line in (data / "avail.txt").read_text().splitlines()
+    line.split()[0]
+    for line in (data / "avail.txt").read_text().splitlines()
     if line.split()[1] == "200"
 }
 
@@ -71,16 +81,19 @@ def audit(name, queries, reference_pool, near=0.8):
     kept = [d for d in queries if not by_set.get(meta[d]["set"])]
     # For exact-set matches: how similar are the amounts, really?
     exact_best = {
-        d: max(weighted_overlap(meta[d]["weights"], meta[o]["weights"])
-               for o in by_set[meta[d]["set"]])
+        d: max(
+            weighted_overlap(meta[d]["weights"], meta[o]["weights"])
+            for o in by_set[meta[d]["set"]]
+        )
         for d in exact
     }
     false_removals = [d for d, w in exact_best.items() if w < near]
     # For kept dishes: is there a near-duplicate (different set, similar grams)?
     kept_best = {d: best_match(d, reference_pool) for d in kept}
     missed = [d for d, (w, _, _) in kept_best.items() if w >= near]
-    weighted_dupes = [d for d in queries
-                      if (exact_best.get(d, 0) >= near) or (d in missed)]
+    weighted_dupes = [
+        d for d in queries if (exact_best.get(d, 0) >= near) or (d in missed)
+    ]
     hist = Counter(min(int(w * 10), 9) for w in exact_best.values())
     return {
         "split": name,
@@ -103,7 +116,8 @@ def describe(dish):
     m = meta[dish]
     parts = sorted(m["weights"].items(), key=lambda kv: -kv[1])
     return f"{dish} ({m['kcal']:.0f} kcal, {m['mass']:.0f} g): " + ", ".join(
-        f"{m['names'][k]} {g:.0f}g" for k, g in parts[:6])
+        f"{m['names'][k]} {g:.0f}g" for k, g in parts[:6]
+    )
 
 
 # Test audit: available test photos vs the ENTIRE official training split.
@@ -126,20 +140,36 @@ for report in (test_report, val_report):
     out[report["split"]] = public
     print(json.dumps(public, indent=1))
 
-print("\nsplit sizes:", len(training), "train /", len(validation), "validation /",
-      len(test_photos), "test photos")
+print(
+    "\nsplit sizes:",
+    len(training),
+    "train /",
+    len(validation),
+    "validation /",
+    len(test_photos),
+    "test photos",
+)
 
 # Examples: same ingredient set, very different amounts (cake = cookie case).
 print("\n=== Test dishes removed by exact-set rule but amounts differ a lot ===")
-examples = sorted(test_report["_false_removals"],
-                  key=lambda d: max(weighted_overlap(meta[d]["weights"], meta[o]["weights"])
-                                    for o in test_report["_by_set"][meta[d]["set"]]))
+examples = sorted(
+    test_report["_false_removals"],
+    key=lambda d: max(
+        weighted_overlap(meta[d]["weights"], meta[o]["weights"])
+        for o in test_report["_by_set"][meta[d]["set"]]
+    ),
+)
 for d in examples[:3]:
-    o = max(test_report["_by_set"][meta[d]["set"]],
-            key=lambda o: weighted_overlap(meta[d]["weights"], meta[o]["weights"]))
+    o = max(
+        test_report["_by_set"][meta[d]["set"]],
+        key=lambda o: weighted_overlap(meta[d]["weights"], meta[o]["weights"]),
+    )
     print(" test :", describe(d))
-    print(" train:", describe(o),
-          f"| amount overlap {weighted_overlap(meta[d]['weights'], meta[o]['weights']):.2f}")
+    print(
+        " train:",
+        describe(o),
+        f"| amount overlap {weighted_overlap(meta[d]['weights'], meta[o]['weights']):.2f}",
+    )
 
 print("\n=== Test dishes kept by exact-set rule but with a near-duplicate ===")
 for d in test_report["_missed"][:3]:

@@ -168,7 +168,9 @@ def test_validation_metric_is_calorie_nll_and_keeps_original_selection(
         },
     ]
     (run / "metrics.jsonl").write_text("\n".join(json.dumps(row) for row in history))
-    curve, _, summary = validation_data([{"name": "Model", "training_run": "training"}])
+    curve, _, summary = validation_data(
+        [{"name": "Model", "training_run": "training"}, {"name": "SIFT"}]
+    )
     assert curve["calorie_nll"].tolist() == [5.0, 4.0]
     assert summary.iloc[0]["saved_epoch"] == 1
     assert summary.iloc[0]["minimum_calorie_nll_epoch"] == 2

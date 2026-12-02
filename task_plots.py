@@ -24,6 +24,7 @@ PALETTE = {
     "DINOv3": "#009E73",
     "Training mean": "#444444",
     "Luna/low": "#AA4499",
+    "SIFT": "#CC79A7",
 }
 app = typer.Typer(no_args_is_help=True)
 
@@ -198,6 +199,8 @@ def validation_data(gaussian_runs):
     rows, markers, summary_rows = [], [], []
     reference_ids, reference_manifest = None, None
     for run in gaussian_runs:
+        if "training_run" not in run:
+            continue  # Heuristic Gaussian baselines have no training epochs.
         root = PROJECT / run["training_run"]
         cfg = json.loads((root / "config.json").read_text())
         summary = json.loads((root / "summary.json").read_text())
@@ -467,8 +470,9 @@ def build(
             "sources": sources,
             "undefined_conditional_means": int(curve["mean_over_kcal"].isna().sum()),
         }
-        if key == "full_test":
-            nll, markers, nll_summary = validation_data(section["gaussian"])
+        training_runs = [run for run in section["gaussian"] if "training_run" in run]
+        if key == "full_test" and training_runs:
+            nll, markers, nll_summary = validation_data(training_runs)
             nll.to_csv(output / "validation_calorie_nll.csv", index=False)
             nll_summary.to_csv(
                 output / "validation_checkpoint_summary.csv", index=False
@@ -500,8 +504,9 @@ def build(
             {
                 "output": str(output.resolve()),
                 "test_n": metadata["full_test"]["n"],
-                "figures": 4,
-                "saved_subset_figures": 3,
+                "figures": 3
+                + int(any("training_run" in run for run in config["gaussian"])),
+                "saved_subset_figures": 3 if config.get("comparison") else 0,
             },
             indent=2,
         )

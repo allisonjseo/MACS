@@ -9,6 +9,7 @@ from dataclasses import dataclass
 from importlib.metadata import version
 from math import sqrt
 from pathlib import Path
+from statistics import NormalDist
 from typing import Any, Literal
 
 import cv2
@@ -34,13 +35,13 @@ from schemas import (
     NutritionInterval,
     Prediction,
     PredictorConfig,
+    SignedNutrition,
     UncertainPrediction,
 )
 
-SIFT_INTERVAL_FRACTION = 0.25
-SIFT_INTERVAL_MINIMUM = Nutrition(
-    calories_kcal=50.0, protein_g=3.0, carbs_g=5.0, fat_g=3.0
-)
+NORMAL_95_Z = NormalDist().inv_cdf(0.975)
+SIFT_STD_FRACTION = 0.25
+SIFT_MINIMUM_STD = Nutrition(calories_kcal=50.0, protein_g=3.0, carbs_g=5.0, fat_g=3.0)
 
 
 class MeanConfig(PredictorConfig):
@@ -70,9 +71,17 @@ class SiftPredictorConfig(PredictorConfig):
     ratio_threshold: float
     max_features: int
     matcher_device: str
-    interval_method: Literal["weighted_neighbor_spread"] = "weighted_neighbor_spread"
-    interval_fraction: float = SIFT_INTERVAL_FRACTION
-    interval_minimum_half_width: Nutrition = SIFT_INTERVAL_MINIMUM
+    uncertainty_method: Literal["gaussian_neighbor_variance_shrinkage_v1"] = (
+        "gaussian_neighbor_variance_shrinkage_v1"
+    )
+    variance_prior_strength: float = 1.0
+    std_fraction: float = SIFT_STD_FRACTION
+    minimum_std: Nutrition = SIFT_MINIMUM_STD
+    reference_std: Nutrition
+    uncertainty: str = (
+        "Heuristic independent untruncated Gaussians; actual std and variance in "
+        "backend_metadata; sigma is the two-sided 95% half-width; not calibrated"
+    )
     fallback: Nutrition
 
 
@@ -248,6 +257,7 @@ class SiftPredictor(Predictor):
             ratio_threshold=ratio_threshold,
             max_features=max_features,
             matcher_device=str(self.device),
+            reference_std=Nutrition(**self.fallback_spread),
             fallback=fallback,
         )
 
@@ -298,20 +308,43 @@ class SiftPredictor(Predictor):
         """Extract and persist descriptors without running retrieval."""
         self._descriptors(image)
 
-    def _interval(
-        self, prediction: Nutrition, spread: dict[str, float]
-    ) -> NutritionInterval:
-        lower, upper = {}, {}
+    def _gaussian(
+        self,
+        prediction: Nutrition,
+        variance: dict[str, float],
+        effective_neighbors: float,
+    ) -> Prediction:
+        """Keep the retrieval mean; regularize predictive variance with training labels."""
+        std, variances, lower, upper = {}, {}, {}, {}
         for field in FIELDS:
             value = getattr(prediction, field)
-            half_width = max(
-                spread[field],
-                self.config.interval_fraction * value,
-                getattr(self.config.interval_minimum_half_width, field),
+            prior = self.config.variance_prior_strength
+            regularized = (
+                effective_neighbors * variance[field]
+                + prior * self.fallback_spread[field] ** 2
+            ) / (effective_neighbors + prior)
+            std[field] = max(
+                sqrt(regularized),
+                self.config.std_fraction * value,
+                getattr(self.config.minimum_std, field),
             )
-            lower[field] = max(0.0, value - half_width)
+            variances[field] = std[field] ** 2
+            half_width = NORMAL_95_Z * std[field]
+            lower[field] = value - half_width
             upper[field] = value + half_width
-        return NutritionInterval(lower=Nutrition(**lower), upper=Nutrition(**upper))
+        self.last_metadata.update(
+            gaussian_mean=prediction.model_dump(),
+            gaussian_std=std,
+            gaussian_variance=variances,
+            effective_neighbors=effective_neighbors,
+        )
+        self.last_interval = NutritionInterval(
+            lower=SignedNutrition(**lower), upper=SignedNutrition(**upper)
+        )
+        return Prediction(
+            mean=prediction,
+            sigma=Nutrition(**{field: NORMAL_95_Z * std[field] for field in FIELDS}),
+        )
 
     def predict(self, image: ImageInput) -> Prediction:
         self.last_interval = None
@@ -322,8 +355,9 @@ class SiftPredictor(Predictor):
                 "neighbors": [],
             }
             prediction = self.config.fallback.model_copy()
-            self.last_interval = self._interval(prediction, self.fallback_spread)
-            return Prediction(mean=prediction)
+            return self._gaussian(
+                prediction, dict.fromkeys(FIELDS, 0.0), effective_neighbors=0.0
+            )
         scored_by_reference = {}
         if self.index_references:
             # One global match operation replaces thousands of per-reference
@@ -352,8 +386,9 @@ class SiftPredictor(Predictor):
         }
         if not nearest:
             prediction = self.config.fallback.model_copy()
-            self.last_interval = self._interval(prediction, self.fallback_spread)
-            return Prediction(mean=prediction)
+            return self._gaussian(
+                prediction, dict.fromkeys(FIELDS, 0.0), effective_neighbors=0.0
+            )
         weight = sum(score for score, _ in nearest)
         prediction = Nutrition(
             **{
@@ -365,20 +400,17 @@ class SiftPredictor(Predictor):
                 for field in FIELDS
             }
         )
-        spread = {
-            field: sqrt(
-                sum(
-                    score
-                    / weight
-                    * (getattr(reference.target, field) - getattr(prediction, field))
-                    ** 2
-                    for score, reference in nearest
-                )
+        variance = {
+            field: sum(
+                score
+                / weight
+                * (getattr(reference.target, field) - getattr(prediction, field)) ** 2
+                for score, reference in nearest
             )
             for field in FIELDS
         }
-        self.last_interval = self._interval(prediction, spread)
-        return Prediction(mean=prediction)
+        effective_neighbors = weight**2 / sum(score**2 for score, _ in nearest)
+        return self._gaussian(prediction, variance, effective_neighbors)
 
 
 class CodexPredictor(Predictor):

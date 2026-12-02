@@ -85,9 +85,44 @@ offline inference requires both processor and weights to be cached first (set
 `HF_HUB_OFFLINE=1`). Gaussian checkpoints are therefore not standalone bundles
 of segmenter weights. Existing checkpoints without segmentation work as before.
 
+Matched backbone variants are available as `configs/dino-clipseg-gaussian.toml`
+and `configs/swin-clipseg-gaussian.toml`. They differ from the ResNet configuration
+only in `backbone`, and use the same segmentation and Gaussian-head settings.
+Each encoder retains its native pretrained image preprocessing. Use the same
+training manifest and pinned CLIPSeg revision for a matched comparison.
+
 The [Gaussian output conventions](gaussian-heads.md) remain unchanged: actual
 standard deviations live in `backend_metadata.gaussian_std`, while
 `Prediction.sigma` is the 95% interval half-width. Compare against
 `configs/resnet-gaussian.toml` on identical splits and seeds using validation NLL,
 MAE, coverage, interval width, and runtime. Do not tune prompts or thresholds on
 the official test partition. No accuracy or calibration improvement is assumed.
+
+## Download selected checkpoints
+
+Each archive contains the original `best.pt`, its SHA-256, and the backbone
+license. Extract `best.pt` and pass its path to `eval.py run --predictor vision
+--checkpoint`. The pinned CLIPSeg segmenter loads separately during inference.
+
+- [ResNet-152, epoch 5](https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/runs/90709-resnet-clipseg-gaussian-exclude43/90709-resnet-clipseg-gaussian-exclude43.zip)
+- [Swin V2, epoch 8](https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/runs/90709-swin-clipseg-gaussian-exclude43/90709-swin-clipseg-gaussian-exclude43.zip)
+- [DINOv3, epoch 15](https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/runs/90709-dino-clipseg-gaussian-exclude43/90709-dino-clipseg-gaussian-exclude43.zip)
+
+## Full prediction exports
+
+`export_clipseg_predictions.py --output runs/clipseg-full-export --device cuda`
+exports the original selected CLIPSeg checkpoints (ResNet epoch 5, Swin epoch 8,
+DINOv3 epoch 15) on all 507 available official test images and the original 551
+validation images. It records image IDs, ground truth, raw `gaussian_mean` and
+`gaussian_std` for all five targets, and checkpoint/source fingerprints. No
+recipe filtering, quantile selection, training, or day-based re-splitting occurs.
+
+Both inference policies are exported separately. `predictions.json` preserves
+the saved segmentation policy and includes explicit error rows for empty masks.
+`predictions_with_fallback.json` uses the unmasked original image only for those
+empty-mask cases, retaining `used_unmasked_fallback` and `strict_error` flags.
+This fallback policy was explicitly authorized for the November 19 export; it
+changes inference for those images and must not be confused with the original
+strict pipeline. The original training validation population contained only 545
+images after six mask failures were excluded; the export includes all original
+551 IDs. Choose one inference policy consistently for validation and test.

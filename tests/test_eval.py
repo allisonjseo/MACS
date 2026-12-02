@@ -17,7 +17,7 @@ from openai_codex.generated.v2_all import ReasoningEffort, ThreadItem, TurnStatu
 from typer.testing import CliRunner
 
 import eval as evaluation
-from predictors import CodexPredictor, SiftPredictor
+from predictors import NORMAL_95_Z, CodexPredictor, SiftPredictor
 from schemas import (
     FIELDS,
     SCHEMA,
@@ -105,11 +105,27 @@ def test_sift_retrieves_identical_training_image_and_records_neighbor():
         fallback=nutrients(300),
         neighbors=1,
     )
-    assert predictor.predict(feature_image(1)) == Prediction(mean=target)
+    prediction = predictor.predict(feature_image(1))
+    assert prediction.mean == target
+    assert prediction.sigma is not None
     assert predictor.last_metadata["neighbors"][0]["id"] == "dish_match"
+    # One matching neighbor has zero local variance, but retains a training prior.
+    std = (250**2 / 2) ** 0.5
+    assert predictor.last_metadata["gaussian_std"]["calories_kcal"] == pytest.approx(
+        std
+    )
+    assert predictor.last_metadata["gaussian_variance"][
+        "calories_kcal"
+    ] == pytest.approx(31250)
+    assert predictor.last_metadata["effective_neighbors"] == 1
+    assert prediction.sigma.calories_kcal == pytest.approx(NORMAL_95_Z * std)
     assert predictor.last_interval is not None
-    assert predictor.last_interval.lower.calories_kcal == 450
-    assert predictor.last_interval.upper.calories_kcal == 750
+    assert predictor.last_interval.lower.calories_kcal == pytest.approx(
+        600 - NORMAL_95_Z * std
+    )
+    assert predictor.last_interval.upper.calories_kcal == pytest.approx(
+        600 + NORMAL_95_Z * std
+    )
 
 
 def test_sift_uses_training_mean_when_photo_has_no_features():
@@ -120,16 +136,19 @@ def test_sift_uses_training_mean_when_photo_has_no_features():
     predictor = SiftPredictor(
         [("dish_reference", feature_image(1), nutrients(500))], fallback
     )
-    assert predictor.predict(
+    prediction = predictor.predict(
         ImageInput(data=encoded.tobytes(), media_type="image/png")
-    ) == Prediction(mean=fallback)
+    )
+    assert prediction.mean == fallback
     assert predictor.last_metadata["neighbors"] == []
     assert predictor.last_interval is not None
     assert predictor.last_interval.lower.calories_kcal < 321
     assert predictor.last_interval.upper.calories_kcal > 321
+    assert predictor.last_metadata["effective_neighbors"] == 0
+    assert predictor.last_metadata["gaussian_std"]["calories_kcal"] == 0.25 * 321
 
 
-def test_sift_interval_uses_weighted_neighbor_spread():
+def test_sift_gaussian_regularizes_weighted_neighbor_variance():
     predictor = SiftPredictor(
         [
             ("first", feature_image(1), nutrients(100)),
@@ -146,18 +165,51 @@ def test_sift_interval_uses_weighted_neighbor_spread():
     weights = {item["id"]: item["similarity"] for item in neighbors}
     first, second = weights["first"], weights["second"]
     expected = (first * 100 + second * 300) / (first + second)
-    spread = (
-        (first * (100 - expected) ** 2 + second * (300 - expected) ** 2)
-        / (first + second)
-    ) ** 0.5
+    local_variance = (
+        first * (100 - expected) ** 2 + second * (300 - expected) ** 2
+    ) / (first + second)
+    effective = (first + second) ** 2 / (first**2 + second**2)
+    std = max(
+        ((effective * local_variance + 100**2) / (effective + 1)) ** 0.5,
+        0.25 * expected,
+        50,
+    )
     assert prediction.mean.calories_kcal == pytest.approx(expected)
+    metadata = predictor.last_metadata
+    assert metadata["gaussian_mean"]["calories_kcal"] == pytest.approx(expected)
+    assert metadata["gaussian_std"]["calories_kcal"] == pytest.approx(std)
+    assert metadata["gaussian_variance"]["calories_kcal"] == pytest.approx(std**2)
+    assert 1 < metadata["effective_neighbors"] < 2
     assert predictor.last_interval is not None
     assert predictor.last_interval.lower.calories_kcal == pytest.approx(
-        max(0, expected - max(spread, 0.25 * expected, 50))
+        expected - NORMAL_95_Z * std
     )
     assert predictor.last_interval.upper.calories_kcal == pytest.approx(
-        expected + max(spread, 0.25 * expected, 50)
+        expected + NORMAL_95_Z * std
     )
+
+
+def test_sift_no_matches_uses_reference_variance_and_untruncated_bounds():
+    predictor = SiftPredictor(
+        [
+            ("low", feature_image(1), nutrients(0)),
+            ("high", feature_image(2), nutrients(400)),
+        ],
+        fallback=nutrients(10),
+    )
+    with patch.object(predictor.index_matcher, "global_matches", return_value={}):
+        prediction = predictor.predict(feature_image(3))
+    assert prediction.mean.calories_kcal == 10
+    assert predictor.last_metadata["gaussian_variance"]["calories_kcal"] == 40000
+    assert predictor.last_metadata["gaussian_std"]["calories_kcal"] == 200
+    assert predictor.last_metadata["effective_neighbors"] == 0
+    assert predictor.last_interval is not None
+    assert prediction.sigma is not None
+    assert predictor.last_interval.lower.calories_kcal == pytest.approx(
+        10 - NORMAL_95_Z * 200
+    )
+    assert predictor.last_interval.lower.calories_kcal < 0
+    assert prediction.sigma.calories_kcal == pytest.approx(NORMAL_95_Z * 200)
 
 
 def test_interval_bounds_and_scoring():
@@ -259,15 +311,25 @@ def test_cli_runs_sift_with_training_reference(tmp_path: Path):
     config = json.loads((output / "config.json").read_text())
     assert config["predictor"]["backend"] == "sift"
     records = json.loads((output / "predictions.json").read_text())
-    assert records[0]["prediction"] == {
-        "mean": reference_target.model_dump(mode="json")
-    }
+    assert records[0]["prediction"]["mean"] == reference_target.model_dump(mode="json")
+    half_width = NORMAL_95_Z * 150
+    assert records[0]["prediction"]["sigma"]["calories_kcal"] == pytest.approx(
+        half_width
+    )
+    assert records[0]["backend_metadata"]["gaussian_std"]["calories_kcal"] == 150
+    assert records[0]["backend_metadata"]["gaussian_variance"]["calories_kcal"] == 22500
     assert records[0]["backend_metadata"]["neighbors"][0]["id"] == "training_dish"
-    assert records[0]["prediction_interval"]["lower"]["calories_kcal"] == 450
-    assert records[0]["prediction_interval"]["upper"]["calories_kcal"] == 750
+    assert records[0]["prediction_interval"]["lower"]["calories_kcal"] == pytest.approx(
+        600 - half_width
+    )
+    assert records[0]["prediction_interval"]["upper"]["calories_kcal"] == pytest.approx(
+        600 + half_width
+    )
     summary = json.loads((output / "summary.json").read_text())
     assert summary["metrics"]["calories_kcal"]["interval_count"] == 1
-    assert summary["metrics"]["calories_kcal"]["mean_interval_width"] == 300
+    assert summary["metrics"]["calories_kcal"]["mean_interval_width"] == pytest.approx(
+        2 * half_width
+    )
 
 
 def test_metrics_and_failures():

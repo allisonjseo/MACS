@@ -61,31 +61,54 @@ prediction = sum(similarity_i * nutrient_label_i) / sum(similarity_i)
 The predictor records the selected reference IDs and their similarity values in
 each result's `backend_metadata.neighbors` field.
 
-## Heuristic nutrient ranges
+## Heuristic Gaussian uncertainty
 
-The evaluator also returns a range for each nutrient. First it calculates the
-similarity-weighted population standard deviation of the selected neighbors'
-labels around the weighted point prediction. The half-width is the largest of
-that spread, 25% of the point prediction, and the nutrient-specific minimum:
+For each nutrient, SIFT returns an independent untruncated Gaussian
+`Normal(mu, std²)`. The mean `mu` is the same similarity-weighted prediction as
+before. This is an added uncertainty heuristic; SIFT itself does not estimate a
+probability distribution, and these Gaussians are not calibrated.
 
-| Nutrient | Minimum half-width |
+Let `w_i` be normalized neighbor similarities, `v_local` their weighted
+population label variance around `mu`, and `v_reference` the population variance
+across all training references. Define:
+
+```text
+n_effective = 1 / sum(w_i²)
+v_regularized = (n_effective * v_local + v_reference) / (n_effective + 1)
+std = max(sqrt(v_regularized), 0.25 * mu, minimum_std)
+variance = std²
+```
+
+The fixed prior strength is one effective neighbor. It prevents a single match
+or several agreeing neighbors from implying zero uncertainty. This variance is
+for a new dish's nutrient total, not the standard error of the neighbor mean.
+No test labels are used to choose or calibrate this rule. The minimum standard
+deviations are:
+
+| Nutrient | Minimum std |
 |---|---:|
 | Calories | 50 kcal |
 | Protein | 3 g |
 | Carbohydrates | 5 g |
 | Fat | 3 g |
 
-The lower endpoint is `max(0, prediction - half_width)`; the upper endpoint is
-`prediction + half_width`. This creates nonzero ranges even when the selected
-neighbors agree or only one neighbor is available. These widths are a simple
-uncertainty heuristic, not calibrated 95% prediction intervals.
+Each result saves `gaussian_mean`, `gaussian_std`, `gaussian_variance`, and
+`effective_neighbors` in `backend_metadata`. The config records the method,
+reference standard deviations, prior strength, fraction, and floors.
+
+For compatibility with the shared prediction contract, `Prediction.sigma` is
+the **two-sided nominal 95% half-width**, `1.959964 * std`; it is neither the
+variance nor the actual standard deviation. Explicit interval bounds are
+`mu ± 1.959964 * std`, with negative endpoints allowed. The Gaussian distribution
+is not truncated. Quantile decision plots may floor deployed estimates at zero,
+using the same policy as the learned Gaussian models.
 
 ## Fallbacks
 
 If an image has fewer than two query descriptors, or no reference image passes
 the matching process, the point prediction is the training-label mean saved in
-the manifest. Its range uses the per-nutrient standard deviation across all
-references as the spread, subject to the same 25% rule and minimum half-width.
+the manifest. With no neighbors, `n_effective = 0`, so the Gaussian uses the
+training-reference variance, subject to the same 25% rule and minimum std.
 
 ## Evaluation metrics
 
@@ -93,15 +116,21 @@ The shared evaluator reports per-nutrient MAE for the point predictions. For
 each nutrient, it also reports interval coverage (the percentage of successful
 predictions whose range contains the ground truth), mean interval width (upper
 minus lower endpoint), and the number of intervals scored. The calorie-specific
-within-20%-of-truth percentage is reported as a separate metric. Failed
-predictions are excluded from accuracy and interval metrics.
+within-20%-of-truth percentage is reported as a separate metric. Nominal 95%
+coverage is measured rather than assumed. Failed predictions are excluded from
+accuracy and interval metrics. `task_plots.py` can consume SIFT's actual Gaussian
+means/stds for quantile trade-offs; SIFT entries in a plot spec omit
+`training_run`, since no weights or training epochs exist.
 
 ## Reproduce
 
-Starting with the raw Nutrition5k tree at `./data/nutrition5k`, prepare a full
-RGB test manifest and training reference cache. The prepared SIFT data is written
-to `./data/nutrition5k-sift-full`; preparation refuses to overwrite an existing
-manifest, so use another data directory when starting over.
+Extract the prepared archive into `data/` to run the commands below with all
+2,755 labeled training references, 507 test images, and cached descriptors.
+[Download the Nutrition5k SIFT bundle](https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/sift/nutrition5k-sift-full.zip).
+
+To prepare from an existing raw Nutrition5k tree at `./data/nutrition5k`, run
+the following command. Preparation refuses to overwrite an existing manifest,
+so use another data directory when starting over.
 
 ```sh
 uv run eval.py prepare \
@@ -113,20 +142,20 @@ uv run eval.py prepare \
 ```
 
 Then smoke-test two images and evaluate the full test set. These commands put
-results under `/tmp`, outside the repository, so prediction and metrics
-directories are not added to a clone:
+results under the ignored `runs/` directory. Set `--output` to a disk-backed
+scratch path on a shared machine.
 
 ```sh
 uv run eval.py run \
   --data-dir ./data/nutrition5k-sift-full \
   --predictor sift \
   --limit 2 \
-  --output /tmp/sift-smoke-results
+  --output runs/sift-smoke-results
 
 uv run eval.py run \
   --data-dir ./data/nutrition5k-sift-full \
   --predictor sift \
-  --output /tmp/sift-full-results
+  --output runs/sift-full-results
 ```
 
 The `--limit 2` invocation is a smoke test. `prepare` needs the raw metadata,

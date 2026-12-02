@@ -1,0 +1,8 @@
+{
+  "source": "User correction: nutrition values are per serving; every General Tso's photo shows four servings, and each other photo shows one serving.",
+  "servings_per_photo": {
+    "mac-and-cheese": 1,
+    "chicken-pot-pie": 1,
+    "general-tsos-chicken": 4
+  }
+}
