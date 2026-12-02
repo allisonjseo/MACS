@@ -137,21 +137,36 @@ uses `uv.lock` and does not load PSC's older PyTorch modules automatically.
 ## Shared checkpoint links
 
 MLIP checkpoints are stored in the separate `mlip-checkpoints` R2 bucket under
-`babble/`. Downloads work through public links. To let someone upload without
-a Cloudflare account or an R2 key, a maintainer with the local `mlip-r2` AWS
-profile creates a temporary link for one file:
+`babble/`. Downloads work through public links. Collaborators do not need a
+Cloudflare account: the bucket owner can privately share the bucket-scoped R2
+Access Key ID and Secret Access Key with them.
 
-Create the local profile once with an Object Read & Write R2 key scoped to
-`mlip-checkpoints`:
+Each collaborator creates a local AWS CLI profile once:
 
 ```sh
 aws configure --profile mlip-r2
 ```
 
 Enter the R2 Access Key ID and Secret Access Key, set the default region to
-`auto`, and leave the output format blank. Keep credentials out of Git.
+`auto`, and leave the output format blank. Keep credentials out of Git and
+share them privately. This key can upload, replace, or delete files in this
+bucket; use a unique run name to avoid overwriting someone else's checkpoint.
 
-Then create a link:
+Upload a run directory containing `.pt` checkpoints and `config.json`:
+
+```sh
+aws --profile mlip-r2 --region auto \
+  --endpoint-url https://d397c97e690b326793c9671f315a1ba8.r2.cloudflarestorage.com \
+  s3 cp runs/MY_RUN/ s3://mlip-checkpoints/babble/runs/MY_RUN/ \
+  --recursive --exclude '*' --include '*.pt' --include 'config.json'
+```
+
+Replace `MY_RUN` with a distinct run directory name. The public download URL
+for `best.pt` is
+`https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/runs/MY_RUN/best.pt`.
+
+For a one-file upload without sharing the R2 key, a maintainer with the local
+`mlip-r2` profile can create a temporary link:
 
 ```sh
 uv run --locked python deploy/checkpoint_upload_link.py RUN_NAME best.pt
@@ -168,8 +183,9 @@ The command also prints the corresponding public `Download URL`. Use a unique
 and `config.json` as needed. An upload link can replace its exact object until
 it expires, so share it only with the intended contributor. The default expiry
 is 24 hours and `--expires` can set a shorter duration. The linked upload is
-a single PUT for one file up to 5 GiB. Contributors need `curl` and the link;
-only the maintainer needs the R2 profile and `boto3`.
+a single PUT for one file up to 5 GiB. Contributors using this method need
+only `curl` and the link; the maintainer needs the R2 profile and the
+repository's Python dependencies.
 
 The public download base is
 `https://pub-4f36a9f79f334f84ac8fc2f124585ca5.r2.dev/babble/`.
