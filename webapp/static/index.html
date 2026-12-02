@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meal Nutrition Assistant</title>
+<style>
+  :root {
+    --bg: #f7f5f0; --card: #ffffff; --ink: #1d1b16; --muted: #6b665c; --line: #e4dfd4;
+    --accent: #2f6f4f; --accent-soft: #e3efe7; --warn: #9a5b13; --warn-soft: #fbf0e0;
+    --range: #93c4a6; --mark: #1d1b16;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #151512; --card: #1f1e1a; --ink: #f1eee6; --muted: #a39d90; --line: #34322c;
+      --accent: #7cc49b; --accent-soft: #23352a; --warn: #e6b36d; --warn-soft: #3a2e1d;
+      --range: #2e4a39; --mark: #f1eee6;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 16px 48px; }
+  header h1 { font-size: 28px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  header p { margin: 0 0 24px; color: var(--muted); }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; }
+  .drop {
+    display: grid; place-items: center; text-align: center; min-height: 220px; cursor: pointer;
+    border: 2px dashed var(--line); border-radius: 12px; padding: 16px; transition: border-color .15s, background .15s;
+  }
+  .drop:hover, .drop.over { border-color: var(--accent); background: var(--accent-soft); }
+  .drop img { max-width: 100%; max-height: 340px; border-radius: 10px; display: block; }
+  .drop .hint strong { display: block; font-size: 18px; margin-bottom: 4px; }
+  .drop .hint span { color: var(--muted); font-size: 14px; }
+  .controls { display: flex; gap: 12px; align-items: center; margin-top: 16px; flex-wrap: wrap; }
+  label.model { color: var(--muted); font-size: 14px; display: flex; gap: 8px; align-items: center; }
+  select, button {
+    font: inherit; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink);
+    padding: 9px 12px;
+  }
+  button.primary { background: var(--accent); color: var(--card); border-color: var(--accent); font-weight: 600; margin-left: auto; padding: 10px 18px; cursor: pointer; }
+  button.primary:disabled { opacity: .5; cursor: default; }
+  #result { margin-top: 20px; display: none; }
+  .headline { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .headline .kcal { font-size: 52px; font-weight: 700; letter-spacing: -0.02em; line-height: 1; }
+  .headline .unit { font-size: 20px; color: var(--muted); }
+  .eyebrow { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); font-weight: 600; margin-bottom: 6px; }
+  .explain { color: var(--muted); margin: 8px 0 18px; }
+  .bar { position: relative; height: 40px; margin: 8px 0 4px; }
+  .bar .track { position: absolute; top: 16px; left: 0; right: 0; height: 8px; border-radius: 4px; background: var(--line); }
+  .bar .span { position: absolute; top: 16px; height: 8px; border-radius: 4px; background: var(--range); }
+  .bar .tick { position: absolute; top: 8px; width: 2px; height: 24px; background: var(--mark); border-radius: 1px; transform: translateX(-1px); }
+  .bar .tick.log { background: var(--accent); width: 4px; transform: translateX(-2px); }
+  .legend { display: flex; justify-content: space-between; font-size: 13px; color: var(--muted); }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(90px, 1fr)); gap: 10px; margin-top: 18px; }
+  .stat { border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+  .stat .k { font-size: 13px; color: var(--muted); }
+  .stat .v { font-size: 20px; font-weight: 600; }
+  .note { margin-top: 18px; background: var(--warn-soft); color: var(--warn); border-radius: 10px; padding: 10px 12px; font-size: 14px; }
+  .error { margin-top: 16px; color: #b3261e; display: none; }
+  footer { margin-top: 28px; color: var(--muted); font-size: 13px; }
+  .spinner { width: 16px; height: 16px; border: 2px solid currentColor; border-right-color: transparent; border-radius: 50%; display: inline-block; animation: spin .8s linear infinite; vertical-align: -3px; margin-right: 6px; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Meal Nutrition Assistant</h1>
+    <p>Upload a photo of your meal. We estimate its calories and give you a number that is safe to log against a daily budget.</p>
+  </header>
+
+  <section class="card">
+    <label class="drop" id="drop">
+      <input type="file" id="file" accept="image/*,.heic,.heif" hidden>
+      <div class="hint" id="hint">
+        <strong>Drop a meal photo here</strong>
+        <span>or click to choose one (JPEG, PNG or HEIC)</span>
+      </div>
+    </label>
+    <div class="controls">
+      <label class="model">Model
+        <select id="model"></select>
+      </label>
+      <button class="primary" id="go" disabled>Estimate calories</button>
+    </div>
+    <div class="error" id="error"></div>
+
+    <div id="result">
+      <div class="eyebrow">Log this</div>
+      <div class="headline"><span class="kcal" id="logKcal">–</span><span class="unit">kcal</span></div>
+      <p class="explain" id="explain"></p>
+
+      <div class="bar" id="bar">
+        <div class="track"></div>
+        <div class="span" id="span"></div>
+        <div class="tick" id="tickMean" title="Best guess"></div>
+        <div class="tick log" id="tickLog" title="Logged estimate"></div>
+      </div>
+      <div class="legend"><span id="lo"></span><span>95% range</span><span id="hi"></span></div>
+
+      <div class="stats">
+        <div class="stat"><div class="k">Best guess</div><div class="v" id="mean">–</div></div>
+        <div class="stat"><div class="k">Protein</div><div class="v" id="protein">–</div></div>
+        <div class="stat"><div class="k">Carbs</div><div class="v" id="carbs">–</div></div>
+        <div class="stat"><div class="k">Fat</div><div class="v" id="fat">–</div></div>
+        <div class="stat"><div class="k">Portion</div><div class="v" id="mass">–</div></div>
+      </div>
+      <div class="note">These models were trained on overhead cafeteria photos (Nutrition5k). Phone photos of other foods can be far off, so treat this as a starting point and adjust it if you know the portion.</div>
+    </div>
+  </section>
+
+  <footer id="footer">Team MACS · 10-718 · estimates come from frozen-encoder Gaussian heads; the logged number is the model's tuned conservative quantile.</footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const fmt = (n) => Math.round(n).toLocaleString();
+const ordinal = (n) => n + ({1: "st", 2: "nd", 3: "rd"}[(n % 100 >= 11 && n % 100 <= 13) ? 0 : n % 10] || "th");
+let chosen = null;
+
+async function loadModels() {
+  try {
+    const res = await fetch("/api/models");
+    const info = await res.json();
+    for (const m of info.models) {
+      const opt = new Option(m.label + (m.ready ? "" : " (not downloaded)"), m.key, m.default, m.default);
+      opt.disabled = !m.ready;
+      $("model").add(opt);
+    }
+    $("footer").textContent += ` Running on ${info.device}.`;
+  } catch {
+    showError("Could not reach the server.");
+  }
+}
+
+function pick(file) {
+  if (!file) return;
+  chosen = file;
+  $("go").disabled = false;
+  $("result").style.display = "none";
+  showError("");
+  const drop = $("drop");
+  drop.querySelectorAll("img").forEach((n) => n.remove());
+  const img = new Image();
+  img.alt = "Your meal";
+  img.onload = () => $("hint").hidden = true;
+  img.onerror = () => { img.remove(); $("hint").hidden = false; $("hint").querySelector("strong").textContent = file.name; };
+  img.src = URL.createObjectURL(file);
+  drop.appendChild(img);
+}
+
+function showError(msg) {
+  $("error").textContent = msg;
+  $("error").style.display = msg ? "block" : "none";
+}
+
+async function estimate() {
+  if (!chosen) return;
+  const btn = $("go");
+  btn.disabled = true;
+  btn.innerHTML = '<span class="spinner"></span>Estimating…';
+  showError("");
+  try {
+    const body = new FormData();
+    body.append("photo", chosen);
+    body.append("model", $("model").value);
+    const res = await fetch("/api/estimate", { method: "POST", body });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.detail || "Estimate failed");
+    render(data);
+  } catch (err) {
+    showError(err.message);
+  } finally {
+    btn.disabled = false;
+    btn.textContent = "Estimate calories";
+  }
+}
+
+function render(d) {
+  const [lo, hi] = d.range_95_kcal;
+  $("logKcal").textContent = fmt(d.log_kcal);
+  const pct = Math.round(d.quantile * 100);
+  $("explain").textContent =
+    `Our best guess is ${fmt(d.best_guess_kcal)} kcal. We suggest logging ${fmt(d.log_kcal)} kcal, ` +
+    `the model's ${ordinal(pct)} percentile, so you rarely go over budget by under-counting. ` +
+    `On held-out test meals, ${d.model} still under-counted ${Math.round(d.test_underestimation * 100)}% of them.`;
+  $("mean").textContent = fmt(d.best_guess_kcal) + " kcal";
+  $("protein").textContent = fmt(d.macros_g.protein) + " g";
+  $("carbs").textContent = fmt(d.macros_g.carbs) + " g";
+  $("fat").textContent = fmt(d.macros_g.fat) + " g";
+  $("mass").textContent = fmt(d.mass_g) + " g";
+  $("lo").textContent = fmt(lo) + " kcal";
+  $("hi").textContent = fmt(hi) + " kcal";
+
+  const max = Math.max(hi, d.log_kcal) * 1.08 || 1;
+  const at = (v) => (100 * v / max) + "%";
+  $("span").style.left = at(lo);
+  $("span").style.width = (100 * (hi - lo) / max) + "%";
+  $("tickMean").style.left = at(d.best_guess_kcal);
+  $("tickLog").style.left = at(d.log_kcal);
+  $("result").style.display = "block";
+}
+
+$("file").addEventListener("change", (e) => pick(e.target.files[0]));
+$("go").addEventListener("click", estimate);
+const drop = $("drop");
+["dragenter", "dragover"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.add("over"); }));
+["dragleave", "drop"].forEach((t) => drop.addEventListener(t, (e) => { e.preventDefault(); drop.classList.remove("over"); }));
+drop.addEventListener("drop", (e) => pick(e.dataTransfer.files[0]));
+loadModels();
+</script>
+</body>
+</html>
