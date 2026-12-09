@@ -88,12 +88,14 @@ uv run task_plots.py --spec configs/task-plots.toml --output runs/task-plots   #
 uv run python analysis/pilot_study/analyze_pilot.py analysis/pilot_study/responses.json
 ```
 
-**8. Web app.** Upload a photo to get a "Log this" estimate ([webapp/README.md](webapp/README.md)).
+**8. Web app.** Upload a photo to get a "Log this" estimate ([webapp/README.md](webapp/README.md)). First download the checkpoints (see [Model checkpoints](#model-checkpoints)), then run:
 
 ```sh
-uv run --with fastapi --with "uvicorn[standard]" --with python-multipart --with pillow-heif \
+uv run --extra vision --with fastapi --with "uvicorn[standard]" --with python-multipart --with pillow-heif \
   uvicorn webapp.app:app --port 8000
 ```
+
+Open http://localhost:8000, drop in a meal photo, choose a model (DINOv3 by default), and click **Estimate calories**. It runs on CPU; the first request per model takes a few seconds to load. Add `--host 0.0.0.0` to open it from a phone on the same Wi-Fi.
 
 ## Code layout
 
