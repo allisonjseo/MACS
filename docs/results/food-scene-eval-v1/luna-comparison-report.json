@@ -1,0 +1,159 @@
+{
+  "full_319": {
+    "luna": {
+      "n": 319,
+      "calorie_mae": 108.88418373981192,
+      "mae_ci95": [
+        96.05283810188088,
+        123.37125140744513
+      ],
+      "calories_within_20pct": 30.18867924528302
+    },
+    "dino": {
+      "n": 319,
+      "calorie_mae": 123.05300976900776,
+      "mae_ci95": [
+        110.8290963967538,
+        136.04415461967307
+      ],
+      "calories_within_20pct": 21.069182389937108
+    },
+    "resnet": {
+      "n": 319,
+      "calorie_mae": 131.4064892386731,
+      "mae_ci95": [
+        118.01465810595518,
+        145.61298102109697
+      ],
+      "calories_within_20pct": 22.0125786163522
+    },
+    "swin": {
+      "n": 319,
+      "calorie_mae": 173.2595324905956,
+      "mae_ci95": [
+        159.0511030761324,
+        188.20060490932119
+      ],
+      "calories_within_20pct": 20.754716981132077
+    }
+  },
+  "no_framing_flags_267": {
+    "luna": {
+      "n": 267,
+      "calorie_mae": 106.939566835206,
+      "mae_ci95": [
+        92.82651669822097,
+        122.2930977196629
+      ],
+      "calories_within_20pct": 31.57894736842105
+    },
+    "dino": {
+      "n": 267,
+      "calorie_mae": 117.66514785688422,
+      "mae_ci95": [
+        103.8557313647813,
+        132.27992739624725
+      ],
+      "calories_within_20pct": 22.55639097744361
+    },
+    "resnet": {
+      "n": 267,
+      "calorie_mae": 124.84331423041755,
+      "mae_ci95": [
+        109.63156234159865,
+        140.08406288781043
+      ],
+      "calories_within_20pct": 24.81203007518797
+    },
+    "swin": {
+      "n": 267,
+      "calorie_mae": 156.39318541836377,
+      "mae_ci95": [
+        142.60321690215275,
+        170.92047070982753
+      ],
+      "calories_within_20pct": 22.18045112781955
+    }
+  },
+  "matched_cached_source_123": {
+    "luna": {
+      "n": 123,
+      "calorie_mae": 110.83753734146343,
+      "mae_ci95": [
+        90.01735012804878,
+        135.60073001727645
+      ],
+      "calories_within_20pct": 29.268292682926827
+    },
+    "dino": {
+      "n": 123,
+      "calorie_mae": 127.20466061397198,
+      "mae_ci95": [
+        105.28726325528096,
+        150.71042195747486
+      ],
+      "calories_within_20pct": 21.951219512195124
+    },
+    "source_luna": {
+      "n": 123,
+      "calorie_mae": 97.53922875609756,
+      "mae_ci95": [
+        83.5294919105691,
+        112.6244214605691
+      ],
+      "calories_within_20pct": 22.76422764227642
+    },
+    "source_dino": {
+      "n": 123,
+      "calorie_mae": 60.1647363527852,
+      "mae_ci95": [
+        48.59338982019003,
+        73.5013198243563
+      ],
+      "calories_within_20pct": 43.90243902439025
+    }
+  },
+  "matched_source_to_synthetic_change_123": {
+    "luna": {
+      "synthetic_minus_source_mae_kcal": 13.298308585365854,
+      "ci95": [
+        -3.122381611382111,
+        33.57348142073168
+      ]
+    },
+    "dino": {
+      "synthetic_minus_source_mae_kcal": 67.0399242611868,
+      "ci95": [
+        49.057636545002055,
+        86.21591718481127
+      ]
+    }
+  },
+  "paired_differences_full_319": {
+    "luna_minus_dino": {
+      "mean_kcal": -14.16882602919585,
+      "ci95": [
+        -30.409828776456116,
+        1.8078852046845173
+      ]
+    },
+    "luna_minus_resnet": {
+      "mean_kcal": -22.522305498861183,
+      "ci95": [
+        -39.61851796262735,
+        -5.051910308916879
+      ]
+    },
+    "luna_minus_swin": {
+      "mean_kcal": -64.3753487507837,
+      "ci95": [
+        -80.87638968129477,
+        -47.67280337304336
+      ]
+    }
+  },
+  "luna_interval_coverage_pct": 55.172413793103445,
+  "source_luna_run": "/Users/csharma/CS/MACS/runs/nutrition5k-200-gpt-6-luna-low-95pct",
+  "synthetic_luna_run": "/Users/csharma/CS/MACS/runs/synthetic-food-eval-20261202/luna",
+  "label_status": "Nutrition5k source-food proxy; synthetic portions not individually validated"
+}

@@ -1,0 +1,3852 @@
+{
+  "dataset": "food_scene_eval_v1",
+  "source": "Published food_scene_eval_v1 archive and Nutrition5k RGB test manifest",
+  "license": "CC BY 4.0",
+  "split": "reference",
+  "seed": 42,
+  "n": 319,
+  "training_mean": {
+    "calories_kcal": 218.9192406373491,
+    "protein_g": 15.070133198324712,
+    "carbs_g": 17.64552520842572,
+    "fat_g": 10.83773960581424
+  },
+  "training_label_count": 4059,
+  "preparation": {
+    "archive_sha256": "cc9dcd0d12e465d17d3a74fb82f29d384a17d126bb4c9f868418a36f13e5ab7a",
+    "source_manifest_sha256": "efc23426ea6079afa0ad9d4fc7aaa9ffcdbb02a752abc797a22bb628ec1de21f",
+    "source_validation": "bulk_approved_not_individually_validated",
+    "synthetic_label_status": "Nutrition5k source-food proxy; portion not individually validated",
+    "paired": true
+  },
+  "samples": [
+    {
+      "id": "scene_001",
+      "image": "../food_scene_eval_v1/source_items/dish_1566502573.png",
+      "image_sha256": "8a4c84ffb340e44794d0f9af35a037c8e477f7e2f39c36f6e6d6c2d2964b613c",
+      "target": {
+        "calories_kcal": 821.510193,
+        "protein_g": 51.18927,
+        "carbs_g": 60.718185,
+        "fat_g": 43.20623
+      },
+      "group_id": "dish_1566502573"
+    },
+    {
+      "id": "scene_002",
+      "image": "../food_scene_eval_v1/source_items/dish_1565811139.png",
+      "image_sha256": "380e29ea308b6d9bb45597ffb49781b87ff6dded4daeb9f0a59a1d6916a3e7fe",
+      "target": {
+        "calories_kcal": 902.200012,
+        "protein_g": 74.731003,
+        "carbs_g": 9.06,
+        "fat_g": 62.632004
+      },
+      "group_id": "dish_1565811139"
+    },
+    {
+      "id": "scene_003",
+      "image": "../food_scene_eval_v1/source_items/dish_1562172643.png",
+      "image_sha256": "064ecc3ccf41d3ac1b866519caa44acfd75a266e8028dd53ae4d073eb7ed4c17",
+      "target": {
+        "calories_kcal": 734.269958,
+        "protein_g": 62.869999,
+        "carbs_g": 17.648001,
+        "fat_g": 42.559998
+      },
+      "group_id": "dish_1562172643"
+    },
+    {
+      "id": "scene_004",
+      "image": "../food_scene_eval_v1/source_items/dish_1563984242.png",
+      "image_sha256": "5318b0f941025652cdf7d538590982c11b0b7d7aa396ba4caac9048597ee230c",
+      "target": {
+        "calories_kcal": 402.117035,
+        "protein_g": 49.407761,
+        "carbs_g": 36.819611,
+        "fat_g": 3.30239
+      },
+      "group_id": "dish_1563984242"
+    },
+    {
+      "id": "scene_005",
+      "image": "../food_scene_eval_v1/source_items/dish_1566414412.png",
+      "image_sha256": "0683af0ecbcd5fce16ff3d2e1794ace29c68e22757c1539d14325c46b764ab43",
+      "target": {
+        "calories_kcal": 920.120422,
+        "protein_g": 85.334846,
+        "carbs_g": 57.062336,
+        "fat_g": 37.812386
+      },
+      "group_id": "dish_1566414412"
+    },
+    {
+      "id": "scene_006",
+      "image": "../food_scene_eval_v1/source_items/dish_1563305513.png",
+      "image_sha256": "a248f4bd2d79299597d4a60ef5f5a4e983917dd2fa3300bdbed531c858969b16",
+      "target": {
+        "calories_kcal": 606.251953,
+        "protein_g": 25.536001,
+        "carbs_g": 76.380005,
+        "fat_g": 21.431999
+      },
+      "group_id": "dish_1563305513"
+    },
+    {
+      "id": "scene_007",
+      "image": "../food_scene_eval_v1/source_items/dish_1565894858.png",
+      "image_sha256": "64b80dc2dc0cfc036192e2e3b402343df5227f66577c536c4b9870e5c78586ea",
+      "target": {
+        "calories_kcal": 132.839996,
+        "protein_g": 1.377,
+        "carbs_g": 17.549999,
+        "fat_g": 6.75
+      },
+      "group_id": "dish_1565894858"
+    },
+    {
+      "id": "scene_008",
+      "image": "../food_scene_eval_v1/source_items/dish_1565035802.png",
+      "image_sha256": "75af73d1dc593f6a2e3664ad886088e8718d4483f678d15a0444da841fab39b6",
+      "target": {
+        "calories_kcal": 69.200005,
+        "protein_g": 3.714,
+        "carbs_g": 14.785,
+        "fat_g": 0.571
+      },
+      "group_id": "dish_1565035802"
+    },
+    {
+      "id": "scene_009",
+      "image": "../food_scene_eval_v1/source_items/dish_1561577848.png",
+      "image_sha256": "43e972f30531a66ecaac6430536f21630bc8a76e491fa41a303dc09eb239d020",
+      "target": {
+        "calories_kcal": 413.34787,
+        "protein_g": 63.12289,
+        "carbs_g": 6.037907,
+        "fat_g": 13.841578
+      },
+      "group_id": "dish_1561577848"
+    },
+    {
+      "id": "scene_010",
+      "image": "../food_scene_eval_v1/source_items/dish_1566850099.png",
+      "image_sha256": "f3d24b934b653cc527887039d35322de5207dc7b115b2852350c89fe7c9bef13",
+      "target": {
+        "calories_kcal": 113.057968,
+        "protein_g": 1.525551,
+        "carbs_g": 4.140735,
+        "fat_g": 10.687347
+      },
+      "group_id": "dish_1566850099"
+    },
+    {
+      "id": "scene_011",
+      "image": "../food_scene_eval_v1/source_items/dish_1563984296.png",
+      "image_sha256": "278e8701ceeb64cb46332c7ca5795484ca71b4966136dce3a68dda47689f5149",
+      "target": {
+        "calories_kcal": 436.337067,
+        "protein_g": 51.177761,
+        "carbs_g": 44.607613,
+        "fat_g": 3.53839
+      },
+      "group_id": "dish_1563984296"
+    },
+    {
+      "id": "scene_012",
+      "image": "../food_scene_eval_v1/source_items/dish_1558376734.png",
+      "image_sha256": "bd6001e79e899025c38eec33645389175d278e647fa254bd0968eb8f2f4bab2c",
+      "target": {
+        "calories_kcal": 206.76001,
+        "protein_g": 11.58,
+        "carbs_g": 2.52,
+        "fat_g": 16.380001
+      },
+      "group_id": "dish_1558376734"
+    },
+    {
+      "id": "scene_013",
+      "image": "../food_scene_eval_v1/source_items/dish_1561667238.png",
+      "image_sha256": "3daffc57eb56b5dae0daba956e65aac82c6c449c93205bcb9ebeacd0299ce641",
+      "target": {
+        "calories_kcal": 268.80484,
+        "protein_g": 23.481403,
+        "carbs_g": 15.250226,
+        "fat_g": 12.344784
+      },
+      "group_id": "dish_1561667238"
+    },
+    {
+      "id": "scene_014",
+      "image": "../food_scene_eval_v1/source_items/dish_1564773903.png",
+      "image_sha256": "c81c0ddd6c219226a4cac9744e0af96020f9f9f94ea2008feafc4ea72297276f",
+      "target": {
+        "calories_kcal": 316.827545,
+        "protein_g": 19.580328,
+        "carbs_g": 25.091196,
+        "fat_g": 16.086779
+      },
+      "group_id": "dish_1564773903"
+    },
+    {
+      "id": "scene_015",
+      "image": "../food_scene_eval_v1/source_items/dish_1567007848.png",
+      "image_sha256": "5ef634c3b9e348d9e4d1435df6b7d2786763631a66ccb859f564e63b2229c3c4",
+      "target": {
+        "calories_kcal": 100.300003,
+        "protein_g": 1.655,
+        "carbs_g": 24.836,
+        "fat_g": 0.58
+      },
+      "group_id": "dish_1567007848"
+    },
+    {
+      "id": "scene_016",
+      "image": "../food_scene_eval_v1/source_items/dish_1562703382.png",
+      "image_sha256": "ce7835f5c9ccd88c107fa39a1b5a4b44a0429d6b7880c9fe02b5e21def0c3e48",
+      "target": {
+        "calories_kcal": 203.869995,
+        "protein_g": 6.989,
+        "carbs_g": 31.320002,
+        "fat_g": 5.887001
+      },
+      "group_id": "dish_1562703382"
+    },
+    {
+      "id": "scene_017",
+      "image": "../food_scene_eval_v1/source_items/dish_1563551164.png",
+      "image_sha256": "5a095a824d19ae5000bc5a140310cda2e0c2258ebc1aff4ccd1238789b0331ae",
+      "target": {
+        "calories_kcal": 339.756073,
+        "protein_g": 17.756741,
+        "carbs_g": 46.757149,
+        "fat_g": 8.327854
+      },
+      "group_id": "dish_1563551164"
+    },
+    {
+      "id": "scene_019",
+      "image": "../food_scene_eval_v1/source_items/dish_1557936599.png",
+      "image_sha256": "3400226ec39a69615efd4d6a31bc7c0f24954449fc93de671026ce691d523078",
+      "target": {
+        "calories_kcal": 22.049999,
+        "protein_g": 1.512,
+        "carbs_g": 4.41,
+        "fat_g": 0.252
+      },
+      "group_id": "dish_1557936599"
+    },
+    {
+      "id": "scene_020",
+      "image": "../food_scene_eval_v1/source_items/dish_1564773847.png",
+      "image_sha256": "a96572a57c178c164b24f7e08cf5c1bd8d8b5d4370fbc3269e88cbbc68a6c8e7",
+      "target": {
+        "calories_kcal": 238.027573,
+        "protein_g": 17.603327,
+        "carbs_g": 5.8212,
+        "fat_g": 15.737777
+      },
+      "group_id": "dish_1564773847"
+    },
+    {
+      "id": "scene_021",
+      "image": "../food_scene_eval_v1/source_items/dish_1557937335.png",
+      "image_sha256": "4a96b5bc6abe9707acd8aac1219508429cbb5ef2748009aa1d4bbb6e3f7ccaca",
+      "target": {
+        "calories_kcal": 47.158001,
+        "protein_g": 0.608,
+        "carbs_g": 11.172,
+        "fat_g": 0.076
+      },
+      "group_id": "dish_1557937335"
+    },
+    {
+      "id": "scene_022",
+      "image": "../food_scene_eval_v1/source_items/dish_1565986702.png",
+      "image_sha256": "be5a66530f75b54d7bba0058964752b5aca97f73ecfc0896e7ea9e9a13cd261f",
+      "target": {
+        "calories_kcal": 211.343994,
+        "protein_g": 27.831074,
+        "carbs_g": 6.954482,
+        "fat_g": 24.373022
+      },
+      "group_id": "dish_1565986702"
+    },
+    {
+      "id": "scene_023",
+      "image": "../food_scene_eval_v1/source_items/dish_1565811091.png",
+      "image_sha256": "d4ec2eaa5c374b1029e2e2221e73dbe60ef00b60e6dbeb35946d2aa37861349b",
+      "target": {
+        "calories_kcal": 504.400024,
+        "protein_g": 74.731003,
+        "carbs_g": 9.06,
+        "fat_g": 17.632
+      },
+      "group_id": "dish_1565811091"
+    },
+    {
+      "id": "scene_024",
+      "image": "../food_scene_eval_v1/source_items/dish_1563897087.png",
+      "image_sha256": "25fb43a4aa121708035123c59b984c6b0d43c94d6bd59d6bd3568d2d31b2900d",
+      "target": {
+        "calories_kcal": 102.440002,
+        "protein_g": 15.196,
+        "carbs_g": 8.169001,
+        "fat_g": 0.67
+      },
+      "group_id": "dish_1563897087"
+    },
+    {
+      "id": "scene_025",
+      "image": "../food_scene_eval_v1/source_items/dish_1565638550.png",
+      "image_sha256": "3c553d34b612a9001f6457d31d4e4c6561e77f026de37fa56483141de52b1a3e",
+      "target": {
+        "calories_kcal": 277.656799,
+        "protein_g": 30.124464,
+        "carbs_g": 10.055079,
+        "fat_g": 12.71771
+      },
+      "group_id": "dish_1565638550"
+    },
+    {
+      "id": "scene_026",
+      "image": "../food_scene_eval_v1/source_items/dish_1563909580.png",
+      "image_sha256": "14e42294b03abbae995cc88f48446a6767c7871f59695777e6cfb5399b867dfd",
+      "target": {
+        "calories_kcal": 544.311523,
+        "protein_g": 18.481764,
+        "carbs_g": 74.144119,
+        "fat_g": 20.122177
+      },
+      "group_id": "dish_1563909580"
+    },
+    {
+      "id": "scene_027",
+      "image": "../food_scene_eval_v1/source_items/dish_1565117429.png",
+      "image_sha256": "0e505f0ae64cabd5327312e2e7cca36ee54d1d988d872c1f4de7ed57cf8f7032",
+      "target": {
+        "calories_kcal": 390.872986,
+        "protein_g": 16.464001,
+        "carbs_g": 49.245003,
+        "fat_g": 13.818
+      },
+      "group_id": "dish_1565117429"
+    },
+    {
+      "id": "scene_028",
+      "image": "../food_scene_eval_v1/source_items/dish_1558635489.png",
+      "image_sha256": "d104ddea7bf3b4540952960fde6bd3bfd116e4569ca95000ffbdece711a21bf1",
+      "target": {
+        "calories_kcal": 78.514,
+        "protein_g": 2.294,
+        "carbs_g": 16.280001,
+        "fat_g": 1.776
+      },
+      "group_id": "dish_1558635489"
+    },
+    {
+      "id": "scene_029",
+      "image": "../food_scene_eval_v1/source_items/dish_1563221086.png",
+      "image_sha256": "d58adf506bdc0810dd3ff07d3c9ec2a7ee1da83dd23906624cbbc7f0e53c1bca",
+      "target": {
+        "calories_kcal": 328.277618,
+        "protein_g": 28.917324,
+        "carbs_g": 12.389885,
+        "fat_g": 18.227091
+      },
+      "group_id": "dish_1563221086"
+    },
+    {
+      "id": "scene_030",
+      "image": "../food_scene_eval_v1/source_items/dish_1566328724.png",
+      "image_sha256": "d6f1c4eb86cf70b21b10f5c86ccc56cc459154df6a3c24b088a9948dd35dd5c5",
+      "target": {
+        "calories_kcal": 275.549988,
+        "protein_g": 51.77,
+        "carbs_g": 0.0,
+        "fat_g": 6.012
+      },
+      "group_id": "dish_1566328724"
+    },
+    {
+      "id": "scene_031",
+      "image": "../food_scene_eval_v1/source_items/dish_1563208412.png",
+      "image_sha256": "66b8979d0224b07be332a6f48e5fecccbfe25d5f071d953be99767457114bbab",
+      "target": {
+        "calories_kcal": 62.400002,
+        "protein_g": 5.46,
+        "carbs_g": 1.17,
+        "fat_g": 3.9
+      },
+      "group_id": "dish_1563208412"
+    },
+    {
+      "id": "scene_032",
+      "image": "../food_scene_eval_v1/source_items/dish_1558641320.png",
+      "image_sha256": "f7c3f0fc45767264dfec06617379e8848db59b5fc9c8c123e40b1a37bfc34179",
+      "target": {
+        "calories_kcal": 211.589996,
+        "protein_g": 4.52,
+        "carbs_g": 49.055996,
+        "fat_g": 3.092
+      },
+      "group_id": "dish_1558641320"
+    },
+    {
+      "id": "scene_033",
+      "image": "../food_scene_eval_v1/source_items/dish_1563984199.png",
+      "image_sha256": "7a1efdf5f78956ceb4e5c13aceceefd2a52d9237b4e15d98426f383a71af4915",
+      "target": {
+        "calories_kcal": 322.679993,
+        "protein_g": 48.598003,
+        "carbs_g": 22.243999,
+        "fat_g": 1.278
+      },
+      "group_id": "dish_1563984199"
+    },
+    {
+      "id": "scene_034",
+      "image": "../food_scene_eval_v1/source_items/dish_1561393764.png",
+      "image_sha256": "a7f31c1a74dbd2c68ed9d93fe5db5f388b19f16e35719f68fd054b3465c9aaf5",
+      "target": {
+        "calories_kcal": 280.799988,
+        "protein_g": 19.066,
+        "carbs_g": 5.524,
+        "fat_g": 20.096001
+      },
+      "group_id": "dish_1561393764"
+    },
+    {
+      "id": "scene_035",
+      "image": "../food_scene_eval_v1/source_items/dish_1557862345.png",
+      "image_sha256": "9bb881a94badc4b005a2f7eec9c7ae07871d7e085aa432abd6765d0a270dbefa",
+      "target": {
+        "calories_kcal": 103.949997,
+        "protein_g": 19.530001,
+        "carbs_g": 0.0,
+        "fat_g": 2.268
+      },
+      "group_id": "dish_1557862345"
+    },
+    {
+      "id": "scene_036",
+      "image": "../food_scene_eval_v1/source_items/dish_1562168673.png",
+      "image_sha256": "8d8981601b5c73828976cc0d4ad3e21fce86ab388683cfa821e457a125737483",
+      "target": {
+        "calories_kcal": 56.354836,
+        "protein_g": 1.229,
+        "carbs_g": 8.614903,
+        "fat_g": 2.270678
+      },
+      "group_id": "dish_1562168673"
+    },
+    {
+      "id": "scene_037",
+      "image": "../food_scene_eval_v1/source_items/dish_1563220987.png",
+      "image_sha256": "e3c29090de323cd6ab709f711eec18636d23fafcc942fb79d54016535e84bac9",
+      "target": {
+        "calories_kcal": 224.987503,
+        "protein_g": 22.457699,
+        "carbs_g": 4.072388,
+        "fat_g": 12.479591
+      },
+      "group_id": "dish_1563220987"
+    },
+    {
+      "id": "scene_038",
+      "image": "../food_scene_eval_v1/source_items/dish_1564428181.png",
+      "image_sha256": "20e391495371f02c95aaa9b66c9884ded63e2618f7152cbe3a43b5b912c3a4bb",
+      "target": {
+        "calories_kcal": 510.05069,
+        "protein_g": 34.305462,
+        "carbs_g": 20.955044,
+        "fat_g": 32.323368
+      },
+      "group_id": "dish_1564428181"
+    },
+    {
+      "id": "scene_039",
+      "image": "../food_scene_eval_v1/source_items/dish_1563551105.png",
+      "image_sha256": "d65fb7ba1db218780b9e31e63f0cb45ba38d3e93e34c88721468449787cd6215",
+      "target": {
+        "calories_kcal": 194.399994,
+        "protein_g": 6.7104,
+        "carbs_g": 29.016001,
+        "fat_g": 5.76
+      },
+      "group_id": "dish_1563551105"
+    },
+    {
+      "id": "scene_040",
+      "image": "../food_scene_eval_v1/source_items/dish_1568305257.png",
+      "image_sha256": "a1c504bf2592630875fcdc05197b87bd9cae1710d5c792b3fe302d3db0324b53",
+      "target": {
+        "calories_kcal": 837.147766,
+        "protein_g": 52.072983,
+        "carbs_g": 9.31325,
+        "fat_g": 65.496887
+      },
+      "group_id": "dish_1568305257"
+    },
+    {
+      "id": "scene_041",
+      "image": "../food_scene_eval_v1/source_items/dish_1560526552.png",
+      "image_sha256": "53b530e97b5b2a3156197af1e23e4cdf380a5af27c8d90ba75e68235d7d0f73f",
+      "target": {
+        "calories_kcal": 359.240814,
+        "protein_g": 14.592025,
+        "carbs_g": 28.019247,
+        "fat_g": 21.782129
+      },
+      "group_id": "dish_1560526552"
+    },
+    {
+      "id": "scene_042",
+      "image": "../food_scene_eval_v1/source_items/dish_1561393741.png",
+      "image_sha256": "f806a7d123e45338139e5c674a407bf81428f6b629276b823568023e152552a7",
+      "target": {
+        "calories_kcal": 188.830002,
+        "protein_g": 12.776,
+        "carbs_g": 5.286,
+        "fat_g": 12.956
+      },
+      "group_id": "dish_1561393741"
+    },
+    {
+      "id": "scene_043",
+      "image": "../food_scene_eval_v1/source_items/dish_1558719570.png",
+      "image_sha256": "6734c1c826873f776d36fe32f946b3166b20a0f6911257ec3bf04d74df1a009f",
+      "target": {
+        "calories_kcal": 74.360001,
+        "protein_g": 0.429,
+        "carbs_g": 20.02,
+        "fat_g": 0.286
+      },
+      "group_id": "dish_1558719570"
+    },
+    {
+      "id": "scene_044",
+      "image": "../food_scene_eval_v1/source_items/dish_1563208439.png",
+      "image_sha256": "634de38bbdfdc581e19c62626fd11e8bc70932045ace92c200a88427210aaa78",
+      "target": {
+        "calories_kcal": 92.610001,
+        "protein_g": 6.144,
+        "carbs_g": 8.009999,
+        "fat_g": 4.299
+      },
+      "group_id": "dish_1563208439"
+    },
+    {
+      "id": "scene_045",
+      "image": "../food_scene_eval_v1/source_items/dish_1558549413.png",
+      "image_sha256": "1117f6753af328342c8020f19f3caec52b7b6fe02bf280da32d759e038767331",
+      "target": {
+        "calories_kcal": 682.15802,
+        "protein_g": 26.432001,
+        "carbs_g": 26.785999,
+        "fat_g": 58.41
+      },
+      "group_id": "dish_1558549413"
+    },
+    {
+      "id": "scene_046",
+      "image": "../food_scene_eval_v1/source_items/dish_1563897938.png",
+      "image_sha256": "f7bd99810d8ceed350a91483436384540f7c254a12f01d230e9acdb90618cef6",
+      "target": {
+        "calories_kcal": 54.099998,
+        "protein_g": 3.7,
+        "carbs_g": 0.14,
+        "fat_g": 4.2
+      },
+      "group_id": "dish_1563897938"
+    },
+    {
+      "id": "scene_047",
+      "image": "../food_scene_eval_v1/source_items/dish_1563897047.png",
+      "image_sha256": "7f3a908b5d2ad8a4efcc7f7fe72be18a6b9dff2dca008a5675664abb1b4bf2d6",
+      "target": {
+        "calories_kcal": 66.040001,
+        "protein_g": 12.7,
+        "carbs_g": 0.889,
+        "fat_g": 0.254
+      },
+      "group_id": "dish_1563897047"
+    },
+    {
+      "id": "scene_048",
+      "image": "../food_scene_eval_v1/source_items/dish_1564689168.png",
+      "image_sha256": "9e40bd219321e2ee934fc67f76fcb2afff74e6ff1fc0d984e253d07f6a26edf7",
+      "target": {
+        "calories_kcal": 352.946991,
+        "protein_g": 15.081212,
+        "carbs_g": 17.726831,
+        "fat_g": 27.541552
+      },
+      "group_id": "dish_1564689168"
+    },
+    {
+      "id": "scene_049",
+      "image": "../food_scene_eval_v1/source_items/dish_1558376437.png",
+      "image_sha256": "fbe11d568b8b583380af317925bc01e4e3693a418109b3ac43120b321f9b4eff",
+      "target": {
+        "calories_kcal": 13.26,
+        "protein_g": 0.312,
+        "carbs_g": 3.12,
+        "fat_g": 0.078
+      },
+      "group_id": "dish_1558376437"
+    },
+    {
+      "id": "scene_053",
+      "image": "../food_scene_eval_v1/source_items/dish_1558722125.png",
+      "image_sha256": "f954b3208adfb66a519808b82ec361dd3ef2599f9349e9e4b3cdcc75119fa283",
+      "target": {
+        "calories_kcal": 497.166016,
+        "protein_g": 19.264,
+        "carbs_g": 19.521999,
+        "fat_g": 42.57
+      },
+      "group_id": "dish_1558722125"
+    },
+    {
+      "id": "scene_054",
+      "image": "../food_scene_eval_v1/source_items/dish_1565638478.png",
+      "image_sha256": "5194bc996b0e63d722b429c11a2bdd1bbf1dfc9a92aa24099e52cd9a516697dd",
+      "target": {
+        "calories_kcal": 47.615753,
+        "protein_g": 1.59705,
+        "carbs_g": 6.21075,
+        "fat_g": 2.363725
+      },
+      "group_id": "dish_1565638478"
+    },
+    {
+      "id": "scene_055",
+      "image": "../food_scene_eval_v1/source_items/dish_1563221157.png",
+      "image_sha256": "4b8ca73536b643b7cb0f6a080a83cc6d800eacbe2893e206701c833c6c786ca0",
+      "target": {
+        "calories_kcal": 418.152008,
+        "protein_g": 33.805244,
+        "carbs_g": 23.968084,
+        "fat_g": 21.499546
+      },
+      "group_id": "dish_1563221157"
+    },
+    {
+      "id": "scene_056",
+      "image": "../food_scene_eval_v1/source_items/dish_1566850142.png",
+      "image_sha256": "f4fdaaed422c4a44a1fbbd9e11c1c8c8f6288835343db68d0dddc968fd4c5d48",
+      "target": {
+        "calories_kcal": 464.951172,
+        "protein_g": 35.226067,
+        "carbs_g": 9.052546,
+        "fat_g": 31.75317
+      },
+      "group_id": "dish_1566850142"
+    },
+    {
+      "id": "scene_057",
+      "image": "../food_scene_eval_v1/source_items/dish_1558461760.png",
+      "image_sha256": "e0c5253dcd0405f89784796639314a8b0d962215fc392034858b2b0c0b2a9501",
+      "target": {
+        "calories_kcal": 10.98,
+        "protein_g": 0.549,
+        "carbs_g": 2.379,
+        "fat_g": 0.122
+      },
+      "group_id": "dish_1558461760"
+    },
+    {
+      "id": "scene_058",
+      "image": "../food_scene_eval_v1/source_items/dish_1560368019.png",
+      "image_sha256": "9cc29c807fe530da7eed4329036c7f5ae45ad3af5eeb29b30dd46bc14e791d2d",
+      "target": {
+        "calories_kcal": 436.965942,
+        "protein_g": 26.125687,
+        "carbs_g": 49.96254,
+        "fat_g": 21.659855
+      },
+      "group_id": "dish_1560368019"
+    },
+    {
+      "id": "scene_059",
+      "image": "../food_scene_eval_v1/source_items/dish_1562790855.png",
+      "image_sha256": "75bfb058523918424f558f557b263804c2a294293881fa728b11082d6b390dd4",
+      "target": {
+        "calories_kcal": 739.376465,
+        "protein_g": 78.431671,
+        "carbs_g": 23.783417,
+        "fat_g": 67.884842
+      },
+      "group_id": "dish_1562790855"
+    },
+    {
+      "id": "scene_060",
+      "image": "../food_scene_eval_v1/source_items/dish_1557861216.png",
+      "image_sha256": "e8070b03dc07d5f65bdef10b0ef7738c01413e9ce113c5a5255dd0e7aa353275",
+      "target": {
+        "calories_kcal": 0.0,
+        "protein_g": 0.0,
+        "carbs_g": 0.0,
+        "fat_g": 0.0
+      },
+      "group_id": "dish_1557861216"
+    },
+    {
+      "id": "scene_061",
+      "image": "../food_scene_eval_v1/source_items/dish_1558639787.png",
+      "image_sha256": "d6c6f2f9749620979295f4d95213f9c3a28608d0b0fc93255417667e8d50a98d",
+      "target": {
+        "calories_kcal": 24.75,
+        "protein_g": 1.782,
+        "carbs_g": 4.95,
+        "fat_g": 0.297
+      },
+      "group_id": "dish_1558639787"
+    },
+    {
+      "id": "scene_062",
+      "image": "../food_scene_eval_v1/source_items/dish_1562009894.png",
+      "image_sha256": "c1de8032d97cd371dbd18b0f0f46690e53dbd5b2eb6616f957967d013d629e90",
+      "target": {
+        "calories_kcal": 244.80722,
+        "protein_g": 5.628496,
+        "carbs_g": 29.885567,
+        "fat_g": 12.012504
+      },
+      "group_id": "dish_1562009894"
+    },
+    {
+      "id": "scene_063",
+      "image": "../food_scene_eval_v1/source_items/dish_1565123816.png",
+      "image_sha256": "b3a45d9497c42e8b4388922de91e32338f1ef23e3b36d989841be374815167ba",
+      "target": {
+        "calories_kcal": 250.916733,
+        "protein_g": 19.241669,
+        "carbs_g": 13.950899,
+        "fat_g": 12.352043
+      },
+      "group_id": "dish_1565123816"
+    },
+    {
+      "id": "scene_064",
+      "image": "../food_scene_eval_v1/source_items/dish_1558639440.png",
+      "image_sha256": "254c46904b7205a39add74dd80f291b358a85350702a2707b5d365e7c8ea6dd4",
+      "target": {
+        "calories_kcal": 60.32,
+        "protein_g": 0.348,
+        "carbs_g": 16.24,
+        "fat_g": 0.232
+      },
+      "group_id": "dish_1558639440"
+    },
+    {
+      "id": "scene_065",
+      "image": "../food_scene_eval_v1/source_items/dish_1562009810.png",
+      "image_sha256": "2c06305c13f6d47d08e2ed09b6333d28621d4185fbaf682843b162ffa2964753",
+      "target": {
+        "calories_kcal": 119.880005,
+        "protein_g": 2.808,
+        "carbs_g": 24.84,
+        "fat_g": 0.972
+      },
+      "group_id": "dish_1562009810"
+    },
+    {
+      "id": "scene_066",
+      "image": "../food_scene_eval_v1/source_items/dish_1562774206.png",
+      "image_sha256": "9f501cbb00ec5a35f1f38cc9a85ff349d88a4359e0f206de59a7a6dfa703d908",
+      "target": {
+        "calories_kcal": 298.76355,
+        "protein_g": 12.147001,
+        "carbs_g": 26.31213,
+        "fat_g": 16.548098
+      },
+      "group_id": "dish_1562774206"
+    },
+    {
+      "id": "scene_067",
+      "image": "../food_scene_eval_v1/source_items/dish_1560801829.png",
+      "image_sha256": "acd5ce84c4af27bb01bf098708fc32a1e9d48c3e359be4de34981e2c4c2dafb4",
+      "target": {
+        "calories_kcal": 256.89563,
+        "protein_g": 11.184874,
+        "carbs_g": 30.348633,
+        "fat_g": 10.540594
+      },
+      "group_id": "dish_1560801829"
+    },
+    {
+      "id": "scene_068",
+      "image": "../food_scene_eval_v1/source_items/dish_1561578775.png",
+      "image_sha256": "eac7037783d4ec850abe6147ddc488d6c69c97cc6b6db4bef9cad6ce3cb294df",
+      "target": {
+        "calories_kcal": 295.148987,
+        "protein_g": 12.432,
+        "carbs_g": 37.185001,
+        "fat_g": 10.434
+      },
+      "group_id": "dish_1561578775"
+    },
+    {
+      "id": "scene_069",
+      "image": "../food_scene_eval_v1/source_items/dish_1563389548.png",
+      "image_sha256": "bb7971e43076da39b783a637ded5cfc2924e3b34996ffd2c13572c080d5f10af",
+      "target": {
+        "calories_kcal": 438.828003,
+        "protein_g": 43.843998,
+        "carbs_g": 0.194,
+        "fat_g": 28.906
+      },
+      "group_id": "dish_1563389548"
+    },
+    {
+      "id": "scene_070",
+      "image": "../food_scene_eval_v1/source_items/dish_1566587102.png",
+      "image_sha256": "fab073dd23770c5a6730c425fa5c2890e5203effed0ce5ef22e43405f770939d",
+      "target": {
+        "calories_kcal": 213.599411,
+        "protein_g": 27.147421,
+        "carbs_g": 8.090585,
+        "fat_g": 7.505935
+      },
+      "group_id": "dish_1566587102"
+    },
+    {
+      "id": "scene_071",
+      "image": "../food_scene_eval_v1/source_items/dish_1558635546.png",
+      "image_sha256": "fac2fcf4b62d51a9652745fb3c0bf0bf62a0927f4d38369d9920cf14ad2842c0",
+      "target": {
+        "calories_kcal": 60.839996,
+        "protein_g": 0.351,
+        "carbs_g": 16.379999,
+        "fat_g": 0.234
+      },
+      "group_id": "dish_1558635546"
+    },
+    {
+      "id": "scene_072",
+      "image": "../food_scene_eval_v1/source_items/dish_1562008936.png",
+      "image_sha256": "2d1c5db6c8d925304992018cc75348c8ef9d8c15572bc692b5c6e7cf73c5450b",
+      "target": {
+        "calories_kcal": 57.639999,
+        "protein_g": 4.192,
+        "carbs_g": 5.633,
+        "fat_g": 2.751
+      },
+      "group_id": "dish_1562008936"
+    },
+    {
+      "id": "scene_073",
+      "image": "../food_scene_eval_v1/source_items/dish_1566414225.png",
+      "image_sha256": "2bf487fdc44987937870144d4d9b7d6092d5775f7a32ef6dc01d53a67a037a47",
+      "target": {
+        "calories_kcal": 125.182129,
+        "protein_g": 3.759223,
+        "carbs_g": 17.941746,
+        "fat_g": 4.186408
+      },
+      "group_id": "dish_1566414225"
+    },
+    {
+      "id": "scene_074",
+      "image": "../food_scene_eval_v1/source_items/dish_1562690917.png",
+      "image_sha256": "afb631fb72bec077453b61cd4277383cf63fb5dab31ebf454d48bccae2491263",
+      "target": {
+        "calories_kcal": 69.061707,
+        "protein_g": 1.461342,
+        "carbs_g": 14.426828,
+        "fat_g": 1.301829
+      },
+      "group_id": "dish_1562690917"
+    },
+    {
+      "id": "scene_075",
+      "image": "../food_scene_eval_v1/source_items/dish_1565034681.png",
+      "image_sha256": "d64fea672684e18e9f257c2c1ca40b096ee39bc667dd3e8dd2d23fb827fcbd19",
+      "target": {
+        "calories_kcal": 323.553284,
+        "protein_g": 10.422204,
+        "carbs_g": 29.18774,
+        "fat_g": 18.93251
+      },
+      "group_id": "dish_1565034681"
+    },
+    {
+      "id": "scene_076",
+      "image": "../food_scene_eval_v1/source_items/dish_1565123845.png",
+      "image_sha256": "19c1b5e0754c116085e78085a258238678521557991a30ca55f7fd3ec0943adb",
+      "target": {
+        "calories_kcal": 268.661774,
+        "protein_g": 20.015167,
+        "carbs_g": 17.499899,
+        "fat_g": 12.761543
+      },
+      "group_id": "dish_1565123845"
+    },
+    {
+      "id": "scene_077",
+      "image": "../food_scene_eval_v1/source_items/dish_1558718610.png",
+      "image_sha256": "e9fd3f28197b4b9561d69ea4b5d8249e37d2f1f5ad75d27b347b2d4acea6616e",
+      "target": {
+        "calories_kcal": 113.527,
+        "protein_g": 3.317,
+        "carbs_g": 23.539999,
+        "fat_g": 2.568
+      },
+      "group_id": "dish_1558718610"
+    },
+    {
+      "id": "scene_078",
+      "image": "../food_scene_eval_v1/source_items/dish_1563998323.png",
+      "image_sha256": "1f3cda35d4522673d277082a51a2c9f40237d5348839763734830725cfaa2e7d",
+      "target": {
+        "calories_kcal": 634.505066,
+        "protein_g": 52.964516,
+        "carbs_g": 35.302532,
+        "fat_g": 32.486301
+      },
+      "group_id": "dish_1563998323"
+    },
+    {
+      "id": "scene_079",
+      "image": "../food_scene_eval_v1/source_items/dish_1558375732.png",
+      "image_sha256": "6d08ce05ecb1f044d198ccb1d001c8dcfac0677cfc92e65431ab95a0fcd3d110",
+      "target": {
+        "calories_kcal": 45.540001,
+        "protein_g": 0.462,
+        "carbs_g": 11.88,
+        "fat_g": 0.132
+      },
+      "group_id": "dish_1558375732"
+    },
+    {
+      "id": "scene_080",
+      "image": "../food_scene_eval_v1/source_items/dish_1566851677.png",
+      "image_sha256": "fbec9107b2a04020975fdbc7f49f84dfe00fd9321d6901640f09e678b8d09103",
+      "target": {
+        "calories_kcal": 354.773834,
+        "protein_g": 16.523363,
+        "carbs_g": 45.332054,
+        "fat_g": 12.628245
+      },
+      "group_id": "dish_1566851677"
+    },
+    {
+      "id": "scene_081",
+      "image": "../food_scene_eval_v1/source_items/dish_1566849955.png",
+      "image_sha256": "c12956b8160e592344ce3e745565374974c50a9cecc9580d1adc570762ba980f",
+      "target": {
+        "calories_kcal": 147.169998,
+        "protein_g": 2.621,
+        "carbs_g": 20.534,
+        "fat_g": 7.563
+      },
+      "group_id": "dish_1566849955"
+    },
+    {
+      "id": "scene_082",
+      "image": "../food_scene_eval_v1/source_items/dish_1566501594.png",
+      "image_sha256": "34578071b1a46be01d8e6c9eb641279a66454ea67d7ca9da91ac7283311c5a0e",
+      "target": {
+        "calories_kcal": 508.048981,
+        "protein_g": 6.758,
+        "carbs_g": 54.281998,
+        "fat_g": 31.391998
+      },
+      "group_id": "dish_1566501594"
+    },
+    {
+      "id": "scene_083",
+      "image": "../food_scene_eval_v1/source_items/dish_1559849497.png",
+      "image_sha256": "570f8fa6675b70a1455a06ae2c6474465e4625a5aebf595b2c7a474c4abd032d",
+      "target": {
+        "calories_kcal": 521.433044,
+        "protein_g": 15.014,
+        "carbs_g": 58.438999,
+        "fat_g": 30.552
+      },
+      "group_id": "dish_1559849497"
+    },
+    {
+      "id": "scene_084",
+      "image": "../food_scene_eval_v1/source_items/dish_1564687090.png",
+      "image_sha256": "7586e5ed506354b90c431a9e4ceeae0888d85e2945c7ef7d5196c3fc97681626",
+      "target": {
+        "calories_kcal": 498.018677,
+        "protein_g": 38.089466,
+        "carbs_g": 40.485527,
+        "fat_g": 32.74007
+      },
+      "group_id": "dish_1564687090"
+    },
+    {
+      "id": "scene_085",
+      "image": "../food_scene_eval_v1/source_items/dish_1560801773.png",
+      "image_sha256": "b60da126c91d7e7edc3e4e079a01d83913c964873110107187b15f70418e6013",
+      "target": {
+        "calories_kcal": 13.5,
+        "protein_g": 0.972,
+        "carbs_g": 2.7,
+        "fat_g": 0.162
+      },
+      "group_id": "dish_1560801773"
+    },
+    {
+      "id": "scene_086",
+      "image": "../food_scene_eval_v1/source_items/dish_1561662190.png",
+      "image_sha256": "dff9077c47c36acbff08c09c993cb6391ed59e449734fc1cf91ed9a9b13659ed",
+      "target": {
+        "calories_kcal": 117.318321,
+        "protein_g": 2.39816,
+        "carbs_g": 18.392817,
+        "fat_g": 3.98708
+      },
+      "group_id": "dish_1561662190"
+    },
+    {
+      "id": "scene_087",
+      "image": "../food_scene_eval_v1/source_items/dish_1559841950.png",
+      "image_sha256": "bd43b2ad0d6332230a837aa9c230499d43c643a66217d1232720b3aab26dfcfa",
+      "target": {
+        "calories_kcal": 11.2,
+        "protein_g": 0.768,
+        "carbs_g": 2.24,
+        "fat_g": 0.128
+      },
+      "group_id": "dish_1559841950"
+    },
+    {
+      "id": "scene_088",
+      "image": "../food_scene_eval_v1/source_items/dish_1563898019.png",
+      "image_sha256": "3eaeb4d810d4185a65b4fb4654f40fbe76a3f06af09917960a140dcb0f544ba8",
+      "target": {
+        "calories_kcal": 343.977386,
+        "protein_g": 24.180925,
+        "carbs_g": 10.499256,
+        "fat_g": 22.634478
+      },
+      "group_id": "dish_1563898019"
+    },
+    {
+      "id": "scene_089",
+      "image": "../food_scene_eval_v1/source_items/dish_1565811025.png",
+      "image_sha256": "ec975411d0ce85db3c23c9a232332c9ada26cdfeea042a145d19e8ae2456ed1c",
+      "target": {
+        "calories_kcal": 361.050018,
+        "protein_g": 65.377998,
+        "carbs_g": 4.36,
+        "fat_g": 7.668
+      },
+      "group_id": "dish_1565811025"
+    },
+    {
+      "id": "scene_090",
+      "image": "../food_scene_eval_v1/source_items/dish_1561654392.png",
+      "image_sha256": "ef8ccb85edbb7b615e42c2796ada5e559f1863375ba3a4182770acdaaac80a3a",
+      "target": {
+        "calories_kcal": 494.065491,
+        "protein_g": 30.914278,
+        "carbs_g": 13.55521,
+        "fat_g": 35.081356
+      },
+      "group_id": "dish_1561654392"
+    },
+    {
+      "id": "scene_091",
+      "image": "../food_scene_eval_v1/source_items/dish_1559578579.png",
+      "image_sha256": "8ed8dc2d0b4f42234050a93fe9606afead00fd43cf41b27c65019d23daf8d5f5",
+      "target": {
+        "calories_kcal": 142.579987,
+        "protein_g": 8.895,
+        "carbs_g": 4.722,
+        "fat_g": 9.825
+      },
+      "group_id": "dish_1559578579"
+    },
+    {
+      "id": "scene_092",
+      "image": "../food_scene_eval_v1/source_items/dish_1557936645.png",
+      "image_sha256": "bc603ffc2b5c6b589e1d9e62268d7dc1768c883e984a50989f9b4a070c0951d0",
+      "target": {
+        "calories_kcal": 11.88,
+        "protein_g": 0.252,
+        "carbs_g": 2.88,
+        "fat_g": 0.108
+      },
+      "group_id": "dish_1557936645"
+    },
+    {
+      "id": "scene_093",
+      "image": "../food_scene_eval_v1/source_items/dish_1558031133.png",
+      "image_sha256": "14d6dec483346a416e679a3934594229afc7fa7dddf1f7e9de577ab3229bf8e1",
+      "target": {
+        "calories_kcal": 136.51001,
+        "protein_g": 1.76,
+        "carbs_g": 32.34,
+        "fat_g": 0.22
+      },
+      "group_id": "dish_1558031133"
+    },
+    {
+      "id": "scene_094",
+      "image": "../food_scene_eval_v1/source_items/dish_1563295044.png",
+      "image_sha256": "87e83110a77b524caf13c52c96ee1e0a85ddb9dc0eadf7fb9c2960b350e1ff5c",
+      "target": {
+        "calories_kcal": 241.975372,
+        "protein_g": 7.933867,
+        "carbs_g": 25.845209,
+        "fat_g": 12.167227
+      },
+      "group_id": "dish_1563295044"
+    },
+    {
+      "id": "scene_095",
+      "image": "../food_scene_eval_v1/source_items/dish_1558110385.png",
+      "image_sha256": "2f314945d20f59fcb0e9435a9eac0c7062e8c18d5f5a93cf19115e9cef6c2719",
+      "target": {
+        "calories_kcal": 52.869999,
+        "protein_g": 4.25,
+        "carbs_g": 0.408,
+        "fat_g": 3.57
+      },
+      "group_id": "dish_1558110385"
+    },
+    {
+      "id": "scene_096",
+      "image": "../food_scene_eval_v1/source_items/dish_1565898361.png",
+      "image_sha256": "a9f703e00ba537c12f8057f1435bfec1ceea9b3dc735642806e2c755a4db4e6f",
+      "target": {
+        "calories_kcal": 370.671448,
+        "protein_g": 38.950523,
+        "carbs_g": 7.620061,
+        "fat_g": 18.842781
+      },
+      "group_id": "dish_1565898361"
+    },
+    {
+      "id": "scene_097",
+      "image": "../food_scene_eval_v1/source_items/dish_1563389626.png",
+      "image_sha256": "ac61f72444153008ee0d019e3061106b7322b000e9eaf60eacc8af4ef051cf76",
+      "target": {
+        "calories_kcal": 498.620026,
+        "protein_g": 45.326939,
+        "carbs_g": 12.393457,
+        "fat_g": 30.181793
+      },
+      "group_id": "dish_1563389626"
+    },
+    {
+      "id": "scene_098",
+      "image": "../food_scene_eval_v1/source_items/dish_1558641253.png",
+      "image_sha256": "fe75dd82c3e18a92baec81c78652e9cc6ebb0eb729ee0edbada22fc43432de9b",
+      "target": {
+        "calories_kcal": 116.709999,
+        "protein_g": 3.41,
+        "carbs_g": 24.200001,
+        "fat_g": 2.64
+      },
+      "group_id": "dish_1558641253"
+    },
+    {
+      "id": "scene_099",
+      "image": "../food_scene_eval_v1/source_items/dish_1566416701.png",
+      "image_sha256": "bd22f3f161d85a740a0489d61651d04a4f8dd012955138ba8e67079c2d667cdc",
+      "target": {
+        "calories_kcal": 198.53717,
+        "protein_g": 30.318871,
+        "carbs_g": 2.900097,
+        "fat_g": 6.648317
+      },
+      "group_id": "dish_1566416701"
+    },
+    {
+      "id": "scene_100",
+      "image": "../food_scene_eval_v1/source_items/dish_1558114284.png",
+      "image_sha256": "8764d95c1d435e604bbbd9f3695cc82e21b04289765f63dccb83a63dbb24fa2a",
+      "target": {
+        "calories_kcal": 162.230011,
+        "protein_g": 21.320999,
+        "carbs_g": 22.569,
+        "fat_g": 0.632
+      },
+      "group_id": "dish_1558114284"
+    },
+    {
+      "id": "scene_101",
+      "image": "../food_scene_eval_v1/source_items/dish_1560526408.png",
+      "image_sha256": "7124065f6df0e242347ee341714a232c75f114cd70d91bc694d059fc3bf9708f",
+      "target": {
+        "calories_kcal": 67.098175,
+        "protein_g": 1.344815,
+        "carbs_g": 2.743767,
+        "fat_g": 6.105806
+      },
+      "group_id": "dish_1560526408"
+    },
+    {
+      "id": "scene_102",
+      "image": "../food_scene_eval_v1/source_items/dish_1558110335.png",
+      "image_sha256": "7064a71c456696830f5f0d4fe79f2fde20100a14065ce652ab3e2eab843ef1e1",
+      "target": {
+        "calories_kcal": 37.869999,
+        "protein_g": 2.59,
+        "carbs_g": 0.098,
+        "fat_g": 2.94
+      },
+      "group_id": "dish_1558110335"
+    },
+    {
+      "id": "scene_103",
+      "image": "../food_scene_eval_v1/source_items/dish_1566587182.png",
+      "image_sha256": "a8d7d24dca8b2693c07ca3f52274edba44fce0a41fb3909200b49f2fc6d9744a",
+      "target": {
+        "calories_kcal": 531.260986,
+        "protein_g": 31.371517,
+        "carbs_g": 22.501673,
+        "fat_g": 37.361893
+      },
+      "group_id": "dish_1566587182"
+    },
+    {
+      "id": "scene_104",
+      "image": "../food_scene_eval_v1/source_items/dish_1560368395.png",
+      "image_sha256": "3c77f074e8a7a0302d02a2a3bac83ef3d69d63c9b67adae781c6b92bca26f794",
+      "target": {
+        "calories_kcal": 49.320004,
+        "protein_g": 0.685,
+        "carbs_g": 12.330001,
+        "fat_g": 0.137
+      },
+      "group_id": "dish_1560368395"
+    },
+    {
+      "id": "scene_105",
+      "image": "../food_scene_eval_v1/source_items/dish_1558639555.png",
+      "image_sha256": "08ed0e26e65c285826f51c77b15a24c866b2b716ec5f2192bdad29d3216919c8",
+      "target": {
+        "calories_kcal": 156.049011,
+        "protein_g": 2.725,
+        "carbs_g": 38.18,
+        "fat_g": 1.278
+      },
+      "group_id": "dish_1558639555"
+    },
+    {
+      "id": "scene_106",
+      "image": "../food_scene_eval_v1/source_items/dish_1558031351.png",
+      "image_sha256": "20fe77a6d4baf44a8d90f6e57479b2e0dd8862640362fe61ce207344e684ab8f",
+      "target": {
+        "calories_kcal": 12.3,
+        "protein_g": 0.246,
+        "carbs_g": 3.116,
+        "fat_g": 0.041
+      },
+      "group_id": "dish_1558031351"
+    },
+    {
+      "id": "scene_107",
+      "image": "../food_scene_eval_v1/source_items/dish_1567107839.png",
+      "image_sha256": "8bc958e56690b8d6fe090ccb5d212eb4cf4dafeaec7bcdcf5af1bf31a08cb5c2",
+      "target": {
+        "calories_kcal": 174.284485,
+        "protein_g": 18.763048,
+        "carbs_g": 11.980703,
+        "fat_g": 16.46933
+      },
+      "group_id": "dish_1567107839"
+    },
+    {
+      "id": "scene_108",
+      "image": "../food_scene_eval_v1/source_items/dish_1558031302.png",
+      "image_sha256": "e02a69276b08fb8c76a0c2ce0947bb8c0a7872272cdcbfa4035267994f3a25f6",
+      "target": {
+        "calories_kcal": 56.98,
+        "protein_g": 1.48,
+        "carbs_g": 12.58,
+        "fat_g": 0.074
+      },
+      "group_id": "dish_1558031302"
+    },
+    {
+      "id": "scene_109",
+      "image": "../food_scene_eval_v1/source_items/dish_1565898128.png",
+      "image_sha256": "a34fea5f78fc3c06ea654ed427878542960d44d28b5cbf3dab21d204c5d2101c",
+      "target": {
+        "calories_kcal": 209.030762,
+        "protein_g": 24.271492,
+        "carbs_g": 6.154403,
+        "fat_g": 8.73466
+      },
+      "group_id": "dish_1565898128"
+    },
+    {
+      "id": "scene_110",
+      "image": "../food_scene_eval_v1/source_items/dish_1566502505.png",
+      "image_sha256": "b7bf00bb028640240452e83d2106ee00b8072e1372488c09bf3aed1267c9cf02",
+      "target": {
+        "calories_kcal": 454.517365,
+        "protein_g": 31.874937,
+        "carbs_g": 33.146801,
+        "fat_g": 22.45969
+      },
+      "group_id": "dish_1566502505"
+    },
+    {
+      "id": "scene_111",
+      "image": "../food_scene_eval_v1/source_items/dish_1561393715.png",
+      "image_sha256": "8def615f5b4e28b7e80f03a914d6bd691952bc2a11cadb926435718d004d228f",
+      "target": {
+        "calories_kcal": 17.15,
+        "protein_g": 1.176,
+        "carbs_g": 3.43,
+        "fat_g": 0.196
+      },
+      "group_id": "dish_1561393715"
+    },
+    {
+      "id": "scene_112",
+      "image": "../food_scene_eval_v1/source_items/dish_1565034661.png",
+      "image_sha256": "2eb064431b124b4ac47c527d0de33dcf4c5a0e32ee6184a2d3b771d38dcf8eef",
+      "target": {
+        "calories_kcal": 219.813263,
+        "protein_g": 6.132204,
+        "carbs_g": 16.317738,
+        "fat_g": 15.149511
+      },
+      "group_id": "dish_1565034661"
+    },
+    {
+      "id": "scene_113",
+      "image": "../food_scene_eval_v1/source_items/dish_1559844323.png",
+      "image_sha256": "9646f7e071d8597f9e64d7175415168058fec2a75b736274a123cb966e31ed03",
+      "target": {
+        "calories_kcal": 518.369995,
+        "protein_g": 18.487,
+        "carbs_g": 32.740002,
+        "fat_g": 39.761997
+      },
+      "group_id": "dish_1559844323"
+    },
+    {
+      "id": "scene_114",
+      "image": "../food_scene_eval_v1/source_items/dish_1563221054.png",
+      "image_sha256": "c9c2d2e5d63de8d37ba73eceacf22153fbc303b002e01e26c10153d9de4d4cca",
+      "target": {
+        "calories_kcal": 298.877594,
+        "protein_g": 26.901321,
+        "carbs_g": 6.509885,
+        "fat_g": 17.89109
+      },
+      "group_id": "dish_1563221054"
+    },
+    {
+      "id": "scene_115",
+      "image": "../food_scene_eval_v1/source_items/dish_1562788536.png",
+      "image_sha256": "7f6f6160cb436d3559a9302e751e7ccde20b5071b292411ea33df246c991700a",
+      "target": {
+        "calories_kcal": 245.132004,
+        "protein_g": 5.398,
+        "carbs_g": 44.751999,
+        "fat_g": 6.61
+      },
+      "group_id": "dish_1562788536"
+    },
+    {
+      "id": "scene_116",
+      "image": "../food_scene_eval_v1/source_items/dish_1561405411.png",
+      "image_sha256": "362c004ab229f54f263d899376d30e32eee6a4c7701f1c731c321a57ba2f5488",
+      "target": {
+        "calories_kcal": 332.063477,
+        "protein_g": 37.227947,
+        "carbs_g": 25.67544,
+        "fat_g": 8.511059
+      },
+      "group_id": "dish_1561405411"
+    },
+    {
+      "id": "scene_117",
+      "image": "../food_scene_eval_v1/source_items/dish_1558461792.png",
+      "image_sha256": "32854ee894b564183099e9d75e11909c9791720d63e1c84f49701884acaa980a",
+      "target": {
+        "calories_kcal": 331.0,
+        "protein_g": 10.543,
+        "carbs_g": 34.499001,
+        "fat_g": 20.195999
+      },
+      "group_id": "dish_1558461792"
+    },
+    {
+      "id": "scene_118",
+      "image": "../food_scene_eval_v1/source_items/dish_1558546558.png",
+      "image_sha256": "121d46ca1558c599eb9a4096fe583eea79cfc92914a40ca4b4b030cc7217c38e",
+      "target": {
+        "calories_kcal": 254.364014,
+        "protein_g": 9.856,
+        "carbs_g": 9.988,
+        "fat_g": 21.780001
+      },
+      "group_id": "dish_1558546558"
+    },
+    {
+      "id": "scene_119",
+      "image": "../food_scene_eval_v1/source_items/dish_1562963325.png",
+      "image_sha256": "139fa96e992812a1540c3b85781beed4eadb6bd265261e7f2b487980976ce67c",
+      "target": {
+        "calories_kcal": 760.161926,
+        "protein_g": 51.822536,
+        "carbs_g": 65.333321,
+        "fat_g": 31.468941
+      },
+      "group_id": "dish_1562963325"
+    },
+    {
+      "id": "scene_120",
+      "image": "../food_scene_eval_v1/source_items/dish_1566849987.png",
+      "image_sha256": "ab7949112cad2644fb4c2b05608f0b41be6fad3191327514a1226cea6d32e447",
+      "target": {
+        "calories_kcal": 562.969971,
+        "protein_g": 80.740997,
+        "carbs_g": 20.534,
+        "fat_g": 16.635
+      },
+      "group_id": "dish_1566849987"
+    },
+    {
+      "id": "scene_121",
+      "image": "../food_scene_eval_v1/source_items/dish_1558718587.png",
+      "image_sha256": "9a78e43ed399fd602d3da300abccd3c3725ee1b416d0d69d80476ad1e6f81a17",
+      "target": {
+        "calories_kcal": 10.25,
+        "protein_g": 0.738,
+        "carbs_g": 2.05,
+        "fat_g": 0.123
+      },
+      "group_id": "dish_1558718587"
+    },
+    {
+      "id": "scene_122",
+      "image": "../food_scene_eval_v1/source_items/dish_1565020895.png",
+      "image_sha256": "691bd28820dd0c83b16e6692bee38ade68b2fb9241c9d0436e1891b418684c01",
+      "target": {
+        "calories_kcal": 348.126129,
+        "protein_g": 20.961317,
+        "carbs_g": 43.375961,
+        "fat_g": 10.233284
+      },
+      "group_id": "dish_1565020895"
+    },
+    {
+      "id": "scene_123",
+      "image": "../food_scene_eval_v1/source_items/dish_1559849053.png",
+      "image_sha256": "86d352404c151d8a6067d350f7cd7b51a0adddb12d1b5536ed28003122871ac4",
+      "target": {
+        "calories_kcal": 381.528015,
+        "protein_g": 13.461,
+        "carbs_g": 25.226002,
+        "fat_g": 28.844002
+      },
+      "group_id": "dish_1559849053"
+    },
+    {
+      "id": "scene_124",
+      "image": "../food_scene_eval_v1/source_items/dish_1565898193.png",
+      "image_sha256": "9253be23652ca6461c5ec29c31fb2d64980b127cf7af0125853a963c01c4b8f9",
+      "target": {
+        "calories_kcal": 291.914032,
+        "protein_g": 26.551004,
+        "carbs_g": 12.845702,
+        "fat_g": 14.644992
+      },
+      "group_id": "dish_1565898193"
+    },
+    {
+      "id": "scene_125",
+      "image": "../food_scene_eval_v1/source_items/dish_1558461692.png",
+      "image_sha256": "abaad2eb4a2aae2f0bd13872bacd9026d9ec063573aeaa598268e7b768077f9c",
+      "target": {
+        "calories_kcal": 231.240005,
+        "protein_g": 8.96,
+        "carbs_g": 9.08,
+        "fat_g": 19.799999
+      },
+      "group_id": "dish_1558461692"
+    },
+    {
+      "id": "scene_126",
+      "image": "../food_scene_eval_v1/source_items/dish_1560444985.png",
+      "image_sha256": "c9df126ef667f65c2275ff83ad1b116b61ee7500466ecbbe53747627699b9d57",
+      "target": {
+        "calories_kcal": 198.937866,
+        "protein_g": 5.127491,
+        "carbs_g": 24.075623,
+        "fat_g": 10.095443
+      },
+      "group_id": "dish_1560444985"
+    },
+    {
+      "id": "scene_127",
+      "image": "../food_scene_eval_v1/source_items/dish_1566851549.png",
+      "image_sha256": "a9ec2ba30a1ffbf59bc53c5a26defd04e5374fff90429923af72bd38dd6500f3",
+      "target": {
+        "calories_kcal": 226.014999,
+        "protein_g": 9.52,
+        "carbs_g": 28.475,
+        "fat_g": 7.99
+      },
+      "group_id": "dish_1566851549"
+    },
+    {
+      "id": "scene_128",
+      "image": "../food_scene_eval_v1/source_items/dish_1565896701.png",
+      "image_sha256": "9b78d00087b2b8036767bd3bd3d61d613e8ce5c5e7c3be313e19822ece14fd4d",
+      "target": {
+        "calories_kcal": 294.47345,
+        "protein_g": 25.74716,
+        "carbs_g": 8.322058,
+        "fat_g": 18.184381
+      },
+      "group_id": "dish_1565896701"
+    },
+    {
+      "id": "scene_129",
+      "image": "../food_scene_eval_v1/source_items/dish_1561148042.png",
+      "image_sha256": "d4dbb79518ee8f09463198e72fd193de97d7546e3501b89965a86e5815ed36b1",
+      "target": {
+        "calories_kcal": 370.755463,
+        "protein_g": 22.726137,
+        "carbs_g": 25.641567,
+        "fat_g": 19.9778
+      },
+      "group_id": "dish_1561148042"
+    },
+    {
+      "id": "scene_130",
+      "image": "../food_scene_eval_v1/source_items/dish_1565898432.png",
+      "image_sha256": "afcce9b5a300dc35dff2e40eec2c65800be13c83cd2c7939f0562242e5f78a5e",
+      "target": {
+        "calories_kcal": 450.224976,
+        "protein_g": 40.696297,
+        "carbs_g": 11.596747,
+        "fat_g": 25.761126
+      },
+      "group_id": "dish_1565898432"
+    },
+    {
+      "id": "scene_131",
+      "image": "../food_scene_eval_v1/source_items/dish_1568401199.png",
+      "image_sha256": "bc589d87369bdffa6f1f7b68f84295499cdde7c6ea91f30395827d6a95e6b1b8",
+      "target": {
+        "calories_kcal": 459.643372,
+        "protein_g": 37.956963,
+        "carbs_g": 24.832966,
+        "fat_g": 22.450722
+      },
+      "group_id": "dish_1568401199"
+    },
+    {
+      "id": "scene_132",
+      "image": "../food_scene_eval_v1/source_items/dish_1558030289.png",
+      "image_sha256": "50b917988fee948804736aa01531d2b1c1097294050f1d58fc5f1af91c467499",
+      "target": {
+        "calories_kcal": 38.52,
+        "protein_g": 0.535,
+        "carbs_g": 9.63,
+        "fat_g": 0.107
+      },
+      "group_id": "dish_1558030289"
+    },
+    {
+      "id": "scene_133",
+      "image": "../food_scene_eval_v1/source_items/dish_1566838351.png",
+      "image_sha256": "e52ed4ed6036d46b44f023764a48c5f6acb74e39e90edce44a099aa3a0289cbf",
+      "target": {
+        "calories_kcal": 190.009995,
+        "protein_g": 2.49,
+        "carbs_g": 48.034,
+        "fat_g": 0.822
+      },
+      "group_id": "dish_1566838351"
+    },
+    {
+      "id": "scene_134",
+      "image": "../food_scene_eval_v1/source_items/dish_1561405389.png",
+      "image_sha256": "61e83ad2bcb9e9904ea29015e460652e03d9e72b3183625b183784c0de847269",
+      "target": {
+        "calories_kcal": 265.983459,
+        "protein_g": 34.985947,
+        "carbs_g": 12.105439,
+        "fat_g": 8.393058
+      },
+      "group_id": "dish_1561405389"
+    },
+    {
+      "id": "scene_135",
+      "image": "../food_scene_eval_v1/source_items/dish_1559233756.png",
+      "image_sha256": "b46ca7f913b35da237f35fc71eaf5e7cb65763dc381d2527b6db7b0a047c9ad6",
+      "target": {
+        "calories_kcal": 189.850006,
+        "protein_g": 6.142,
+        "carbs_g": 30.417999,
+        "fat_g": 5.242
+      },
+      "group_id": "dish_1559233756"
+    },
+    {
+      "id": "scene_136",
+      "image": "../food_scene_eval_v1/source_items/dish_1567785778.png",
+      "image_sha256": "32f950bf49aa0d3501162fde0e0ca3b0626535b3eebd1106c234f11a3e14cdbd",
+      "target": {
+        "calories_kcal": 303.507507,
+        "protein_g": 11.701199,
+        "carbs_g": 32.629898,
+        "fat_g": 15.198483
+      },
+      "group_id": "dish_1567785778"
+    },
+    {
+      "id": "scene_137",
+      "image": "../food_scene_eval_v1/source_items/dish_1560975628.png",
+      "image_sha256": "29a3eeddf59e5081ca4ad7fade4d89fd5b7ff0d28a80fcb7e234f7d522cdc0b3",
+      "target": {
+        "calories_kcal": 348.272644,
+        "protein_g": 27.610699,
+        "carbs_g": 32.350925,
+        "fat_g": 12.463076
+      },
+      "group_id": "dish_1560975628"
+    },
+    {
+      "id": "scene_138",
+      "image": "../food_scene_eval_v1/source_items/dish_1561577947.png",
+      "image_sha256": "b4b91aa3d8d31efe2ac7b9eca9bae4e9ac7846cdf41584d9fd349ad8d2f19e17",
+      "target": {
+        "calories_kcal": 623.204285,
+        "protein_g": 67.202637,
+        "carbs_g": 12.882619,
+        "fat_g": 33.782948
+      },
+      "group_id": "dish_1561577947"
+    },
+    {
+      "id": "scene_139",
+      "image": "../food_scene_eval_v1/source_items/dish_1561574456.png",
+      "image_sha256": "ef85e616bfd479d0bd4915ae8ac44dbad1795fdfccab70518bc0c9f6e1abd584",
+      "target": {
+        "calories_kcal": 203.657364,
+        "protein_g": 9.027951,
+        "carbs_g": 23.013418,
+        "fat_g": 9.303671
+      },
+      "group_id": "dish_1561574456"
+    },
+    {
+      "id": "scene_140",
+      "image": "../food_scene_eval_v1/source_items/dish_1560801041.png",
+      "image_sha256": "7b9a82e5588b9a066041301c0d40293e793f80a926442a409049f5e23ba8c4e5",
+      "target": {
+        "calories_kcal": 432.244263,
+        "protein_g": 25.670122,
+        "carbs_g": 63.245892,
+        "fat_g": 10.663426
+      },
+      "group_id": "dish_1560801041"
+    },
+    {
+      "id": "scene_141",
+      "image": "../food_scene_eval_v1/source_items/dish_1558373159.png",
+      "image_sha256": "b227185874bd812883ddb2641a3cd354dd1a566fd93190589151a9d5a4476103",
+      "target": {
+        "calories_kcal": 1013.337036,
+        "protein_g": 60.625,
+        "carbs_g": 30.505001,
+        "fat_g": 79.117996
+      },
+      "group_id": "dish_1558373159"
+    },
+    {
+      "id": "scene_142",
+      "image": "../food_scene_eval_v1/source_items/dish_1565118729.png",
+      "image_sha256": "bf71f0942c7ab58d7a644ddda184d649ee8c2867267dafe01bb41094164f0f78",
+      "target": {
+        "calories_kcal": 435.493286,
+        "protein_g": 41.902988,
+        "carbs_g": 9.017551,
+        "fat_g": 24.26512
+      },
+      "group_id": "dish_1565118729"
+    },
+    {
+      "id": "scene_143",
+      "image": "../food_scene_eval_v1/source_items/dish_1565020926.png",
+      "image_sha256": "9360ec4c10ac85519153a072d4130cbe90d696ff13242b9a6b0a358fe4e77aba",
+      "target": {
+        "calories_kcal": 398.496124,
+        "protein_g": 21.472317,
+        "carbs_g": 56.515961,
+        "fat_g": 10.379284
+      },
+      "group_id": "dish_1565020926"
+    },
+    {
+      "id": "scene_144",
+      "image": "../food_scene_eval_v1/source_items/dish_1562876531.png",
+      "image_sha256": "56998d5f1d4440d44caae82d9c3e745af19e6c1ba41e6e8614cded7cffdbe44e",
+      "target": {
+        "calories_kcal": 66.066925,
+        "protein_g": 8.375736,
+        "carbs_g": 3.079953,
+        "fat_g": 2.410626
+      },
+      "group_id": "dish_1562876531"
+    },
+    {
+      "id": "scene_145",
+      "image": "../food_scene_eval_v1/source_items/dish_1560800951.png",
+      "image_sha256": "49f2175bd1ec3079ec9269079e8477af3e63bc4a298463ebe9bcfb8a61645f60",
+      "target": {
+        "calories_kcal": 102.825645,
+        "protein_g": 4.287562,
+        "carbs_g": 14.129096,
+        "fat_g": 4.309042
+      },
+      "group_id": "dish_1560800951"
+    },
+    {
+      "id": "scene_146",
+      "image": "../food_scene_eval_v1/source_items/dish_1565898331.png",
+      "image_sha256": "126a62987f11a2fd53303f132cfd5c601290ddb69918a7918d3dfedd0e107933",
+      "target": {
+        "calories_kcal": 155.993118,
+        "protein_g": 18.113056,
+        "carbs_g": 4.592838,
+        "fat_g": 6.518404
+      },
+      "group_id": "dish_1565898331"
+    },
+    {
+      "id": "scene_147",
+      "image": "../food_scene_eval_v1/source_items/dish_1558718680.png",
+      "image_sha256": "8402754a6728c14188320bbe47a55900fedd4bb00fd9a4d78f9d9fd8678c3c1e",
+      "target": {
+        "calories_kcal": 132.962997,
+        "protein_g": 5.152,
+        "carbs_g": 5.221,
+        "fat_g": 11.385
+      },
+      "group_id": "dish_1558718680"
+    },
+    {
+      "id": "scene_148",
+      "image": "../food_scene_eval_v1/source_items/dish_1562617939.png",
+      "image_sha256": "b1919cab325922b312c28136a02f55501edf4f1ecf0a9f47d6ea1857d1921482",
+      "target": {
+        "calories_kcal": 234.966125,
+        "protein_g": 7.238798,
+        "carbs_g": 20.433863,
+        "fat_g": 14.640826
+      },
+      "group_id": "dish_1562617939"
+    },
+    {
+      "id": "scene_149",
+      "image": "../food_scene_eval_v1/source_items/dish_1558114209.png",
+      "image_sha256": "acd4d12a5d6286513543b2cf89bc1f5af257b332ad7b8ff8afb07db68d55af96",
+      "target": {
+        "calories_kcal": 30.6,
+        "protein_g": 0.72,
+        "carbs_g": 7.2,
+        "fat_g": 0.18
+      },
+      "group_id": "dish_1558114209"
+    },
+    {
+      "id": "scene_150",
+      "image": "../food_scene_eval_v1/source_items/dish_1560367980.png",
+      "image_sha256": "0ea958797b6fca0640a83d92255962d82e068342b86569d7c432c7a66e94a5fe",
+      "target": {
+        "calories_kcal": 421.465118,
+        "protein_g": 25.664904,
+        "carbs_g": 47.243912,
+        "fat_g": 21.106911
+      },
+      "group_id": "dish_1560367980"
+    },
+    {
+      "id": "scene_151",
+      "image": "../food_scene_eval_v1/source_items/dish_1567007751.png",
+      "image_sha256": "00e60e88c51bcd6395d72f58f936d16782c21e6e4347d94da94d5229b07c22e6",
+      "target": {
+        "calories_kcal": 39.93,
+        "protein_g": 0.651,
+        "carbs_g": 9.66,
+        "fat_g": 0.219
+      },
+      "group_id": "dish_1567007751"
+    },
+    {
+      "id": "scene_152",
+      "image": "../food_scene_eval_v1/source_items/dish_1557862783.png",
+      "image_sha256": "ee5cea71bf9ca69cf3af9d66d753a93f52e0569ab31dd0ace49050f7488ea7e3",
+      "target": {
+        "calories_kcal": 442.97998,
+        "protein_g": 50.416,
+        "carbs_g": 3.85,
+        "fat_g": 24.919001
+      },
+      "group_id": "dish_1557862783"
+    },
+    {
+      "id": "scene_153",
+      "image": "../food_scene_eval_v1/source_items/dish_1558544663.png",
+      "image_sha256": "7d60e47f9fe5faefc19d357e07cf1b60ab79eb7294fdada3d9401655ac4f55a3",
+      "target": {
+        "calories_kcal": 141.440002,
+        "protein_g": 4.992,
+        "carbs_g": 24.959999,
+        "fat_g": 2.912
+      },
+      "group_id": "dish_1558544663"
+    },
+    {
+      "id": "scene_154",
+      "image": "../food_scene_eval_v1/source_items/dish_1563998244.png",
+      "image_sha256": "53bc3a74f13f31aad748f86bea7ed4a0e3d3ab0a951a6561aaabf37093600181",
+      "target": {
+        "calories_kcal": 259.479187,
+        "protein_g": 24.273895,
+        "carbs_g": 16.383186,
+        "fat_g": 10.330991
+      },
+      "group_id": "dish_1563998244"
+    },
+    {
+      "id": "scene_155",
+      "image": "../food_scene_eval_v1/source_items/dish_1560368464.png",
+      "image_sha256": "945e8dab888a689973a7065ef17e20d0839066189ac4501ce9164360b176c0df",
+      "target": {
+        "calories_kcal": 349.449951,
+        "protein_g": 29.051191,
+        "carbs_g": 16.807095,
+        "fat_g": 18.062435
+      },
+      "group_id": "dish_1560368464"
+    },
+    {
+      "id": "scene_156",
+      "image": "../food_scene_eval_v1/source_items/dish_1558641200.png",
+      "image_sha256": "248ff5abc4591f7369260ba8378a5c0bcdfe011ed9e458a67c7ed184a9ff0015",
+      "target": {
+        "calories_kcal": 3.28,
+        "protein_g": 0.072,
+        "carbs_g": 0.8,
+        "fat_g": 0.016
+      },
+      "group_id": "dish_1558641200"
+    },
+    {
+      "id": "scene_157",
+      "image": "../food_scene_eval_v1/source_items/dish_1559850314.png",
+      "image_sha256": "485f74a10381c9e55a05961276c36d77580623608ffac48b735a12cf92075f40",
+      "target": {
+        "calories_kcal": 296.617004,
+        "protein_g": 11.005,
+        "carbs_g": 17.028999,
+        "fat_g": 23.317999
+      },
+      "group_id": "dish_1559850314"
+    },
+    {
+      "id": "scene_158",
+      "image": "../food_scene_eval_v1/source_items/dish_1559850283.png",
+      "image_sha256": "df294ee7326058959ecfc1d3092f6f99668d0193d7fa47098132ea623bd7f1d7",
+      "target": {
+        "calories_kcal": 271.707001,
+        "protein_g": 10.528,
+        "carbs_g": 10.669,
+        "fat_g": 23.264999
+      },
+      "group_id": "dish_1559850283"
+    },
+    {
+      "id": "scene_159",
+      "image": "../food_scene_eval_v1/source_items/dish_1558722247.png",
+      "image_sha256": "be001ab5a2d1241fc78b402888967ece08e31c25214d0c3e402874d7d765edc9",
+      "target": {
+        "calories_kcal": 604.616028,
+        "protein_g": 21.49,
+        "carbs_g": 46.771999,
+        "fat_g": 43.181
+      },
+      "group_id": "dish_1558722247"
+    },
+    {
+      "id": "scene_160",
+      "image": "../food_scene_eval_v1/source_items/dish_1564160043.png",
+      "image_sha256": "93892cf06babb078fe331284bc0fce57d89b608982456325dcdf03afefd55f88",
+      "target": {
+        "calories_kcal": 245.0,
+        "protein_g": 9.898001,
+        "carbs_g": 48.02,
+        "fat_g": 1.47
+      },
+      "group_id": "dish_1564160043"
+    },
+    {
+      "id": "scene_161",
+      "image": "../food_scene_eval_v1/source_items/dish_1559239369.png",
+      "image_sha256": "8880f118b8243678b6b1eae9530948ae50b9a6b7245439bb388502b2ebf989e7",
+      "target": {
+        "calories_kcal": 130.919998,
+        "protein_g": 3.068,
+        "carbs_g": 31.919998,
+        "fat_g": 0.612
+      },
+      "group_id": "dish_1559239369"
+    },
+    {
+      "id": "scene_162",
+      "image": "../food_scene_eval_v1/source_items/dish_1560445004.png",
+      "image_sha256": "65333906c3b357a7504473bda559adfe558405605b8814cc98eef2a916d6e352",
+      "target": {
+        "calories_kcal": 339.5979,
+        "protein_g": 14.747491,
+        "carbs_g": 24.439625,
+        "fat_g": 21.015444
+      },
+      "group_id": "dish_1560445004"
+    },
+    {
+      "id": "scene_163",
+      "image": "../food_scene_eval_v1/source_items/dish_1563996509.png",
+      "image_sha256": "0b63667857ca23483b7392a46f366759dc9624e2c125bd36c6e2a53d4a3e0a1e",
+      "target": {
+        "calories_kcal": 365.184875,
+        "protein_g": 32.752163,
+        "carbs_g": 19.300793,
+        "fat_g": 17.874498
+      },
+      "group_id": "dish_1563996509"
+    },
+    {
+      "id": "scene_164",
+      "image": "../food_scene_eval_v1/source_items/dish_1558031394.png",
+      "image_sha256": "caa4b8c00ef0d11b666699bfaa972f6e8f2fb25e83f5b846db74e0304bcb3c57",
+      "target": {
+        "calories_kcal": 237.410004,
+        "protein_g": 4.23,
+        "carbs_g": 55.475998,
+        "fat_g": 0.521
+      },
+      "group_id": "dish_1558031394"
+    },
+    {
+      "id": "scene_165",
+      "image": "../food_scene_eval_v1/source_items/dish_1561578839.png",
+      "image_sha256": "4cd9a28bc67ba8690dcdc3d5029f24619cfeb61c43bea371102d4486532bb3a8",
+      "target": {
+        "calories_kcal": 362.154694,
+        "protein_g": 14.903948,
+        "carbs_g": 43.354206,
+        "fat_g": 14.811577
+      },
+      "group_id": "dish_1561578839"
+    },
+    {
+      "id": "scene_166",
+      "image": "../food_scene_eval_v1/source_items/dish_1568401302.png",
+      "image_sha256": "e2c923886f266844d393dd3bb1f018e842551b04631b64c38d8d2019c45476df",
+      "target": {
+        "calories_kcal": 716.47937,
+        "protein_g": 44.677963,
+        "carbs_g": 69.864967,
+        "fat_g": 28.946722
+      },
+      "group_id": "dish_1568401302"
+    },
+    {
+      "id": "scene_167",
+      "image": "../food_scene_eval_v1/source_items/dish_1568401233.png",
+      "image_sha256": "8741e911fa8ee45391e1dea23b0ab03fdde52f2d1e0daddf46ed315adf5880c7",
+      "target": {
+        "calories_kcal": 490.393372,
+        "protein_g": 38.631962,
+        "carbs_g": 32.332966,
+        "fat_g": 22.600721
+      },
+      "group_id": "dish_1568401233"
+    },
+    {
+      "id": "scene_168",
+      "image": "../food_scene_eval_v1/source_items/dish_1560368506.png",
+      "image_sha256": "449300a607bd6f51ec5c07cca34712b1b8ebe819ab8ba5f51467e612599d0571",
+      "target": {
+        "calories_kcal": 462.933777,
+        "protein_g": 44.584641,
+        "carbs_g": 22.382402,
+        "fat_g": 31.259737
+      },
+      "group_id": "dish_1560368506"
+    },
+    {
+      "id": "scene_169",
+      "image": "../food_scene_eval_v1/source_items/dish_1558718906.png",
+      "image_sha256": "8e014e3764ecc87caeec14a9e170331256ec7953ccb6f9800d605a317377c855",
+      "target": {
+        "calories_kcal": 282.580017,
+        "protein_g": 9.815001,
+        "carbs_g": 36.890999,
+        "fat_g": 14.228001
+      },
+      "group_id": "dish_1558718906"
+    },
+    {
+      "id": "scene_170",
+      "image": "../food_scene_eval_v1/source_items/dish_1562774180.png",
+      "image_sha256": "e8072382195f9f5042f8fb78ddd5e1f6c5478d841491d09c519f9c1a36d989a5",
+      "target": {
+        "calories_kcal": 164.083557,
+        "protein_g": 3.047,
+        "carbs_g": 24.856129,
+        "fat_g": 6.538097
+      },
+      "group_id": "dish_1562774180"
+    },
+    {
+      "id": "scene_171",
+      "image": "../food_scene_eval_v1/source_items/dish_1566851584.png",
+      "image_sha256": "06bcdc330732579d91fb8a0b159f8a826800d835cd3451b4b469a7695cc93937",
+      "target": {
+        "calories_kcal": 286.294983,
+        "protein_g": 13.904001,
+        "carbs_g": 34.366001,
+        "fat_g": 10.867
+      },
+      "group_id": "dish_1566851584"
+    },
+    {
+      "id": "scene_172",
+      "image": "../food_scene_eval_v1/source_items/dish_1562776465.png",
+      "image_sha256": "9bca9e0a95261f8f48efba7695ca9bfd84b299b6283c145b9a9ff1fa56a264f6",
+      "target": {
+        "calories_kcal": 173.432449,
+        "protein_g": 3.634132,
+        "carbs_g": 31.491592,
+        "fat_g": 4.405418
+      },
+      "group_id": "dish_1562776465"
+    },
+    {
+      "id": "scene_173",
+      "image": "../food_scene_eval_v1/source_items/dish_1566589933.png",
+      "image_sha256": "707353b5db1b70f9d6bd14217be6be60522177e70f1ac16340b1a19680140102",
+      "target": {
+        "calories_kcal": 89.060005,
+        "protein_g": 9.76,
+        "carbs_g": 2.318,
+        "fat_g": 5.856
+      },
+      "group_id": "dish_1566589933"
+    },
+    {
+      "id": "scene_174",
+      "image": "../food_scene_eval_v1/source_items/dish_1558720236.png",
+      "image_sha256": "89c190213bbacfc5c6839ca4bc60e40781f77e3c0c317e1a8fa97fdecd3598a4",
+      "target": {
+        "calories_kcal": 887.823059,
+        "protein_g": 31.913002,
+        "carbs_g": 60.460999,
+        "fat_g": 66.440002
+      },
+      "group_id": "dish_1558720236"
+    },
+    {
+      "id": "scene_175",
+      "image": "../food_scene_eval_v1/source_items/dish_1565811000.png",
+      "image_sha256": "c02acabdf3f9cc6ac0a3ea2e8b19cdfd4a0da8a2fabefeaceaf9cd8656910ebb",
+      "target": {
+        "calories_kcal": 342.850006,
+        "protein_g": 64.129997,
+        "carbs_g": 0.72,
+        "fat_g": 7.46
+      },
+      "group_id": "dish_1565811000"
+    },
+    {
+      "id": "scene_176",
+      "image": "../food_scene_eval_v1/source_items/dish_1563478751.png",
+      "image_sha256": "0366e274bbd7c135a371b27c36a83f0819b472f15680fb3daa63867ba3608138",
+      "target": {
+        "calories_kcal": 950.395081,
+        "protein_g": 74.772202,
+        "carbs_g": 54.133282,
+        "fat_g": 45.303986
+      },
+      "group_id": "dish_1563478751"
+    },
+    {
+      "id": "scene_177",
+      "image": "../food_scene_eval_v1/source_items/dish_1558630288.png",
+      "image_sha256": "825e1c7c7d6a94ebf4c9d91542d9493d09842ff50fa07e2ad19f9510051c1d96",
+      "target": {
+        "calories_kcal": 7.106,
+        "protein_g": 0.671,
+        "carbs_g": 0.352,
+        "fat_g": 0.374
+      },
+      "group_id": "dish_1558630288"
+    },
+    {
+      "id": "scene_178",
+      "image": "../food_scene_eval_v1/source_items/dish_1566920304.png",
+      "image_sha256": "cef487275bcff5d368f611cb4c19fcca765d29c6fb3ba37170185dff7e6f5751",
+      "target": {
+        "calories_kcal": 296.399994,
+        "protein_g": 57.0,
+        "carbs_g": 3.99,
+        "fat_g": 1.14
+      },
+      "group_id": "dish_1566920304"
+    },
+    {
+      "id": "scene_179",
+      "image": "../food_scene_eval_v1/source_items/dish_1564686966.png",
+      "image_sha256": "2339c248907fede0684f5471b9f68b723a1541299ec98c60ea5e0d9c8d75c9f9",
+      "target": {
+        "calories_kcal": 153.204697,
+        "protein_g": 13.087502,
+        "carbs_g": 2.514239,
+        "fat_g": 10.102215
+      },
+      "group_id": "dish_1564686966"
+    },
+    {
+      "id": "scene_180",
+      "image": "../food_scene_eval_v1/source_items/dish_1561405356.png",
+      "image_sha256": "e455626beaa3eede73108e4266c3452286221519c9567940a55877abf532de47",
+      "target": {
+        "calories_kcal": 206.645203,
+        "protein_g": 33.413628,
+        "carbs_g": 7.496847,
+        "fat_g": 4.198396
+      },
+      "group_id": "dish_1561405356"
+    },
+    {
+      "id": "scene_181",
+      "image": "../food_scene_eval_v1/source_items/dish_1561654346.png",
+      "image_sha256": "d2c830d652ef652c5b5afbadccde1d86619d5c49a6ce8ee118ecdb642960ea61",
+      "target": {
+        "calories_kcal": 79.195488,
+        "protein_g": 2.744276,
+        "carbs_g": 10.449209,
+        "fat_g": 3.691355
+      },
+      "group_id": "dish_1561654346"
+    },
+    {
+      "id": "scene_182",
+      "image": "../food_scene_eval_v1/source_items/dish_1565020822.png",
+      "image_sha256": "cb0d69d058f849d0874eeb505b930b6a90853a2b45d6624bf593f0e57906626a",
+      "target": {
+        "calories_kcal": 180.56488,
+        "protein_g": 12.977074,
+        "carbs_g": 17.256317,
+        "fat_g": 5.834682
+      },
+      "group_id": "dish_1565020822"
+    },
+    {
+      "id": "scene_183",
+      "image": "../food_scene_eval_v1/source_items/dish_1565123881.png",
+      "image_sha256": "db94bb191f94aa57f7a4b5a6e496d4e074668765a2137f73641e6f1f3b1c5bfc",
+      "target": {
+        "calories_kcal": 406.821747,
+        "protein_g": 30.063168,
+        "carbs_g": 31.0019,
+        "fat_g": 19.355543
+      },
+      "group_id": "dish_1565123881"
+    },
+    {
+      "id": "scene_184",
+      "image": "../food_scene_eval_v1/source_items/dish_1563565323.png",
+      "image_sha256": "c48df9727379a5ead7bb8f83cc604c9f13db7d6e44a30c20bbc4eaffa44d731f",
+      "target": {
+        "calories_kcal": 229.530243,
+        "protein_g": 14.405099,
+        "carbs_g": 21.651379,
+        "fat_g": 10.840512
+      },
+      "group_id": "dish_1563565323"
+    },
+    {
+      "id": "scene_185",
+      "image": "../food_scene_eval_v1/source_items/dish_1564675380.png",
+      "image_sha256": "6c71e3cce230a1a4abc1c197979ede0e41160c7b967db7daf73184f24e116ef1",
+      "target": {
+        "calories_kcal": 87.331001,
+        "protein_g": 6.693,
+        "carbs_g": 0.713,
+        "fat_g": 6.463
+      },
+      "group_id": "dish_1564675380"
+    },
+    {
+      "id": "scene_186",
+      "image": "../food_scene_eval_v1/source_items/dish_1565030350.png",
+      "image_sha256": "cf5213c16c794f02cd31a4c466d9f1971d75b51600007c3d06e28fd7a062c01c",
+      "target": {
+        "calories_kcal": 62.585663,
+        "protein_g": 0.844501,
+        "carbs_g": 2.292192,
+        "fat_g": 5.91621
+      },
+      "group_id": "dish_1565030350"
+    },
+    {
+      "id": "scene_187",
+      "image": "../food_scene_eval_v1/source_items/dish_1560975572.png",
+      "image_sha256": "16af1460a1bfd33c92450e7170cd6b5c2969b2cc61533894d1bf0e9b72ba23e8",
+      "target": {
+        "calories_kcal": 96.990005,
+        "protein_g": 5.584,
+        "carbs_g": 16.068001,
+        "fat_g": 2.158
+      },
+      "group_id": "dish_1560975572"
+    },
+    {
+      "id": "scene_188",
+      "image": "../food_scene_eval_v1/source_items/dish_1556575327.png",
+      "image_sha256": "eb24ab97c8a29d093d0f6f66df303a0bd7a1040c9608a8b967df3f02743b8d22",
+      "target": {
+        "calories_kcal": 103.300003,
+        "protein_g": 2.868,
+        "carbs_g": 10.618,
+        "fat_g": 6.882
+      },
+      "group_id": "dish_1556575327"
+    },
+    {
+      "id": "scene_189",
+      "image": "../food_scene_eval_v1/source_items/dish_1561574394.png",
+      "image_sha256": "44496f3845b3fb7b31e7f689de3a8fee25bf37cd4f2377ed7e924db5aabb5219",
+      "target": {
+        "calories_kcal": 61.502373,
+        "protein_g": 2.367952,
+        "carbs_g": 3.438416,
+        "fat_g": 4.80367
+      },
+      "group_id": "dish_1561574394"
+    },
+    {
+      "id": "scene_190",
+      "image": "../food_scene_eval_v1/source_items/dish_1561574815.png",
+      "image_sha256": "40250cf0ae36eb7903f128fcce5afb90f44626d9479986b590288e1dbd92460c",
+      "target": {
+        "calories_kcal": 74.852959,
+        "protein_g": 1.653304,
+        "carbs_g": 3.246844,
+        "fat_g": 6.637806
+      },
+      "group_id": "dish_1561574815"
+    },
+    {
+      "id": "scene_191",
+      "image": "../food_scene_eval_v1/source_items/dish_1562788506.png",
+      "image_sha256": "3c275361c6fb5e4f5bf9a5dd5f2dcdbfff4ee56eef599b20b77478a276f6dbab",
+      "target": {
+        "calories_kcal": 114.587997,
+        "protein_g": 3.348,
+        "carbs_g": 23.76,
+        "fat_g": 2.592
+      },
+      "group_id": "dish_1562788506"
+    },
+    {
+      "id": "scene_192",
+      "image": "../food_scene_eval_v1/source_items/dish_1558722207.png",
+      "image_sha256": "9dc82e4355e2cb2f1e820b331701af124d3c610943aa8a2cd52c57289ae7d6c5",
+      "target": {
+        "calories_kcal": 83.199997,
+        "protein_g": 0.48,
+        "carbs_g": 22.4,
+        "fat_g": 0.32
+      },
+      "group_id": "dish_1558722207"
+    },
+    {
+      "id": "scene_193",
+      "image": "../food_scene_eval_v1/source_items/dish_1561654326.png",
+      "image_sha256": "2e60a84f2abedd76356d2d5c0e3de9aecd78b1a1a7d879001dc63de7e3a21a48",
+      "target": {
+        "calories_kcal": 59.79258,
+        "protein_g": 1.472,
+        "carbs_g": 7.079548,
+        "fat_g": 3.205161
+      },
+      "group_id": "dish_1561654326"
+    },
+    {
+      "id": "scene_194",
+      "image": "../food_scene_eval_v1/source_items/dish_1562099134.png",
+      "image_sha256": "69670efd2a7461bba6aa194420192e8b9f9c31e1a81dd2f14622a63edb448e2c",
+      "target": {
+        "calories_kcal": 271.641266,
+        "protein_g": 17.734715,
+        "carbs_g": 18.565031,
+        "fat_g": 14.042557
+      },
+      "group_id": "dish_1562099134"
+    },
+    {
+      "id": "scene_195",
+      "image": "../food_scene_eval_v1/source_items/dish_1558630325.png",
+      "image_sha256": "93ae3fc7acccf045af421c45a3c328b43ddbaeae706801ee8227229f57424f32",
+      "target": {
+        "calories_kcal": 751.541992,
+        "protein_g": 27.081001,
+        "carbs_g": 46.563999,
+        "fat_g": 58.078003
+      },
+      "group_id": "dish_1558630325"
+    },
+    {
+      "id": "scene_196",
+      "image": "../food_scene_eval_v1/source_items/dish_1563565289.png",
+      "image_sha256": "a404b5d9489ebbb9df82c41faa2130bebfd0a67c522edbc7e5badb90eef2c505",
+      "target": {
+        "calories_kcal": 93.367996,
+        "protein_g": 2.728,
+        "carbs_g": 19.360001,
+        "fat_g": 2.112
+      },
+      "group_id": "dish_1563565289"
+    },
+    {
+      "id": "scene_197",
+      "image": "../food_scene_eval_v1/source_items/dish_1564588889.png",
+      "image_sha256": "66f124cd744988673d8b984916c1b54940aacc108c7d318ef8cd72a9eb5b4469",
+      "target": {
+        "calories_kcal": 234.494431,
+        "protein_g": 24.059095,
+        "carbs_g": 22.387161,
+        "fat_g": 5.021447
+      },
+      "group_id": "dish_1564588889"
+    },
+    {
+      "id": "scene_198",
+      "image": "../food_scene_eval_v1/source_items/dish_1559578551.png",
+      "image_sha256": "9456e51ea6437f5848b8d398162c13b9ab6f3ddb43bc0f22bf951b33db5d82ad",
+      "target": {
+        "calories_kcal": 124.429993,
+        "protein_g": 8.51,
+        "carbs_g": 0.322,
+        "fat_g": 9.66
+      },
+      "group_id": "dish_1559578551"
+    },
+    {
+      "id": "scene_199",
+      "image": "../food_scene_eval_v1/source_items/dish_1561578865.png",
+      "image_sha256": "116508964c2284761256bc9435622c027c92bafc4067ae05d2bd473f41eff732",
+      "target": {
+        "calories_kcal": 417.185303,
+        "protein_g": 16.735947,
+        "carbs_g": 49.707146,
+        "fat_g": 17.301928
+      },
+      "group_id": "dish_1561578865"
+    },
+    {
+      "id": "scene_200",
+      "image": "../food_scene_eval_v1/source_items/dish_1563909507.png",
+      "image_sha256": "1762be999fb8b9ee583ff2b491ca587193a51b1f10edd22d2f5ce14ffb2a040a",
+      "target": {
+        "calories_kcal": 117.925575,
+        "protein_g": 2.891765,
+        "carbs_g": 8.186116,
+        "fat_g": 9.166178
+      },
+      "group_id": "dish_1563909507"
+    },
+    {
+      "id": "scene_201",
+      "image": "../food_scene_eval_v1/source_items/dish_1558373008.png",
+      "image_sha256": "b94fba10b12188a21613b89f737dfb39d6609db672c5064fece0ad358a08d269",
+      "target": {
+        "calories_kcal": 251.558014,
+        "protein_g": 14.089001,
+        "carbs_g": 3.066,
+        "fat_g": 19.929001
+      },
+      "group_id": "dish_1558373008"
+    },
+    {
+      "id": "scene_202",
+      "image": "../food_scene_eval_v1/source_items/dish_1566589967.png",
+      "image_sha256": "9d5c7f22de72ccc27eb65698141a3fc6877bba1055d234d2e39c884edf0faee1",
+      "target": {
+        "calories_kcal": 381.661957,
+        "protein_g": 46.94825,
+        "carbs_g": 13.400992,
+        "fat_g": 16.1381
+      },
+      "group_id": "dish_1566589967"
+    },
+    {
+      "id": "scene_203",
+      "image": "../food_scene_eval_v1/source_items/dish_1568401167.png",
+      "image_sha256": "f5e84380bc1e647be7df7b76f086d2ef1ff91687ce3665565b9510e50771a661",
+      "target": {
+        "calories_kcal": 426.360016,
+        "protein_g": 36.936001,
+        "carbs_g": 20.976,
+        "fat_g": 20.976
+      },
+      "group_id": "dish_1568401167"
+    },
+    {
+      "id": "scene_204",
+      "image": "../food_scene_eval_v1/source_items/dish_1563984167.png",
+      "image_sha256": "25198655909dc7bb2e70ce4c0f78db612f9bb63323777d7d9cd6e15af6699b76",
+      "target": {
+        "calories_kcal": 291.679993,
+        "protein_g": 48.288002,
+        "carbs_g": 14.184,
+        "fat_g": 1.216
+      },
+      "group_id": "dish_1563984167"
+    },
+    {
+      "id": "scene_205",
+      "image": "../food_scene_eval_v1/source_items/dish_1564428144.png",
+      "image_sha256": "0acfe6f39f26354fbefc496c9e35d2c712b3e23a0b3d452daad6e8dfa3fdd22d",
+      "target": {
+        "calories_kcal": 205.212921,
+        "protein_g": 5.11141,
+        "carbs_g": 16.700045,
+        "fat_g": 14.074488
+      },
+      "group_id": "dish_1564428144"
+    },
+    {
+      "id": "scene_206",
+      "image": "../food_scene_eval_v1/source_items/dish_1561662216.png",
+      "image_sha256": "7620b43e5febda273e0bae0d0f49f1bb953721b7feb2dc94d76cb587d0eb18d9",
+      "target": {
+        "calories_kcal": 300.794281,
+        "protein_g": 18.63397,
+        "carbs_g": 28.21829,
+        "fat_g": 12.387489
+      },
+      "group_id": "dish_1561662216"
+    },
+    {
+      "id": "scene_207",
+      "image": "../food_scene_eval_v1/source_items/dish_1560526490.png",
+      "image_sha256": "883d2c348d0544ead3f71a19221ba618b23fe7639cc421b02ce1993f235193b3",
+      "target": {
+        "calories_kcal": 141.67276,
+        "protein_g": 2.338025,
+        "carbs_g": 16.85125,
+        "fat_g": 8.34413
+      },
+      "group_id": "dish_1560526490"
+    },
+    {
+      "id": "scene_208",
+      "image": "../food_scene_eval_v1/source_items/dish_1558635618.png",
+      "image_sha256": "fbbc1c24459019f8d784770dcd3c39865a18ad39554c265d871f8f986b266ed6",
+      "target": {
+        "calories_kcal": 220.253998,
+        "protein_g": 5.606,
+        "carbs_g": 49.700001,
+        "fat_g": 2.439
+      },
+      "group_id": "dish_1558635618"
+    },
+    {
+      "id": "scene_209",
+      "image": "../food_scene_eval_v1/source_items/dish_1563551134.png",
+      "image_sha256": "cea7844f9dc187198fc6ad64a2aeb0209dddf5c98ba17f390bfdffb8cba7aa6d",
+      "target": {
+        "calories_kcal": 246.919983,
+        "protein_g": 16.8104,
+        "carbs_g": 29.723001,
+        "fat_g": 5.962
+      },
+      "group_id": "dish_1563551134"
+    },
+    {
+      "id": "scene_210",
+      "image": "../food_scene_eval_v1/source_items/dish_1563996441.png",
+      "image_sha256": "7cfd586212df7c6300c0d108b54a53bda2ebb95904fb45b2b0918c44e477d504",
+      "target": {
+        "calories_kcal": 80.239189,
+        "protein_g": 1.559902,
+        "carbs_g": 2.617095,
+        "fat_g": 7.624641
+      },
+      "group_id": "dish_1563996441"
+    },
+    {
+      "id": "scene_211",
+      "image": "../food_scene_eval_v1/source_items/dish_1568401261.png",
+      "image_sha256": "19e62bdfce4a5c9fe7e052cced21e5dec16a6ed45ab7f69759389355c4b1fb35",
+      "target": {
+        "calories_kcal": 530.393372,
+        "protein_g": 39.131962,
+        "carbs_g": 34.582966,
+        "fat_g": 26.350721
+      },
+      "group_id": "dish_1568401261"
+    },
+    {
+      "id": "scene_212",
+      "image": "../food_scene_eval_v1/source_items/dish_1561739238.png",
+      "image_sha256": "01a3f22ea7c045147ceb5ab15c1ed9fc33618835cf5bd295cec8c98d0161df92",
+      "target": {
+        "calories_kcal": 274.190002,
+        "protein_g": 9.465,
+        "carbs_g": 37.556999,
+        "fat_g": 9.785
+      },
+      "group_id": "dish_1561739238"
+    },
+    {
+      "id": "scene_213",
+      "image": "../food_scene_eval_v1/source_items/dish_1557862696.png",
+      "image_sha256": "5ff3788f8647a4b782ef46659777b9e28f0868f880b7b390236e99d222fddbe9",
+      "target": {
+        "calories_kcal": 19.25,
+        "protein_g": 1.386,
+        "carbs_g": 3.85,
+        "fat_g": 0.231
+      },
+      "group_id": "dish_1557862696"
+    },
+    {
+      "id": "scene_214",
+      "image": "../food_scene_eval_v1/source_items/dish_1567785654.png",
+      "image_sha256": "b3fe9e241828fa1f24e15bb76ee157a02ce6ee820216aaee5d8dc8c406d2a84d",
+      "target": {
+        "calories_kcal": 51.779999,
+        "protein_g": 0.588,
+        "carbs_g": 13.02,
+        "fat_g": 0.204
+      },
+      "group_id": "dish_1567785654"
+    },
+    {
+      "id": "scene_215",
+      "image": "../food_scene_eval_v1/source_items/dish_1562691032.png",
+      "image_sha256": "3db9f973fb79d36d060a9c218bd83d3f91c9ab7f55dda87f6ec21faf34f91970",
+      "target": {
+        "calories_kcal": 419.681702,
+        "protein_g": 17.94734,
+        "carbs_g": 39.058826,
+        "fat_g": 22.039829
+      },
+      "group_id": "dish_1562691032"
+    },
+    {
+      "id": "scene_216",
+      "image": "../food_scene_eval_v1/source_items/dish_1562788601.png",
+      "image_sha256": "bff5ff57197d63c46b62109182d1cfba0a90da518fe1a73ed109ecdc20d08b73",
+      "target": {
+        "calories_kcal": 413.170135,
+        "protein_g": 23.146877,
+        "carbs_g": 48.766399,
+        "fat_g": 19.139153
+      },
+      "group_id": "dish_1562788601"
+    },
+    {
+      "id": "scene_217",
+      "image": "../food_scene_eval_v1/source_items/dish_1559849020.png",
+      "image_sha256": "e96853a9a61749b0e973732cc992a80bfdbc329f20df43def0213ffa2d3cde6f",
+      "target": {
+        "calories_kcal": 46.23,
+        "protein_g": 0.469,
+        "carbs_g": 12.06,
+        "fat_g": 0.134
+      },
+      "group_id": "dish_1559849020"
+    },
+    {
+      "id": "scene_218",
+      "image": "../food_scene_eval_v1/source_items/dish_1558031237.png",
+      "image_sha256": "3f92871810c935924ddc829ccb89b7617ced1291be312462483cf9c1d2105212",
+      "target": {
+        "calories_kcal": 31.620001,
+        "protein_g": 0.744,
+        "carbs_g": 7.44,
+        "fat_g": 0.186
+      },
+      "group_id": "dish_1558031237"
+    },
+    {
+      "id": "scene_219",
+      "image": "../food_scene_eval_v1/source_items/dish_1558114145.png",
+      "image_sha256": "df09f362e17382705884ce0b5062f1671eb59ec140db1baf51f54d92d0c0acc9",
+      "target": {
+        "calories_kcal": 57.27,
+        "protein_g": 0.581,
+        "carbs_g": 14.940001,
+        "fat_g": 0.166
+      },
+      "group_id": "dish_1558114145"
+    },
+    {
+      "id": "scene_220",
+      "image": "../food_scene_eval_v1/source_items/dish_1566502537.png",
+      "image_sha256": "9b89bb66debf4368ac32d52c2b4cf3956089133b0bcc4a123befc1b2fae2600a",
+      "target": {
+        "calories_kcal": 517.644226,
+        "protein_g": 41.827816,
+        "carbs_g": 34.292435,
+        "fat_g": 24.27223
+      },
+      "group_id": "dish_1566502537"
+    },
+    {
+      "id": "scene_221",
+      "image": "../food_scene_eval_v1/source_items/dish_1558639526.png",
+      "image_sha256": "0c19fb1709a7d9464a0ba1230d8990927a46b3c55e4288bebe3ace5b54ec8fd1",
+      "target": {
+        "calories_kcal": 31.98,
+        "protein_g": 0.702,
+        "carbs_g": 7.8,
+        "fat_g": 0.156
+      },
+      "group_id": "dish_1558639526"
+    },
+    {
+      "id": "scene_222",
+      "image": "../food_scene_eval_v1/source_items/dish_1562618000.png",
+      "image_sha256": "ad2f0fd1276f116fbb3e92f410f4456f8066354547f6ff0ef684b43300a92f2c",
+      "target": {
+        "calories_kcal": 685.993896,
+        "protein_g": 59.159676,
+        "carbs_g": 30.821442,
+        "fat_g": 36.103981
+      },
+      "group_id": "dish_1562618000"
+    },
+    {
+      "id": "scene_223",
+      "image": "../food_scene_eval_v1/source_items/dish_1561574783.png",
+      "image_sha256": "1f1a63154eb3418720f7f62d58ae465481672bccf76e016163c67c09f97b67eb",
+      "target": {
+        "calories_kcal": 29.626781,
+        "protein_g": 0.575964,
+        "carbs_g": 0.966312,
+        "fat_g": 2.815253
+      },
+      "group_id": "dish_1561574783"
+    },
+    {
+      "id": "scene_224",
+      "image": "../food_scene_eval_v1/source_items/dish_1561574848.png",
+      "image_sha256": "d2f0f25d1a3b3f25324692331dbea961db86e7165c3d022090a03d01c61d7cf7",
+      "target": {
+        "calories_kcal": 182.258301,
+        "protein_g": 18.055315,
+        "carbs_g": 4.81575,
+        "fat_g": 10.234437
+      },
+      "group_id": "dish_1561574848"
+    },
+    {
+      "id": "scene_225",
+      "image": "../food_scene_eval_v1/source_items/dish_1561663541.png",
+      "image_sha256": "6a5c3e7bad4d4a1df231702f70f6b0e2c8dcd550145295d8727c1ce52324508f",
+      "target": {
+        "calories_kcal": 124.32,
+        "protein_g": 2.912,
+        "carbs_g": 25.76,
+        "fat_g": 1.008
+      },
+      "group_id": "dish_1561663541"
+    },
+    {
+      "id": "scene_226",
+      "image": "../food_scene_eval_v1/source_items/dish_1557937037.png",
+      "image_sha256": "bb207aaf0b53a483942fec832b0494686790f243f22518c3f95af058cfe2f312",
+      "target": {
+        "calories_kcal": 25.969999,
+        "protein_g": 0.588,
+        "carbs_g": 5.88,
+        "fat_g": 0.343
+      },
+      "group_id": "dish_1557937037"
+    },
+    {
+      "id": "scene_227",
+      "image": "../food_scene_eval_v1/source_items/dish_1559849537.png",
+      "image_sha256": "0de15bcb00a0aeaecb9fba8b9e7f232c7557fbe4c5a2216f74421e88242bef80",
+      "target": {
+        "calories_kcal": 549.52301,
+        "protein_g": 15.438001,
+        "carbs_g": 65.328995,
+        "fat_g": 30.711
+      },
+      "group_id": "dish_1559849537"
+    },
+    {
+      "id": "scene_228",
+      "image": "../food_scene_eval_v1/source_items/dish_1559157454.png",
+      "image_sha256": "34f2feb25935ace89b0b94c71f12dcce5d0d3599ea7a38f15d75dbd138c6979b",
+      "target": {
+        "calories_kcal": 34.564575,
+        "protein_g": 0.671958,
+        "carbs_g": 1.127364,
+        "fat_g": 3.284461
+      },
+      "group_id": "dish_1559157454"
+    },
+    {
+      "id": "scene_229",
+      "image": "../food_scene_eval_v1/source_items/dish_1561663606.png",
+      "image_sha256": "92a786dc99ea9e8b6102ba59d0193ca3e5d052fe9d935f999b86fc591d1940fb",
+      "target": {
+        "calories_kcal": 474.503387,
+        "protein_g": 52.672283,
+        "carbs_g": 40.144989,
+        "fat_g": 10.804142
+      },
+      "group_id": "dish_1561663606"
+    },
+    {
+      "id": "scene_230",
+      "image": "../food_scene_eval_v1/source_items/dish_1562776497.png",
+      "image_sha256": "2887303b29791a414a8a8279d22856b2f2b0754d515a596f5d003d7a9eb24898",
+      "target": {
+        "calories_kcal": 291.832458,
+        "protein_g": 11.634132,
+        "carbs_g": 32.771591,
+        "fat_g": 13.205418
+      },
+      "group_id": "dish_1562776497"
+    },
+    {
+      "id": "scene_231",
+      "image": "../food_scene_eval_v1/source_items/dish_1563565454.png",
+      "image_sha256": "8812898f18f957c547d42a65569e4075a39efdd1895be57aadea87cb0a928d32",
+      "target": {
+        "calories_kcal": 350.788818,
+        "protein_g": 22.234623,
+        "carbs_g": 26.577688,
+        "fat_g": 22.686897
+      },
+      "group_id": "dish_1563565454"
+    },
+    {
+      "id": "scene_232",
+      "image": "../food_scene_eval_v1/source_items/dish_1558373074.png",
+      "image_sha256": "8c4ed9e74690cbf9ddb677f89dd3fb547c1f112971de31cf49e67bff2ef3627b",
+      "target": {
+        "calories_kcal": 73.839996,
+        "protein_g": 19.879999,
+        "carbs_g": 0.426,
+        "fat_g": 0.284
+      },
+      "group_id": "dish_1558373074"
+    },
+    {
+      "id": "scene_233",
+      "image": "../food_scene_eval_v1/source_items/dish_1566501575.png",
+      "image_sha256": "64c69d6416da86e9c9a63cf0600d32c984cdc3000aacff762abbc4da7346e620",
+      "target": {
+        "calories_kcal": 251.693985,
+        "protein_g": 3.348,
+        "carbs_g": 26.892,
+        "fat_g": 15.551999
+      },
+      "group_id": "dish_1566501575"
+    },
+    {
+      "id": "scene_234",
+      "image": "../food_scene_eval_v1/source_items/dish_1563998210.png",
+      "image_sha256": "7f1268b41d388c7d62b2f48c779a5347309de46cdd4b4b0dccea247ac873ad70",
+      "target": {
+        "calories_kcal": 148.089218,
+        "protein_g": 22.614895,
+        "carbs_g": 2.163187,
+        "fat_g": 4.958992
+      },
+      "group_id": "dish_1563998210"
+    },
+    {
+      "id": "scene_235",
+      "image": "../food_scene_eval_v1/source_items/dish_1560367952.png",
+      "image_sha256": "ffd1690cc6b41154ff04da6878d58d8bdb5acc3f53a5a30b22078aedc1e26a86",
+      "target": {
+        "calories_kcal": 414.733154,
+        "protein_g": 24.938904,
+        "carbs_g": 45.956913,
+        "fat_g": 21.073912
+      },
+      "group_id": "dish_1560367952"
+    },
+    {
+      "id": "scene_236",
+      "image": "../food_scene_eval_v1/source_items/dish_1558110297.png",
+      "image_sha256": "ec702214194005286308244c14429ab7403061dbbb57b1f2e7b9c17c1f3aba09",
+      "target": {
+        "calories_kcal": 29.07,
+        "protein_g": 0.357,
+        "carbs_g": 7.14,
+        "fat_g": 0.153
+      },
+      "group_id": "dish_1558110297"
+    },
+    {
+      "id": "scene_237",
+      "image": "../food_scene_eval_v1/source_items/dish_1560801883.png",
+      "image_sha256": "bf2a7e0e21790cda17a28a35692d9c1e9f9fd2bc30088fe1be0872ef4249a027",
+      "target": {
+        "calories_kcal": 512.111267,
+        "protein_g": 42.559067,
+        "carbs_g": 34.629459,
+        "fat_g": 22.146605
+      },
+      "group_id": "dish_1560801883"
+    },
+    {
+      "id": "scene_238",
+      "image": "../food_scene_eval_v1/source_items/dish_1560526472.png",
+      "image_sha256": "f8fec9086ceef57fbf6e7f5b8bd3188312a8d0521b992f9ef372c722de423036",
+      "target": {
+        "calories_kcal": 113.672775,
+        "protein_g": 2.058025,
+        "carbs_g": 9.571251,
+        "fat_g": 8.28813
+      },
+      "group_id": "dish_1560526472"
+    },
+    {
+      "id": "scene_239",
+      "image": "../food_scene_eval_v1/source_items/dish_1562099053.png",
+      "image_sha256": "1f5a38627fd92308ac819275ad3824743247582ef820f90cbc13450216ac3c77",
+      "target": {
+        "calories_kcal": 98.382996,
+        "protein_g": 4.144,
+        "carbs_g": 12.395,
+        "fat_g": 3.478
+      },
+      "group_id": "dish_1562099053"
+    },
+    {
+      "id": "scene_240",
+      "image": "../food_scene_eval_v1/source_items/dish_1566502437.png",
+      "image_sha256": "7680274fccc64556a48ce2af353ddf0a392d10d52e10cf92eeeb2f16798a6964",
+      "target": {
+        "calories_kcal": 74.564041,
+        "protein_g": 1.711664,
+        "carbs_g": 3.824625,
+        "fat_g": 6.415376
+      },
+      "group_id": "dish_1566502437"
+    },
+    {
+      "id": "scene_241",
+      "image": "../food_scene_eval_v1/source_items/dish_1562774129.png",
+      "image_sha256": "29d65f8c318b31d81d63a722f5dbd5aaa68e818c3ce1ab74a11bc63debb11588",
+      "target": {
+        "calories_kcal": 73.083549,
+        "protein_g": 1.539,
+        "carbs_g": 11.336127,
+        "fat_g": 2.898097
+      },
+      "group_id": "dish_1562774129"
+    },
+    {
+      "id": "scene_242",
+      "image": "../food_scene_eval_v1/source_items/dish_1565894910.png",
+      "image_sha256": "12cb7085a4a5b3731d117411b0be24babc4d783a2157dece1a462ab133bbe2d0",
+      "target": {
+        "calories_kcal": 537.113037,
+        "protein_g": 18.191,
+        "carbs_g": 67.945007,
+        "fat_g": 21.353001
+      },
+      "group_id": "dish_1565894910"
+    },
+    {
+      "id": "scene_243",
+      "image": "../food_scene_eval_v1/source_items/dish_1558375886.png",
+      "image_sha256": "5c61a439d7367c37ab9a7c794ed0a2961d25fb90f700e66188826d182b5b54a1",
+      "target": {
+        "calories_kcal": 1050.511108,
+        "protein_g": 44.874004,
+        "carbs_g": 42.757,
+        "fat_g": 84.153
+      },
+      "group_id": "dish_1558375886"
+    },
+    {
+      "id": "scene_244",
+      "image": "../food_scene_eval_v1/source_items/dish_1561654374.png",
+      "image_sha256": "7407e46ac29f688e3c956a95ed296eba1870bf5442024701f6b7103bbd154ccf",
+      "target": {
+        "calories_kcal": 326.35553,
+        "protein_g": 19.444277,
+        "carbs_g": 13.121208,
+        "fat_g": 22.061356
+      },
+      "group_id": "dish_1561654374"
+    },
+    {
+      "id": "scene_245",
+      "image": "../food_scene_eval_v1/source_items/dish_1557862738.png",
+      "image_sha256": "1f9331d6ae9051da3b1520ec76a3378ab0fe4fb1c82f86cb4bcc2d5a650e9931",
+      "target": {
+        "calories_kcal": 319.779999,
+        "protein_g": 29.5,
+        "carbs_g": 0.0,
+        "fat_g": 22.42
+      },
+      "group_id": "dish_1557862738"
+    },
+    {
+      "id": "scene_246",
+      "image": "../food_scene_eval_v1/source_items/dish_1566316726.png",
+      "image_sha256": "38f3b2223e2aa084028765c83a2fab27fe44b44803bdc738cdf8da7e6f01369e",
+      "target": {
+        "calories_kcal": 409.522888,
+        "protein_g": 57.490242,
+        "carbs_g": 25.365391,
+        "fat_g": 4.10161
+      },
+      "group_id": "dish_1566316726"
+    },
+    {
+      "id": "scene_247",
+      "image": "../food_scene_eval_v1/source_items/dish_1565986733.png",
+      "image_sha256": "99aab4b83954b76cf9ca294f4308eda7b63d59e64d1d2e2cc57ec7e45c83da81",
+      "target": {
+        "calories_kcal": 387.929382,
+        "protein_g": 42.974815,
+        "carbs_g": 9.92611,
+        "fat_g": 35.692814
+      },
+      "group_id": "dish_1565986733"
+    },
+    {
+      "id": "scene_248",
+      "image": "../food_scene_eval_v1/source_items/dish_1564687013.png",
+      "image_sha256": "1ebf21bbe986fcb6c1b9f4b6fb1aa46e16b7453d152bc37195305683526e45dc",
+      "target": {
+        "calories_kcal": 330.840851,
+        "protein_g": 32.21138,
+        "carbs_g": 14.725341,
+        "fat_g": 26.888262
+      },
+      "group_id": "dish_1564687013"
+    },
+    {
+      "id": "scene_249",
+      "image": "../food_scene_eval_v1/source_items/dish_1563551194.png",
+      "image_sha256": "389f3916d204fbc6708b84e255c11f7d998c4ac27e7ff46b0ae5e77351c51f8f",
+      "target": {
+        "calories_kcal": 471.643555,
+        "protein_g": 27.842804,
+        "carbs_g": 57.670921,
+        "fat_g": 14.045855
+      },
+      "group_id": "dish_1563551194"
+    },
+    {
+      "id": "scene_250",
+      "image": "../food_scene_eval_v1/source_items/dish_1563898107.png",
+      "image_sha256": "f7522fd5fa4b6d6f05b308dca1c231ba086e154eebc6725ab00e3297582210ad",
+      "target": {
+        "calories_kcal": 440.69339,
+        "protein_g": 25.451927,
+        "carbs_g": 34.801258,
+        "fat_g": 23.117477
+      },
+      "group_id": "dish_1563898107"
+    },
+    {
+      "id": "scene_251",
+      "image": "../food_scene_eval_v1/source_items/dish_1558720133.png",
+      "image_sha256": "e0bc3fc7f67a5024e1cdd8d5cd2b8bf0ae835c737c5c06d9480314c9b6a0258a",
+      "target": {
+        "calories_kcal": 14.25,
+        "protein_g": 1.026,
+        "carbs_g": 2.85,
+        "fat_g": 0.171
+      },
+      "group_id": "dish_1558720133"
+    },
+    {
+      "id": "scene_252",
+      "image": "../food_scene_eval_v1/source_items/dish_1564427455.png",
+      "image_sha256": "2fba0db0e8e5dd9a8598a65d2b0ea9b7cc42bc15724c15ca91788be318c556fe",
+      "target": {
+        "calories_kcal": 354.26004,
+        "protein_g": 31.222,
+        "carbs_g": 4.212,
+        "fat_g": 23.956001
+      },
+      "group_id": "dish_1564427455"
+    },
+    {
+      "id": "scene_253",
+      "image": "../food_scene_eval_v1/source_items/dish_1562774159.png",
+      "image_sha256": "10b03da70382608b281e08b42024445bf946a205a6517d82570de3ed73360ff2",
+      "target": {
+        "calories_kcal": 90.76355,
+        "protein_g": 1.955,
+        "carbs_g": 15.496128,
+        "fat_g": 3.002097
+      },
+      "group_id": "dish_1562774159"
+    },
+    {
+      "id": "scene_254",
+      "image": "../food_scene_eval_v1/source_items/dish_1561739212.png",
+      "image_sha256": "f307d5cfd5adfe7e73549ba497ff7f4642e382913011ad7662aa5b473dc517d9",
+      "target": {
+        "calories_kcal": 134.01001,
+        "protein_g": 8.347,
+        "carbs_g": 23.797001,
+        "fat_g": 0.325
+      },
+      "group_id": "dish_1561739212"
+    },
+    {
+      "id": "scene_255",
+      "image": "../food_scene_eval_v1/source_items/dish_1562703447.png",
+      "image_sha256": "f2dba1fcf2acd4021f5b4970b88f3670de1ebc43b9cf031ee1a8980c670211e9",
+      "target": {
+        "calories_kcal": 384.426239,
+        "protein_g": 18.510515,
+        "carbs_g": 37.651039,
+        "fat_g": 17.95558
+      },
+      "group_id": "dish_1562703447"
+    },
+    {
+      "id": "scene_256",
+      "image": "../food_scene_eval_v1/source_items/dish_1565894889.png",
+      "image_sha256": "23ed313904d2d27557ee85c228b992547280163eaf54f8d0f5760727aed4de8f",
+      "target": {
+        "calories_kcal": 257.812988,
+        "protein_g": 6.641,
+        "carbs_g": 33.294998,
+        "fat_g": 11.167999
+      },
+      "group_id": "dish_1565894889"
+    },
+    {
+      "id": "scene_257",
+      "image": "../food_scene_eval_v1/source_items/dish_1561739188.png",
+      "image_sha256": "57cf016c2913489ecc7f0029188846a52ffd76cd67f7090fc2219cba713e4927",
+      "target": {
+        "calories_kcal": 97.089996,
+        "protein_g": 1.247,
+        "carbs_g": 23.299999,
+        "fat_g": 0.183
+      },
+      "group_id": "dish_1561739188"
+    },
+    {
+      "id": "scene_258",
+      "image": "../food_scene_eval_v1/source_items/dish_1567007783.png",
+      "image_sha256": "9d90ac536469cc8a588209670c7955bc1f5e65c18a9beff8a39bf06cd3ed2321",
+      "target": {
+        "calories_kcal": 50.0,
+        "protein_g": 0.879,
+        "carbs_g": 11.94,
+        "fat_g": 0.352
+      },
+      "group_id": "dish_1567007783"
+    },
+    {
+      "id": "scene_259",
+      "image": "../food_scene_eval_v1/source_items/dish_1560800918.png",
+      "image_sha256": "d4c703cf0d06d2cb5dd105dc0496356b0130135c19ee6edc2b45c7bc0fb39b94",
+      "target": {
+        "calories_kcal": 70.825645,
+        "protein_g": 1.983562,
+        "carbs_g": 7.729096,
+        "fat_g": 3.925041
+      },
+      "group_id": "dish_1560800918"
+    },
+    {
+      "id": "scene_260",
+      "image": "../food_scene_eval_v1/source_items/dish_1565020796.png",
+      "image_sha256": "c919c02d7cceb2b14a7e369a240f78b04542ac378f67cfda7db9c09565c9c8bf",
+      "target": {
+        "calories_kcal": 90.599998,
+        "protein_g": 12.06,
+        "carbs_g": 0.749,
+        "fat_g": 3.542
+      },
+      "group_id": "dish_1565020796"
+    },
+    {
+      "id": "scene_261",
+      "image": "../food_scene_eval_v1/source_items/dish_1560367926.png",
+      "image_sha256": "e3a674a0ef9d522aa199dafc36e619d02172e0920ded39ab5cd2f16c30fa9013",
+      "target": {
+        "calories_kcal": 408.523132,
+        "protein_g": 24.155903,
+        "carbs_g": 44.984913,
+        "fat_g": 20.965912
+      },
+      "group_id": "dish_1560367926"
+    },
+    {
+      "id": "scene_262",
+      "image": "../food_scene_eval_v1/source_items/dish_1558639818.png",
+      "image_sha256": "333154ffcf6f3f1a76a2e90e9d352082de170322bad411a33adbef4b5f0c8718",
+      "target": {
+        "calories_kcal": 20.059999,
+        "protein_g": 0.472,
+        "carbs_g": 4.72,
+        "fat_g": 0.118
+      },
+      "group_id": "dish_1558639818"
+    },
+    {
+      "id": "scene_263",
+      "image": "../food_scene_eval_v1/source_items/dish_1566414342.png",
+      "image_sha256": "d37a67a015bbf5d9f9545aa7ef11bb1cbf5b410e9f3f783c646d91d9a706da08",
+      "target": {
+        "calories_kcal": 846.367065,
+        "protein_g": 83.57795,
+        "carbs_g": 53.343304,
+        "fat_g": 31.578682
+      },
+      "group_id": "dish_1566414342"
+    },
+    {
+      "id": "scene_264",
+      "image": "../food_scene_eval_v1/source_items/dish_1558635400.png",
+      "image_sha256": "9693e0bbb2d4e37ae3feec524f759bf4673ec7f8780047ff86203001752954e9",
+      "target": {
+        "calories_kcal": 25.0,
+        "protein_g": 1.8,
+        "carbs_g": 5.0,
+        "fat_g": 0.3
+      },
+      "group_id": "dish_1558635400"
+    },
+    {
+      "id": "scene_265",
+      "image": "../food_scene_eval_v1/source_items/dish_1558719994.png",
+      "image_sha256": "26f4f624ef2f269af7612139c2a25919fd1dd8e771b45fc8576a850b81c8b528",
+      "target": {
+        "calories_kcal": 768.873047,
+        "protein_g": 29.792002,
+        "carbs_g": 30.191,
+        "fat_g": 65.834999
+      },
+      "group_id": "dish_1558719994"
+    },
+    {
+      "id": "scene_266",
+      "image": "../food_scene_eval_v1/source_items/dish_1564689219.png",
+      "image_sha256": "e615c570f4690b64c5062c0f7dc1a838e75012b37ccb363f3ebd48cc15bdff88",
+      "target": {
+        "calories_kcal": 506.847046,
+        "protein_g": 27.231215,
+        "carbs_g": 44.726837,
+        "fat_g": 28.081553
+      },
+      "group_id": "dish_1564689219"
+    },
+    {
+      "id": "scene_267",
+      "image": "../food_scene_eval_v1/source_items/dish_1566328805.png",
+      "image_sha256": "e8a65e64e76e0bfa08a1630a929ce259702beda1dcf99a5e5a178773a9502e31",
+      "target": {
+        "calories_kcal": 927.809998,
+        "protein_g": 77.984001,
+        "carbs_g": 85.054001,
+        "fat_g": 28.737
+      },
+      "group_id": "dish_1566328805"
+    },
+    {
+      "id": "scene_268",
+      "image": "../food_scene_eval_v1/source_items/dish_1560444892.png",
+      "image_sha256": "366c1a453721c3a663ba975bfdb188abe5af95cc97e9f786bf533a2286b50db3",
+      "target": {
+        "calories_kcal": 39.540001,
+        "protein_g": 0.45,
+        "carbs_g": 10.139999,
+        "fat_g": 0.09
+      },
+      "group_id": "dish_1560444892"
+    },
+    {
+      "id": "scene_269",
+      "image": "../food_scene_eval_v1/source_items/dish_1562703408.png",
+      "image_sha256": "44c9b7a418c68fa617af19528143ab23e2657f266d42cfa84f062b0a62747c9b",
+      "target": {
+        "calories_kcal": 311.209167,
+        "protein_g": 17.407734,
+        "carbs_g": 32.833611,
+        "fat_g": 12.049189
+      },
+      "group_id": "dish_1562703408"
+    },
+    {
+      "id": "scene_270",
+      "image": "../food_scene_eval_v1/source_items/dish_1565711498.png",
+      "image_sha256": "1a6376fb7d53fab7147b637fe5e817410cad941e6cbeef8c8ff68640b8dc8aa6",
+      "target": {
+        "calories_kcal": 246.827271,
+        "protein_g": 16.580688,
+        "carbs_g": 10.568151,
+        "fat_g": 15.955486
+      },
+      "group_id": "dish_1565711498"
+    },
+    {
+      "id": "scene_271",
+      "image": "../food_scene_eval_v1/source_items/dish_1566328776.png",
+      "image_sha256": "0a6c38b2603bd9b666d53739c24b1b2fc06b410e95dd067e669b034c6922e536",
+      "target": {
+        "calories_kcal": 901.810059,
+        "protein_g": 77.723999,
+        "carbs_g": 78.293999,
+        "fat_g": 28.684999
+      },
+      "group_id": "dish_1566328776"
+    },
+    {
+      "id": "scene_272",
+      "image": "../food_scene_eval_v1/source_items/dish_1559849412.png",
+      "image_sha256": "6cabce893115951a0c5aba532523d220d562f15924dea84d9b2fc3166cfb315c",
+      "target": {
+        "calories_kcal": 352.641022,
+        "protein_g": 13.664001,
+        "carbs_g": 13.847,
+        "fat_g": 30.195
+      },
+      "group_id": "dish_1559849412"
+    },
+    {
+      "id": "scene_273",
+      "image": "../food_scene_eval_v1/source_items/dish_1558639412.png",
+      "image_sha256": "5cc25cfda04a7960b648eb575125c218f38439a9fac0670e0c72cbb6efdea828",
+      "target": {
+        "calories_kcal": 32.98,
+        "protein_g": 0.776,
+        "carbs_g": 7.76,
+        "fat_g": 0.194
+      },
+      "group_id": "dish_1558639412"
+    },
+    {
+      "id": "scene_274",
+      "image": "../food_scene_eval_v1/source_items/dish_1563566939.png",
+      "image_sha256": "8e2b3eddbcdcaeb35014115f33fcf54f89d742625d02c253cd4abd240caeb2e5",
+      "target": {
+        "calories_kcal": 286.027252,
+        "protein_g": 10.508528,
+        "carbs_g": 48.869175,
+        "fat_g": 6.804595
+      },
+      "group_id": "dish_1563566939"
+    },
+    {
+      "id": "scene_275",
+      "image": "../food_scene_eval_v1/source_items/dish_1562168648.png",
+      "image_sha256": "d4b1894b55e40774c0d0480db5a73c7d9139714e29080b4a2caad6b0d1d91567",
+      "target": {
+        "calories_kcal": 41.594833,
+        "protein_g": 1.024,
+        "carbs_g": 4.924903,
+        "fat_g": 2.229677
+      },
+      "group_id": "dish_1562168648"
+    },
+    {
+      "id": "scene_276",
+      "image": "../food_scene_eval_v1/source_items/dish_1567785709.png",
+      "image_sha256": "1bdb918bc1840fde572fd3660efbcdba99ff1c94eb8e3285ae6d5b29ce76dd28",
+      "target": {
+        "calories_kcal": 131.250626,
+        "protein_g": 1.001891,
+        "carbs_g": 14.615491,
+        "fat_g": 8.397309
+      },
+      "group_id": "dish_1567785709"
+    },
+    {
+      "id": "scene_277",
+      "image": "../food_scene_eval_v1/source_items/dish_1558376984.png",
+      "image_sha256": "938ae5a917cfd056299193ec6d7f3e48f2570d016b97093ccdcc5ed4cd8009a2",
+      "target": {
+        "calories_kcal": 671.67804,
+        "protein_g": 45.440006,
+        "carbs_g": 30.23,
+        "fat_g": 45.584
+      },
+      "group_id": "dish_1558376984"
+    },
+    {
+      "id": "scene_278",
+      "image": "../food_scene_eval_v1/source_items/dish_1566590007.png",
+      "image_sha256": "9043b14d9aa83825c3873492c1b2f712ad0931e115bfb39ad5e45224ff6095b2",
+      "target": {
+        "calories_kcal": 740.762024,
+        "protein_g": 61.798248,
+        "carbs_g": 57.950996,
+        "fat_g": 29.233101
+      },
+      "group_id": "dish_1566590007"
+    },
+    {
+      "id": "scene_279",
+      "image": "../food_scene_eval_v1/source_items/dish_1566920339.png",
+      "image_sha256": "dbd67cd16de42e62c048ed8c3d45c0a337c86dae25dca0e67645ab8db5506d2e",
+      "target": {
+        "calories_kcal": 449.531708,
+        "protein_g": 58.560974,
+        "carbs_g": 32.087563,
+        "fat_g": 5.042439
+      },
+      "group_id": "dish_1566920339"
+    },
+    {
+      "id": "scene_280",
+      "image": "../food_scene_eval_v1/source_items/dish_1558375667.png",
+      "image_sha256": "5ccbc7b46369827e5fad8f2bd3b1244d5f40a6e27cb00b1c0d049e13e9c4a7f0",
+      "target": {
+        "calories_kcal": 687.939026,
+        "protein_g": 26.656,
+        "carbs_g": 27.013,
+        "fat_g": 58.904999
+      },
+      "group_id": "dish_1558375667"
+    },
+    {
+      "id": "scene_281",
+      "image": "../food_scene_eval_v1/source_items/dish_1566838407.png",
+      "image_sha256": "f040af5a2af7dd6f20037cc7dbc1c94ee5ed2d79240381754e71d7f99f33eaa5",
+      "target": {
+        "calories_kcal": 358.947601,
+        "protein_g": 9.731463,
+        "carbs_g": 62.420345,
+        "fat_g": 9.825659
+      },
+      "group_id": "dish_1566838407"
+    },
+    {
+      "id": "scene_282",
+      "image": "../food_scene_eval_v1/source_items/dish_1559233627.png",
+      "image_sha256": "faa1861f747560efd7868f9adcf464ec9b60070f221a1f7e92cfbc819aa8cadf",
+      "target": {
+        "calories_kcal": 64.919998,
+        "protein_g": 4.44,
+        "carbs_g": 0.168,
+        "fat_g": 5.04
+      },
+      "group_id": "dish_1559233627"
+    },
+    {
+      "id": "scene_283",
+      "image": "../food_scene_eval_v1/source_items/dish_1566316757.png",
+      "image_sha256": "5f94abacedf22f49114fa4b4092eccf837f0caead452e5ce994f8490e419ce95",
+      "target": {
+        "calories_kcal": 448.382874,
+        "protein_g": 59.50024,
+        "carbs_g": 34.209389,
+        "fat_g": 4.36961
+      },
+      "group_id": "dish_1566316757"
+    },
+    {
+      "id": "scene_284",
+      "image": "../food_scene_eval_v1/source_items/dish_1558549773.png",
+      "image_sha256": "cdf4f3e60437461b98e487376f02f9a0baf16df7d65c4129d0241e6658629fcb",
+      "target": {
+        "calories_kcal": 2.3,
+        "protein_g": 0.29,
+        "carbs_g": 0.36,
+        "fat_g": 0.04
+      },
+      "group_id": "dish_1558549773"
+    },
+    {
+      "id": "scene_285",
+      "image": "../food_scene_eval_v1/source_items/dish_1559844490.png",
+      "image_sha256": "89c4b04c5507a5e79f8edabf101d116bf90fdf36b0bc41d176793ff326846bda",
+      "target": {
+        "calories_kcal": 108.360001,
+        "protein_g": 1.359,
+        "carbs_g": 27.450001,
+        "fat_g": 0.459
+      },
+      "group_id": "dish_1559844490"
+    },
+    {
+      "id": "scene_286",
+      "image": "../food_scene_eval_v1/source_items/dish_1565035746.png",
+      "image_sha256": "28f5fe26394586f124c04af2d22270d8a8079c141fc1f2b0fe80593d77ae2869",
+      "target": {
+        "calories_kcal": 43.099998,
+        "protein_g": 2.409,
+        "carbs_g": 9.01,
+        "fat_g": 0.369
+      },
+      "group_id": "dish_1565035746"
+    },
+    {
+      "id": "scene_287",
+      "image": "../food_scene_eval_v1/source_items/dish_1565896662.png",
+      "image_sha256": "2586de477596c2cd73c573a939c9d730adbf6fdf8df6715dd2d6951a6678a960",
+      "target": {
+        "calories_kcal": 19.380001,
+        "protein_g": 1.4535,
+        "carbs_g": 3.6195,
+        "fat_g": 0.2565
+      },
+      "group_id": "dish_1565896662"
+    },
+    {
+      "id": "scene_288",
+      "image": "../food_scene_eval_v1/source_items/dish_1558461431.png",
+      "image_sha256": "fb4f85f0df3cff3b152539ae558357df47841cb98a2ead2accd89f724f3817c5",
+      "target": {
+        "calories_kcal": 1.15,
+        "protein_g": 0.145,
+        "carbs_g": 0.18,
+        "fat_g": 0.02
+      },
+      "group_id": "dish_1558461431"
+    },
+    {
+      "id": "scene_289",
+      "image": "../food_scene_eval_v1/source_items/dish_1564588820.png",
+      "image_sha256": "1bba4028f1464535bf92fb94f8b83ef0cef3bd09db309ba2a26570f4875a8344",
+      "target": {
+        "calories_kcal": 81.119995,
+        "protein_g": 15.6,
+        "carbs_g": 1.092,
+        "fat_g": 0.312
+      },
+      "group_id": "dish_1564588820"
+    },
+    {
+      "id": "scene_290",
+      "image": "../food_scene_eval_v1/source_items/dish_1561662869.png",
+      "image_sha256": "11d7592005d6032906a330f4c45d9748064368404688b7fcd3739b35e69d0d17",
+      "target": {
+        "calories_kcal": 284.34552,
+        "protein_g": 38.791027,
+        "carbs_g": 10.282766,
+        "fat_g": 9.242703
+      },
+      "group_id": "dish_1561662869"
+    },
+    {
+      "id": "scene_291",
+      "image": "../food_scene_eval_v1/source_items/dish_1558717604.png",
+      "image_sha256": "14f8fc3d71f04087c4f64a7d2cfacb070c28270ac00ff06490abfda020d3df48",
+      "target": {
+        "calories_kcal": 73.839996,
+        "protein_g": 0.426,
+        "carbs_g": 19.879999,
+        "fat_g": 0.284
+      },
+      "group_id": "dish_1558717604"
+    },
+    {
+      "id": "scene_292",
+      "image": "../food_scene_eval_v1/source_items/dish_1563389600.png",
+      "image_sha256": "68b1179652b8707efd0df56fd08efc255d760d91536ad5f7d506dad01ab46ea7",
+      "target": {
+        "calories_kcal": 451.428009,
+        "protein_g": 44.473999,
+        "carbs_g": 2.924,
+        "fat_g": 29.046
+      },
+      "group_id": "dish_1563389600"
+    },
+    {
+      "id": "scene_293",
+      "image": "../food_scene_eval_v1/source_items/dish_1560801797.png",
+      "image_sha256": "0b3130e57324874f3e5edcbe641896ff380e791defe4c4be00a6c37b1379dc94",
+      "target": {
+        "calories_kcal": 25.655659,
+        "protein_g": 1.344873,
+        "carbs_g": 4.108631,
+        "fat_g": 0.700594
+      },
+      "group_id": "dish_1560801797"
+    },
+    {
+      "id": "scene_294",
+      "image": "../food_scene_eval_v1/source_items/dish_1558376483.png",
+      "image_sha256": "9a0211d8bc2d20552ccd25af1b364f3ef72f7cadd245bed4110b784fc6d89404",
+      "target": {
+        "calories_kcal": 735.030029,
+        "protein_g": 33.301003,
+        "carbs_g": 32.240002,
+        "fat_g": 55.444
+      },
+      "group_id": "dish_1558376483"
+    },
+    {
+      "id": "scene_295",
+      "image": "../food_scene_eval_v1/source_items/dish_1561663580.png",
+      "image_sha256": "70b81a49263e9dd88c81974f4725291c1734ddf1cf2f1bc1d0c84f617262c879",
+      "target": {
+        "calories_kcal": 432.063416,
+        "protein_g": 51.432281,
+        "carbs_g": 31.344984,
+        "fat_g": 9.844143
+      },
+      "group_id": "dish_1561663580"
+    },
+    {
+      "id": "scene_296",
+      "image": "../food_scene_eval_v1/source_items/dish_1565123783.png",
+      "image_sha256": "035438da366c95055214067e7bcc34e99c6b1f63e053ed6d6d70d17845533662",
+      "target": {
+        "calories_kcal": 93.064995,
+        "protein_g": 3.92,
+        "carbs_g": 11.725,
+        "fat_g": 3.29
+      },
+      "group_id": "dish_1565123783"
+    },
+    {
+      "id": "scene_297",
+      "image": "../food_scene_eval_v1/source_items/dish_1557937758.png",
+      "image_sha256": "ca8532a191382aec476a864ee3efedb5df752085d9170492f0d0058e43bcf16e",
+      "target": {
+        "calories_kcal": 106.782997,
+        "protein_g": 3.53,
+        "carbs_g": 18.932001,
+        "fat_g": 2.262
+      },
+      "group_id": "dish_1557937758"
+    },
+    {
+      "id": "scene_298",
+      "image": "../food_scene_eval_v1/source_items/dish_1560444869.png",
+      "image_sha256": "bd01a00f900b61135ee1a49e719b1a6952cae83938e81d57ef9af707cb50ab0f",
+      "target": {
+        "calories_kcal": 14.040001,
+        "protein_g": 0.195,
+        "carbs_g": 3.51,
+        "fat_g": 0.039
+      },
+      "group_id": "dish_1560444869"
+    },
+    {
+      "id": "scene_299",
+      "image": "../food_scene_eval_v1/source_items/dish_1561667207.png",
+      "image_sha256": "fc856c4a8cfd66c20c8d7db3713c8bbd8814d93ccaef74dab09b9c7e448749f8",
+      "target": {
+        "calories_kcal": 249.444839,
+        "protein_g": 22.073404,
+        "carbs_g": 13.358226,
+        "fat_g": 11.420783
+      },
+      "group_id": "dish_1561667207"
+    },
+    {
+      "id": "scene_300",
+      "image": "../food_scene_eval_v1/source_items/dish_1561147997.png",
+      "image_sha256": "fa4b2d983e407a9932ce865194e4d9cc19eb12d6cc5fd89f12e7cb11a71774be",
+      "target": {
+        "calories_kcal": 185.180023,
+        "protein_g": 7.060393,
+        "carbs_g": 20.639935,
+        "fat_g": 8.629007
+      },
+      "group_id": "dish_1561147997"
+    },
+    {
+      "id": "scene_301",
+      "image": "../food_scene_eval_v1/source_items/dish_1558722171.png",
+      "image_sha256": "1aff3a3dab314e1364796ac3a1b635fed3e3351fa577f00e2b4101583a23468d",
+      "target": {
+        "calories_kcal": 24.25,
+        "protein_g": 1.746,
+        "carbs_g": 4.85,
+        "fat_g": 0.291
+      },
+      "group_id": "dish_1558722171"
+    },
+    {
+      "id": "scene_302",
+      "image": "../food_scene_eval_v1/source_items/dish_1562691064.png",
+      "image_sha256": "4a1490b2b1e78c2ba35ead23bb88fbb1dbf5c9eaf6d3ba1a7a1dc7273bf1a7c1",
+      "target": {
+        "calories_kcal": 555.303711,
+        "protein_g": 21.98934,
+        "carbs_g": 64.772835,
+        "fat_g": 23.931829
+      },
+      "group_id": "dish_1562691064"
+    },
+    {
+      "id": "scene_303",
+      "image": "../food_scene_eval_v1/source_items/dish_1557937079.png",
+      "image_sha256": "51b9b9da9418f96969a0860e5918e28e37e0c608a0898b85d8035f76c04ba2b4",
+      "target": {
+        "calories_kcal": 146.069992,
+        "protein_g": 9.99,
+        "carbs_g": 0.378,
+        "fat_g": 11.339999
+      },
+      "group_id": "dish_1557937079"
+    },
+    {
+      "id": "scene_304",
+      "image": "../food_scene_eval_v1/source_items/dish_1558372948.png",
+      "image_sha256": "4181a90b0f03fea066f8495105a8a1daf062d6f19a3545830b9c9d76b3c6b878",
+      "target": {
+        "calories_kcal": 687.939026,
+        "protein_g": 26.656,
+        "carbs_g": 27.013,
+        "fat_g": 58.904999
+      },
+      "group_id": "dish_1558372948"
+    },
+    {
+      "id": "scene_305",
+      "image": "../food_scene_eval_v1/source_items/dish_1559841979.png",
+      "image_sha256": "286a510befca52ff018f3a31599b6f90a052d324d22f8f09adc347d7c1315afb",
+      "target": {
+        "calories_kcal": 39.289997,
+        "protein_g": 1.192,
+        "carbs_g": 9.13,
+        "fat_g": 0.287
+      },
+      "group_id": "dish_1559841979"
+    },
+    {
+      "id": "scene_306",
+      "image": "../food_scene_eval_v1/source_items/dish_1558720097.png",
+      "image_sha256": "2acbc154a59169b53733ff89329da5494df634adb7277cca0114935fab56c705",
+      "target": {
+        "calories_kcal": 30.34,
+        "protein_g": 0.666,
+        "carbs_g": 7.4,
+        "fat_g": 0.148
+      },
+      "group_id": "dish_1558720097"
+    },
+    {
+      "id": "scene_307",
+      "image": "../food_scene_eval_v1/source_items/dish_1560203424.png",
+      "image_sha256": "a81a20c3bf05b86e0b8253a0575d5b57403caf2b7b1a27e7d03c6786a2fffa7f",
+      "target": {
+        "calories_kcal": 451.753998,
+        "protein_g": 14.587999,
+        "carbs_g": 50.211998,
+        "fat_g": 22.271999
+      },
+      "group_id": "dish_1560203424"
+    },
+    {
+      "id": "scene_308",
+      "image": "../food_scene_eval_v1/source_items/dish_1561662814.png",
+      "image_sha256": "4409ace634bd31c42772af65616ce1968b1aedce493972c6a0a0838adab5a972",
+      "target": {
+        "calories_kcal": 23.243509,
+        "protein_g": 0.350089,
+        "carbs_g": 1.529342,
+        "fat_g": 1.875044
+      },
+      "group_id": "dish_1561662814"
+    },
+    {
+      "id": "scene_309",
+      "image": "../food_scene_eval_v1/source_items/dish_1564427406.png",
+      "image_sha256": "a6eb9aabb4c4162d892289d189ed49d38d0b650ffd264102ee56c333477d3279",
+      "target": {
+        "calories_kcal": 305.370026,
+        "protein_g": 30.51,
+        "carbs_g": 0.135,
+        "fat_g": 20.115
+      },
+      "group_id": "dish_1564427406"
+    },
+    {
+      "id": "scene_310",
+      "image": "../food_scene_eval_v1/source_items/dish_1564773826.png",
+      "image_sha256": "bfb7371240522465b184bde63e977c9067a0dfbc08612f2757c5ba7e13567718",
+      "target": {
+        "calories_kcal": 10.08,
+        "protein_g": 0.504,
+        "carbs_g": 2.184,
+        "fat_g": 0.112
+      },
+      "group_id": "dish_1564773826"
+    },
+    {
+      "id": "scene_311",
+      "image": "../food_scene_eval_v1/source_items/dish_1562099076.png",
+      "image_sha256": "08020dd3de84fd31cc61ba0ed681bedbcb6f257b1b3728d9bbe9154bb13327fa",
+      "target": {
+        "calories_kcal": 110.181,
+        "protein_g": 4.357234,
+        "carbs_g": 14.762364,
+        "fat_g": 3.761948
+      },
+      "group_id": "dish_1562099076"
+    },
+    {
+      "id": "scene_312",
+      "image": "../food_scene_eval_v1/source_items/dish_1562774099.png",
+      "image_sha256": "056f863e0188ffa3f6e8b4622e0ecae3760176f909335688fe9c0b00da3a6415",
+      "target": {
+        "calories_kcal": 51.993542,
+        "protein_g": 1.28,
+        "carbs_g": 6.156128,
+        "fat_g": 2.787097
+      },
+      "group_id": "dish_1562774099"
+    },
+    {
+      "id": "scene_313",
+      "image": "../food_scene_eval_v1/source_items/dish_1563221025.png",
+      "image_sha256": "02b44f5f1a63dbca7bbe4d91474ef8f137fdd7047158cd7325796d7a8e92d71f",
+      "target": {
+        "calories_kcal": 245.445801,
+        "protein_g": 25.94677,
+        "carbs_g": 4.359616,
+        "fat_g": 12.988835
+      },
+      "group_id": "dish_1563221025"
+    },
+    {
+      "id": "scene_314",
+      "image": "../food_scene_eval_v1/source_items/dish_1562691000.png",
+      "image_sha256": "d85bff26507c0667c6699b9efcfd0558379c2f6fec38a6175b063569f74b7bb7",
+      "target": {
+        "calories_kcal": 326.621704,
+        "protein_g": 16.56134,
+        "carbs_g": 27.178827,
+        "fat_g": 17.551828
+      },
+      "group_id": "dish_1562691000"
+    },
+    {
+      "id": "scene_315",
+      "image": "../food_scene_eval_v1/source_items/dish_1558461607.png",
+      "image_sha256": "c8b6b0c9e23d7d81880156f19124f42f28a87048eba23195774eb98aa2a9b459",
+      "target": {
+        "calories_kcal": 87.629997,
+        "protein_g": 0.889,
+        "carbs_g": 22.860001,
+        "fat_g": 0.254
+      },
+      "group_id": "dish_1558461607"
+    },
+    {
+      "id": "scene_316",
+      "image": "../food_scene_eval_v1/source_items/dish_1558110436.png",
+      "image_sha256": "afb4d8a21c199f51887959549bbb3217a262807ec93f95b3672ec4c58d7ade25",
+      "target": {
+        "calories_kcal": 85.629005,
+        "protein_g": 1.104,
+        "carbs_g": 20.285999,
+        "fat_g": 0.138
+      },
+      "group_id": "dish_1558110436"
+    },
+    {
+      "id": "scene_317",
+      "image": "../food_scene_eval_v1/source_items/dish_1562700593.png",
+      "image_sha256": "198d1eed30af2b27726c845a803ed05de1e09eaf20f57838ef688aeaeac98e65",
+      "target": {
+        "calories_kcal": 385.773926,
+        "protein_g": 37.046314,
+        "carbs_g": 18.611984,
+        "fat_g": 29.806803
+      },
+      "group_id": "dish_1562700593"
+    },
+    {
+      "id": "scene_318",
+      "image": "../food_scene_eval_v1/source_items/dish_1566838286.png",
+      "image_sha256": "de6223278512c4fc420bf38b8c69dd9b6a20a97a393f51ba6397a6b13a77e625",
+      "target": {
+        "calories_kcal": 72.5,
+        "protein_g": 0.725,
+        "carbs_g": 18.849998,
+        "fat_g": 0.145
+      },
+      "group_id": "dish_1566838286"
+    },
+    {
+      "id": "scene_319",
+      "image": "../food_scene_eval_v1/source_items/dish_1558030383.png",
+      "image_sha256": "326752b29c3fccfc0ec3452acfd6eb361e2ade14a3b36fe5b3c9dc6f30e2aa25",
+      "target": {
+        "calories_kcal": 140.660004,
+        "protein_g": 9.62,
+        "carbs_g": 0.364,
+        "fat_g": 10.92
+      },
+      "group_id": "dish_1558030383"
+    },
+    {
+      "id": "scene_320",
+      "image": "../food_scene_eval_v1/source_items/dish_1563294987.png",
+      "image_sha256": "9ae5846fbf1d1ef0ca2e1efeca8670f2bc353b6ba0e23e6db729b95f3b2d820a",
+      "target": {
+        "calories_kcal": 97.379997,
+        "protein_g": 6.66,
+        "carbs_g": 0.252,
+        "fat_g": 7.56
+      },
+      "group_id": "dish_1563294987"
+    },
+    {
+      "id": "scene_321",
+      "image": "../food_scene_eval_v1/source_items/dish_1558545738.png",
+      "image_sha256": "848accedf6f1c6e09acba3f1993ae8e8bbccf7f3bd95eacae4c4cf6ca991c00a",
+      "target": {
+        "calories_kcal": 73.839996,
+        "protein_g": 0.426,
+        "carbs_g": 19.879999,
+        "fat_g": 0.284
+      },
+      "group_id": "dish_1558545738"
+    },
+    {
+      "id": "scene_322",
+      "image": "../food_scene_eval_v1/source_items/dish_1568305198.png",
+      "image_sha256": "c53afa9d4dd4333b114371f7de9647a770c384ecc6d382506dba25a5d27615b4",
+      "target": {
+        "calories_kcal": 311.354004,
+        "protein_g": 23.862001,
+        "carbs_g": 2.542,
+        "fat_g": 23.042
+      },
+      "group_id": "dish_1568305198"
+    },
+    {
+      "id": "scene_323",
+      "image": "../food_scene_eval_v1/source_items/dish_1562776428.png",
+      "image_sha256": "4bec45599c78d96cc768ba5f03c5afa470d4589c370cd6e13637574664a91996",
+      "target": {
+        "calories_kcal": 33.69978,
+        "protein_g": 2.209742,
+        "carbs_g": 5.852568,
+        "fat_g": 0.844443
+      },
+      "group_id": "dish_1562776428"
+    }
+  ]
+}

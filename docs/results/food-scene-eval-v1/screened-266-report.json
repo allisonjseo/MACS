@@ -1,0 +1,569 @@
+{
+  "subset": "screened_unflagged_minus_scene_029",
+  "n": 266,
+  "excluded": {
+    "recorded_framing_flags": [
+      "scene_012",
+      "scene_014",
+      "scene_034",
+      "scene_035",
+      "scene_038",
+      "scene_039",
+      "scene_040",
+      "scene_041",
+      "scene_042",
+      "scene_043",
+      "scene_044",
+      "scene_045",
+      "scene_046",
+      "scene_047",
+      "scene_048",
+      "scene_049",
+      "scene_064",
+      "scene_075",
+      "scene_076",
+      "scene_148",
+      "scene_200",
+      "scene_201",
+      "scene_215",
+      "scene_229",
+      "scene_230",
+      "scene_232",
+      "scene_233",
+      "scene_247",
+      "scene_257",
+      "scene_258",
+      "scene_268",
+      "scene_283",
+      "scene_285",
+      "scene_286",
+      "scene_287",
+      "scene_288",
+      "scene_289",
+      "scene_291",
+      "scene_292",
+      "scene_296",
+      "scene_297",
+      "scene_298",
+      "scene_299",
+      "scene_300",
+      "scene_301",
+      "scene_302",
+      "scene_303",
+      "scene_304",
+      "scene_305",
+      "scene_306",
+      "scene_307",
+      "scene_321"
+    ],
+    "visually_confirmed_original_food_carryover": [
+      "scene_029"
+    ]
+  },
+  "source_manifest_sha256": "50827f09e7f9def084955d0e282271abe5676f183cfe7f601b93da1918fc5a35",
+  "pairing_sha256": "057f5577523db32085bdad4fcf6b3c996ae7f66271923a55bf78b3d65bb73c7e",
+  "plan_sha256": "28d2f8953403ccef5a45cffd65d81feffa040d1b004978821c8461e465b7052f",
+  "sample_ids": [
+    "scene_001",
+    "scene_002",
+    "scene_003",
+    "scene_004",
+    "scene_005",
+    "scene_006",
+    "scene_007",
+    "scene_008",
+    "scene_009",
+    "scene_010",
+    "scene_011",
+    "scene_013",
+    "scene_015",
+    "scene_016",
+    "scene_017",
+    "scene_019",
+    "scene_020",
+    "scene_021",
+    "scene_022",
+    "scene_023",
+    "scene_024",
+    "scene_025",
+    "scene_026",
+    "scene_027",
+    "scene_028",
+    "scene_030",
+    "scene_031",
+    "scene_032",
+    "scene_033",
+    "scene_036",
+    "scene_037",
+    "scene_053",
+    "scene_054",
+    "scene_055",
+    "scene_056",
+    "scene_057",
+    "scene_058",
+    "scene_059",
+    "scene_060",
+    "scene_061",
+    "scene_062",
+    "scene_063",
+    "scene_065",
+    "scene_066",
+    "scene_067",
+    "scene_068",
+    "scene_069",
+    "scene_070",
+    "scene_071",
+    "scene_072",
+    "scene_073",
+    "scene_074",
+    "scene_077",
+    "scene_078",
+    "scene_079",
+    "scene_080",
+    "scene_081",
+    "scene_082",
+    "scene_083",
+    "scene_084",
+    "scene_085",
+    "scene_086",
+    "scene_087",
+    "scene_088",
+    "scene_089",
+    "scene_090",
+    "scene_091",
+    "scene_092",
+    "scene_093",
+    "scene_094",
+    "scene_095",
+    "scene_096",
+    "scene_097",
+    "scene_098",
+    "scene_099",
+    "scene_100",
+    "scene_101",
+    "scene_102",
+    "scene_103",
+    "scene_104",
+    "scene_105",
+    "scene_106",
+    "scene_107",
+    "scene_108",
+    "scene_109",
+    "scene_110",
+    "scene_111",
+    "scene_112",
+    "scene_113",
+    "scene_114",
+    "scene_115",
+    "scene_116",
+    "scene_117",
+    "scene_118",
+    "scene_119",
+    "scene_120",
+    "scene_121",
+    "scene_122",
+    "scene_123",
+    "scene_124",
+    "scene_125",
+    "scene_126",
+    "scene_127",
+    "scene_128",
+    "scene_129",
+    "scene_130",
+    "scene_131",
+    "scene_132",
+    "scene_133",
+    "scene_134",
+    "scene_135",
+    "scene_136",
+    "scene_137",
+    "scene_138",
+    "scene_139",
+    "scene_140",
+    "scene_141",
+    "scene_142",
+    "scene_143",
+    "scene_144",
+    "scene_145",
+    "scene_146",
+    "scene_147",
+    "scene_149",
+    "scene_150",
+    "scene_151",
+    "scene_152",
+    "scene_153",
+    "scene_154",
+    "scene_155",
+    "scene_156",
+    "scene_157",
+    "scene_158",
+    "scene_159",
+    "scene_160",
+    "scene_161",
+    "scene_162",
+    "scene_163",
+    "scene_164",
+    "scene_165",
+    "scene_166",
+    "scene_167",
+    "scene_168",
+    "scene_169",
+    "scene_170",
+    "scene_171",
+    "scene_172",
+    "scene_173",
+    "scene_174",
+    "scene_175",
+    "scene_176",
+    "scene_177",
+    "scene_178",
+    "scene_179",
+    "scene_180",
+    "scene_181",
+    "scene_182",
+    "scene_183",
+    "scene_184",
+    "scene_185",
+    "scene_186",
+    "scene_187",
+    "scene_188",
+    "scene_189",
+    "scene_190",
+    "scene_191",
+    "scene_192",
+    "scene_193",
+    "scene_194",
+    "scene_195",
+    "scene_196",
+    "scene_197",
+    "scene_198",
+    "scene_199",
+    "scene_202",
+    "scene_203",
+    "scene_204",
+    "scene_205",
+    "scene_206",
+    "scene_207",
+    "scene_208",
+    "scene_209",
+    "scene_210",
+    "scene_211",
+    "scene_212",
+    "scene_213",
+    "scene_214",
+    "scene_216",
+    "scene_217",
+    "scene_218",
+    "scene_219",
+    "scene_220",
+    "scene_221",
+    "scene_222",
+    "scene_223",
+    "scene_224",
+    "scene_225",
+    "scene_226",
+    "scene_227",
+    "scene_228",
+    "scene_231",
+    "scene_234",
+    "scene_235",
+    "scene_236",
+    "scene_237",
+    "scene_238",
+    "scene_239",
+    "scene_240",
+    "scene_241",
+    "scene_242",
+    "scene_243",
+    "scene_244",
+    "scene_245",
+    "scene_246",
+    "scene_248",
+    "scene_249",
+    "scene_250",
+    "scene_251",
+    "scene_252",
+    "scene_253",
+    "scene_254",
+    "scene_255",
+    "scene_256",
+    "scene_259",
+    "scene_260",
+    "scene_261",
+    "scene_262",
+    "scene_263",
+    "scene_264",
+    "scene_265",
+    "scene_266",
+    "scene_267",
+    "scene_269",
+    "scene_270",
+    "scene_271",
+    "scene_272",
+    "scene_273",
+    "scene_274",
+    "scene_275",
+    "scene_276",
+    "scene_277",
+    "scene_278",
+    "scene_279",
+    "scene_280",
+    "scene_281",
+    "scene_282",
+    "scene_284",
+    "scene_290",
+    "scene_293",
+    "scene_294",
+    "scene_295",
+    "scene_308",
+    "scene_309",
+    "scene_310",
+    "scene_311",
+    "scene_312",
+    "scene_313",
+    "scene_314",
+    "scene_315",
+    "scene_316",
+    "scene_317",
+    "scene_318",
+    "scene_319",
+    "scene_320",
+    "scene_322",
+    "scene_323"
+  ],
+  "model_order_by_synthetic_mae": [
+    "luna",
+    "dino",
+    "gaussian-dino",
+    "point-dino",
+    "resnet",
+    "gaussian-resnet",
+    "point-resnet",
+    "gaussian-swin",
+    "point-swin",
+    "swin",
+    "mean"
+  ],
+  "metrics": {
+    "dino": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 55.93064732188382,
+        "mae_ci95_kcal": [
+          48.951779822457446,
+          63.66584134225286
+        ],
+        "within_20pct": 49.81132075471698
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 115.64786028579873,
+        "mae_ci95_kcal": [
+          102.48436046681552,
+          129.51576355423586
+        ],
+        "within_20pct": 22.641509433962266
+      }
+    },
+    "gaussian-dino": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 56.09460031338111,
+        "mae_ci95_kcal": [
+          48.86994442696184,
+          64.01428502870442
+        ],
+        "within_20pct": 50.943396226415096
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 117.39877822104822,
+        "mae_ci95_kcal": [
+          104.49354490975966,
+          131.1476794737436
+        ],
+        "within_20pct": 23.39622641509434
+      }
+    },
+    "point-dino": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 56.84340742095718,
+        "mae_ci95_kcal": [
+          49.75048598488567,
+          64.38628406623103
+        ],
+        "within_20pct": 48.301886792452834
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 119.64874346127158,
+        "mae_ci95_kcal": [
+          105.7772195151313,
+          134.11614155085945
+        ],
+        "within_20pct": 23.77358490566038
+      }
+    },
+    "resnet": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 83.93796547971613,
+        "mae_ci95_kcal": [
+          73.37988475378565,
+          95.58235508903267
+        ],
+        "within_20pct": 36.9811320754717
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 125.20835606176574,
+        "mae_ci95_kcal": [
+          110.20499168159023,
+          141.03172641220786
+        ],
+        "within_20pct": 24.528301886792452
+      }
+    },
+    "gaussian-resnet": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 86.05733274660774,
+        "mae_ci95_kcal": [
+          76.09681097209629,
+          96.81857338123129
+        ],
+        "within_20pct": 32.83018867924528
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 126.71406635189656,
+        "mae_ci95_kcal": [
+          112.35921614448829,
+          142.11748718868327
+        ],
+        "within_20pct": 21.88679245283019
+      }
+    },
+    "point-resnet": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 83.62063876026492,
+        "mae_ci95_kcal": [
+          74.20651916877588,
+          94.0971742061618
+        ],
+        "within_20pct": 33.20754716981132
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 133.95345065639683,
+        "mae_ci95_kcal": [
+          118.99172415301733,
+          149.99746298003663
+        ],
+        "within_20pct": 22.641509433962266
+      }
+    },
+    "swin": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 65.70421802410934,
+        "mae_ci95_kcal": [
+          57.20715863867986,
+          74.81543161757425
+        ],
+        "within_20pct": 44.905660377358494
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 156.3351642614691,
+        "mae_ci95_kcal": [
+          142.4643592635173,
+          170.39435955863792
+        ],
+        "within_20pct": 22.264150943396228
+      }
+    },
+    "gaussian-swin": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 67.53507439888908,
+        "mae_ci95_kcal": [
+          58.81735218037843,
+          76.83589859118213
+        ],
+        "within_20pct": 43.39622641509434
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 154.07819793862706,
+        "mae_ci95_kcal": [
+          139.1604854945586,
+          169.38814426840784
+        ],
+        "within_20pct": 19.245283018867926
+      }
+    },
+    "point-swin": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 69.44875405069314,
+        "mae_ci95_kcal": [
+          59.752752106345355,
+          79.86410760087742
+        ],
+        "within_20pct": 45.660377358490564
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 155.14434176685856,
+        "mae_ci95_kcal": [
+          138.54261666166659,
+          172.45114825239668
+        ],
+        "within_20pct": 23.77358490566038
+      }
+    },
+    "mean": {
+      "source": {
+        "n": 266,
+        "calorie_mae_kcal": 177.35420104879066,
+        "mae_ci95_kcal": [
+          159.9260164807861,
+          196.29421597768635
+        ],
+        "within_20pct": 13.962264150943396
+      },
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 177.35420104879066,
+        "mae_ci95_kcal": [
+          159.9260164807861,
+          196.29421597768635
+        ],
+        "within_20pct": 13.962264150943396
+      }
+    },
+    "luna": {
+      "synthetic": {
+        "n": 266,
+        "calorie_mae_kcal": 106.65842843233084,
+        "mae_ci95_kcal": [
+          93.30596950620301,
+          121.87543981118421
+        ],
+        "within_20pct": 31.69811320754717
+      }
+    }
+  },
+  "luna_minus_selected_dino_paired_error_kcal": {
+    "mean": -8.989431853467899,
+    "ci95": [
+      -25.08399876905554,
+      8.558367738903891
+    ]
+  },
+  "label_status": "Nutrition5k source-food proxies; remaining portions have not been individually verified",
+  "selection_status": "Post hoc quality screening; exploratory comparison, not an untouched benchmark"
+}

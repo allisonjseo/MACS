@@ -1,0 +1,665 @@
+{
+  "subsets": {
+    "all_319": {
+      "metrics": [
+        {
+          "model": "resnet",
+          "label": "Selected ResNet-152",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 79.60726984891446,
+          "calorie_mae_ci95": [
+            70.40209699955496,
+            89.47469743936998
+          ],
+          "calories_within_20pct": 38.9937106918239,
+          "protein_mae_g": 7.99500903463793,
+          "carbs_mae_g": 7.299090137725925,
+          "fat_mae_g": 5.963591320215686
+        },
+        {
+          "model": "resnet",
+          "label": "Selected ResNet-152",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 131.4064892386731,
+          "calorie_mae_ci95": [
+            118.01465810595518,
+            145.61298102109697
+          ],
+          "calories_within_20pct": 22.0125786163522,
+          "protein_mae_g": 11.534256686049124,
+          "carbs_mae_g": 11.523371993567967,
+          "fat_mae_g": 8.525716662332757
+        },
+        {
+          "model": "swin",
+          "label": "Selected Swin V2",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 64.28782947920442,
+          "calorie_mae_ci95": [
+            56.561193308107605,
+            72.44096927903152
+          ],
+          "calories_within_20pct": 45.59748427672956,
+          "protein_mae_g": 6.021138813096194,
+          "carbs_mae_g": 5.838887486693379,
+          "fat_mae_g": 4.41856772335825
+        },
+        {
+          "model": "swin",
+          "label": "Selected Swin V2",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 173.2595324905956,
+          "calorie_mae_ci95": [
+            159.0511030761324,
+            188.20060490932119
+          ],
+          "calories_within_20pct": 20.754716981132077,
+          "protein_mae_g": 13.473588933169951,
+          "carbs_mae_g": 12.059550525249804,
+          "fat_mae_g": 9.617092085013747
+        },
+        {
+          "model": "dino",
+          "label": "Selected DINOv3",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 54.69579989989776,
+          "calorie_mae_ci95": [
+            48.23900423116076,
+            61.77497614665236
+          ],
+          "calories_within_20pct": 50.0,
+          "protein_mae_g": 5.467125293002999,
+          "carbs_mae_g": 5.595560490176974,
+          "fat_mae_g": 4.291740872853724
+        },
+        {
+          "model": "dino",
+          "label": "Selected DINOv3",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 123.05300976900776,
+          "calorie_mae_ci95": [
+            110.8290963967538,
+            136.04415461967307
+          ],
+          "calories_within_20pct": 21.069182389937108,
+          "protein_mae_g": 10.29017750644007,
+          "carbs_mae_g": 10.525663247588632,
+          "fat_mae_g": 8.752401971756413
+        },
+        {
+          "model": "point-resnet",
+          "label": "Earlier ResNet point",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 79.53244990992359,
+          "calorie_mae_ci95": [
+            71.02134440042798,
+            88.90251422946777
+          ],
+          "calories_within_20pct": 34.90566037735849,
+          "protein_mae_g": 7.813953697457531,
+          "carbs_mae_g": 7.501750656352363,
+          "fat_mae_g": 5.096838897300218
+        },
+        {
+          "model": "point-resnet",
+          "label": "Earlier ResNet point",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 140.21828691495946,
+          "calorie_mae_ci95": [
+            126.38840855746666,
+            155.14733098882735
+          ],
+          "calories_within_20pct": 20.754716981132077,
+          "protein_mae_g": 12.544964229337399,
+          "carbs_mae_g": 12.95539191193488,
+          "fat_mae_g": 9.163714574513882
+        },
+        {
+          "model": "point-swin",
+          "label": "Earlier Swin point",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 66.63535725221332,
+          "calorie_mae_ci95": [
+            58.078577390972846,
+            75.71967794156176
+          ],
+          "calories_within_20pct": 45.28301886792453,
+          "protein_mae_g": 6.006778446046262,
+          "carbs_mae_g": 5.987835234944789,
+          "fat_mae_g": 4.719946407190592
+        },
+        {
+          "model": "point-swin",
+          "label": "Earlier Swin point",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 173.2836009736328,
+          "calorie_mae_ci95": [
+            156.5360007302368,
+            190.6259842133452
+          ],
+          "calories_within_20pct": 22.32704402515723,
+          "protein_mae_g": 16.81196200524577,
+          "carbs_mae_g": 11.662310435700899,
+          "fat_mae_g": 10.847832426409205
+        },
+        {
+          "model": "point-dino",
+          "label": "Earlier DINO point",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 55.174516611618955,
+          "calorie_mae_ci95": [
+            48.78897886176398,
+            62.18272225037203
+          ],
+          "calories_within_20pct": 49.056603773584904,
+          "protein_mae_g": 5.470671029460082,
+          "carbs_mae_g": 5.7350028643096636,
+          "fat_mae_g": 4.435406335158489
+        },
+        {
+          "model": "point-dino",
+          "label": "Earlier DINO point",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 129.49566436631503,
+          "calorie_mae_ci95": [
+            115.74740247698765,
+            143.85330441735158
+          ],
+          "calories_within_20pct": 21.69811320754717,
+          "protein_mae_g": 11.090942720904025,
+          "carbs_mae_g": 11.08035014129983,
+          "fat_mae_g": 8.680376826324462
+        },
+        {
+          "model": "gaussian-resnet",
+          "label": "Earlier ResNet Gaussian",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 82.05908265404891,
+          "calorie_mae_ci95": [
+            73.22001357423513,
+            91.36615167941954
+          ],
+          "calories_within_20pct": 33.9622641509434,
+          "protein_mae_g": 8.048679850754501,
+          "carbs_mae_g": 7.437953677227343,
+          "fat_mae_g": 5.891955268022592
+        },
+        {
+          "model": "gaussian-resnet",
+          "label": "Earlier ResNet Gaussian",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 132.42250408118633,
+          "calorie_mae_ci95": [
+            119.38127439546295,
+            146.32759000453228
+          ],
+          "calories_within_20pct": 20.440251572327046,
+          "protein_mae_g": 11.860984875696452,
+          "carbs_mae_g": 11.73571612664489,
+          "fat_mae_g": 8.379440708781466
+        },
+        {
+          "model": "gaussian-swin",
+          "label": "Earlier Swin Gaussian",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 66.30282422875442,
+          "calorie_mae_ci95": [
+            58.71883723686761,
+            74.57762620184766
+          ],
+          "calories_within_20pct": 41.509433962264154,
+          "protein_mae_g": 6.355417089829974,
+          "carbs_mae_g": 6.084322582246499,
+          "fat_mae_g": 4.947473081932809
+        },
+        {
+          "model": "gaussian-swin",
+          "label": "Earlier Swin Gaussian",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 168.32017498476378,
+          "calorie_mae_ci95": [
+            153.79522860165838,
+            183.30336232679483
+          ],
+          "calories_within_20pct": 18.553459119496853,
+          "protein_mae_g": 14.518637695532723,
+          "carbs_mae_g": 11.481612398508293,
+          "fat_mae_g": 11.530446991144354
+        },
+        {
+          "model": "gaussian-dino",
+          "label": "Earlier DINO Gaussian",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 55.27970046165386,
+          "calorie_mae_ci95": [
+            48.70037565702314,
+            62.62483902432167
+          ],
+          "calories_within_20pct": 50.62893081761006,
+          "protein_mae_g": 5.733695550051698,
+          "carbs_mae_g": 5.881323655519108,
+          "fat_mae_g": 4.284866959989733
+        },
+        {
+          "model": "gaussian-dino",
+          "label": "Earlier DINO Gaussian",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 124.53334922273889,
+          "calorie_mae_ci95": [
+            112.48659901358607,
+            137.25014682126263
+          ],
+          "calories_within_20pct": 21.38364779874214,
+          "protein_mae_g": 10.387738119492294,
+          "carbs_mae_g": 10.435411987127896,
+          "fat_mae_g": 8.611809380088783
+        },
+        {
+          "model": "mean",
+          "label": "Training mean",
+          "population": "source",
+          "n": 319,
+          "calorie_mae": 174.45736865028138,
+          "calorie_mae_ci95": [
+            158.60677904183763,
+            190.8679060831943
+          ],
+          "calories_within_20pct": 14.465408805031446,
+          "protein_mae_g": 14.983230712062902,
+          "carbs_mae_g": 13.950036651912503,
+          "fat_mae_g": 10.76810927963479
+        },
+        {
+          "model": "mean",
+          "label": "Training mean",
+          "population": "synthetic",
+          "n": 319,
+          "calorie_mae": 174.45736865028138,
+          "calorie_mae_ci95": [
+            158.60677904183763,
+            190.8679060831943
+          ],
+          "calories_within_20pct": 14.465408805031446,
+          "protein_mae_g": 14.983230712062902,
+          "carbs_mae_g": 13.950036651912503,
+          "fat_mae_g": 10.76810927963479
+        }
+      ],
+      "synthetic_ranking": [
+        "dino",
+        "gaussian-dino",
+        "point-dino",
+        "resnet",
+        "gaussian-resnet",
+        "point-resnet",
+        "gaussian-swin",
+        "swin",
+        "point-swin",
+        "mean"
+      ],
+      "selected_ranking": [
+        "dino",
+        "resnet",
+        "swin"
+      ],
+      "selected_top_vs_second": {
+        "first": "dino",
+        "second": "resnet",
+        "mean_mae_difference_first_minus_second": -8.353479469665336,
+        "ci95": [
+          -19.444112202607794,
+          2.999627065401367
+        ]
+      }
+    },
+    "no_framing_flags_267": {
+      "metrics": [
+        {
+          "model": "resnet",
+          "label": "Selected ResNet-152",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 83.74346115382505,
+          "calorie_mae_ci95": [
+            73.22954375264175,
+            94.66501888784818
+          ],
+          "calories_within_20pct": 37.21804511278196,
+          "protein_mae_g": 8.36627074016854,
+          "carbs_mae_g": 7.577792307320241,
+          "fat_mae_g": 6.124554268387127
+        },
+        {
+          "model": "resnet",
+          "label": "Selected ResNet-152",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 124.84331423041755,
+          "calorie_mae_ci95": [
+            109.63156234159865,
+            140.08406288781043
+          ],
+          "calories_within_20pct": 24.81203007518797,
+          "protein_mae_g": 11.491459427450916,
+          "carbs_mae_g": 11.54724988562629,
+          "fat_mae_g": 8.025299883883358
+        },
+        {
+          "model": "swin",
+          "label": "Selected Swin V2",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 65.68561409668699,
+          "calorie_mae_ci95": [
+            57.228975841535544,
+            74.55400335767781
+          ],
+          "calories_within_20pct": 45.11278195488722,
+          "protein_mae_g": 6.155708703583107,
+          "carbs_mae_g": 6.039208513871211,
+          "fat_mae_g": 4.486224459391276
+        },
+        {
+          "model": "swin",
+          "label": "Selected Swin V2",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 156.39318541836377,
+          "calorie_mae_ci95": [
+            142.60321690215275,
+            170.92047070982753
+          ],
+          "calories_within_20pct": 22.18045112781955,
+          "protein_mae_g": 12.045360302181171,
+          "carbs_mae_g": 11.481412207358142,
+          "fat_mae_g": 8.771197932299438
+        },
+        {
+          "model": "dino",
+          "label": "Selected DINOv3",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 55.76433687215443,
+          "calorie_mae_ci95": [
+            48.626122323068,
+            63.55629200499198
+          ],
+          "calories_within_20pct": 50.0,
+          "protein_mae_g": 5.5134116387182805,
+          "carbs_mae_g": 5.752430413833446,
+          "fat_mae_g": 4.311080526426965
+        },
+        {
+          "model": "dino",
+          "label": "Selected DINOv3",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 117.66514785688422,
+          "calorie_mae_ci95": [
+            103.8557313647813,
+            132.27992739624725
+          ],
+          "calories_within_20pct": 22.55639097744361,
+          "protein_mae_g": 10.049179861579354,
+          "carbs_mae_g": 10.309517250113842,
+          "fat_mae_g": 8.21351888741014
+        },
+        {
+          "model": "point-resnet",
+          "label": "Earlier ResNet point",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 83.38972972533357,
+          "calorie_mae_ci95": [
+            73.69421561130416,
+            93.39317319418495
+          ],
+          "calories_within_20pct": 33.45864661654135,
+          "protein_mae_g": 8.275354416484932,
+          "carbs_mae_g": 7.755617012266009,
+          "fat_mae_g": 5.232826152633495
+        },
+        {
+          "model": "point-resnet",
+          "label": "Earlier ResNet point",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 133.64041760637582,
+          "calorie_mae_ci95": [
+            118.55333031754365,
+            149.48339352073862
+          ],
+          "calories_within_20pct": 22.932330827067666,
+          "protein_mae_g": 12.48147011583101,
+          "carbs_mae_g": 13.050666310646314,
+          "fat_mae_g": 8.790100304938841
+        },
+        {
+          "model": "point-swin",
+          "label": "Earlier Swin point",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 69.3006917043832,
+          "calorie_mae_ci95": [
+            59.60567642322828,
+            79.57318710135219
+          ],
+          "calories_within_20pct": 45.86466165413533,
+          "protein_mae_g": 6.217644213462345,
+          "carbs_mae_g": 6.19020634932843,
+          "fat_mae_g": 4.825827526100301
+        },
+        {
+          "model": "point-swin",
+          "label": "Earlier Swin point",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 154.7193836024988,
+          "calorie_mae_ci95": [
+            138.2471386312275,
+            172.38436370640645
+          ],
+          "calories_within_20pct": 24.06015037593985,
+          "protein_mae_g": 13.96127596783516,
+          "carbs_mae_g": 11.283913131726441,
+          "fat_mae_g": 9.979790436985889
+        },
+        {
+          "model": "point-dino",
+          "label": "Earlier DINO point",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 56.807670907098554,
+          "calorie_mae_ci95": [
+            49.52350701546736,
+            64.4722214256524
+          ],
+          "calories_within_20pct": 48.49624060150376,
+          "protein_mae_g": 5.591504999252034,
+          "carbs_mae_g": 5.935773975758299,
+          "fat_mae_g": 4.480184459514261
+        },
+        {
+          "model": "point-dino",
+          "label": "Earlier DINO point",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 122.32917904056573,
+          "calorie_mae_ci95": [
+            107.36636511061683,
+            138.31355157169634
+          ],
+          "calories_within_20pct": 23.684210526315788,
+          "protein_mae_g": 10.92649140395261,
+          "carbs_mae_g": 10.85969670873932,
+          "fat_mae_g": 8.045182878749204
+        },
+        {
+          "model": "gaussian-resnet",
+          "label": "Earlier ResNet Gaussian",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 85.96640343194053,
+          "calorie_mae_ci95": [
+            75.7582106551243,
+            96.18374942298195
+          ],
+          "calories_within_20pct": 33.08270676691729,
+          "protein_mae_g": 8.300383538810816,
+          "carbs_mae_g": 7.611946818041626,
+          "fat_mae_g": 6.055433936706658
+        },
+        {
+          "model": "gaussian-resnet",
+          "label": "Earlier ResNet Gaussian",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 126.28585209202731,
+          "calorie_mae_ci95": [
+            111.83697527643275,
+            140.79332358641176
+          ],
+          "calories_within_20pct": 22.18045112781955,
+          "protein_mae_g": 11.718695363311653,
+          "carbs_mae_g": 11.747893714857922,
+          "fat_mae_g": 7.8857495408686376
+        },
+        {
+          "model": "gaussian-swin",
+          "label": "Earlier Swin Gaussian",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 67.4407128695393,
+          "calorie_mae_ci95": [
+            58.751727902077384,
+            76.99851233533839
+          ],
+          "calories_within_20pct": 43.609022556390975,
+          "protein_mae_g": 6.5016871050129295,
+          "carbs_mae_g": 6.204793822854032,
+          "fat_mae_g": 5.083724811037785
+        },
+        {
+          "model": "gaussian-swin",
+          "label": "Earlier Swin Gaussian",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 153.95597682395174,
+          "calorie_mae_ci95": [
+            139.06148841257487,
+            169.47289935319145
+          ],
+          "calories_within_20pct": 19.172932330827066,
+          "protein_mae_g": 13.037387291243308,
+          "carbs_mae_g": 10.991958793386852,
+          "fat_mae_g": 10.673465681760982
+        },
+        {
+          "model": "gaussian-dino",
+          "label": "Earlier DINO Gaussian",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 55.938020580699906,
+          "calorie_mae_ci95": [
+            48.67135896421949,
+            63.95528843901494
+          ],
+          "calories_within_20pct": 51.127819548872175,
+          "protein_mae_g": 5.812082135893747,
+          "carbs_mae_g": 6.085621866138701,
+          "fat_mae_g": 4.329577838088589
+        },
+        {
+          "model": "gaussian-dino",
+          "label": "Earlier DINO Gaussian",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 119.28474441541579,
+          "calorie_mae_ci95": [
+            105.6753537389792,
+            133.5121861482953
+          ],
+          "calories_within_20pct": 23.308270676691727,
+          "protein_mae_g": 10.18782570165627,
+          "carbs_mae_g": 10.301141319489325,
+          "fat_mae_g": 8.093344573922947
+        },
+        {
+          "model": "mean",
+          "label": "Training mean",
+          "population": "source",
+          "n": 267,
+          "calorie_mae": 177.09953504247554,
+          "calorie_mae_ci95": [
+            159.0160704235163,
+            195.77061931887755
+          ],
+          "calories_within_20pct": 13.909774436090224,
+          "protein_mae_g": 15.652715763950827,
+          "carbs_mae_g": 14.461420062582524,
+          "fat_mae_g": 10.669717578908664
+        },
+        {
+          "model": "mean",
+          "label": "Training mean",
+          "population": "synthetic",
+          "n": 267,
+          "calorie_mae": 177.09953504247554,
+          "calorie_mae_ci95": [
+            159.0160704235163,
+            195.77061931887755
+          ],
+          "calories_within_20pct": 13.909774436090224,
+          "protein_mae_g": 15.652715763950827,
+          "carbs_mae_g": 14.461420062582524,
+          "fat_mae_g": 10.669717578908664
+        }
+      ],
+      "synthetic_ranking": [
+        "dino",
+        "gaussian-dino",
+        "point-dino",
+        "resnet",
+        "gaussian-resnet",
+        "point-resnet",
+        "gaussian-swin",
+        "point-swin",
+        "swin",
+        "mean"
+      ],
+      "selected_ranking": [
+        "dino",
+        "resnet",
+        "swin"
+      ],
+      "selected_top_vs_second": {
+        "first": "dino",
+        "second": "resnet",
+        "mean_mae_difference_first_minus_second": -7.1781663735333305,
+        "ci95": [
+          -18.924805248536803,
+          4.950177045607529
+        ]
+      }
+    }
+  },
+  "caveat": "Synthetic labels are Nutrition5k source-food proxies; edited portions were not individually validated."
+}

@@ -1,0 +1,15 @@
+{
+  "definition": "pretrained frozen DINOv3 features plus a seeded random calorie head; no nutrition training",
+  "n": 68,
+  "calorie_mae": 157.91768846866384,
+  "mae_ci95": [
+    134.1855883918425,
+    183.673622258495
+  ],
+  "calories_within_20pct": 16.176470588235293,
+  "head_seed": 42,
+  "target_mean_kcal": 256.7865295410156,
+  "target_std_kcal": 225.2147979736328,
+  "plan_sha256": "455852434342e8e3f9e953299a02b1b622fc090b86e0bb27ab080573283ca3ab",
+  "label_status": "synthetic calories are source-food portion-preservation proxies, not individually verified"
+}

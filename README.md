@@ -10,6 +10,11 @@ Before evaluating a new population, inspect it in the [shared dataset review vie
 The viewer includes source labels,
 retained/excluded samples, integrity checks, and separate human review notes.
 
+To measure the shift from Nutrition5k's overhead photos to phone photos, see
+[synthetic food scene generation](docs/synthetic-food-scenes-generation.md)
+(code in `synthetic_scenes/`) and the
+[synthetic scene evaluation](docs/synthetic-food-scenes-evaluation.md).
+
 Dependencies are managed by
 [`uv`](https://docs.astral.sh/uv/), with exact versions in `uv.lock` and Python
 3.13 selected by `.python-version` (Python 3.12+ supported). Pydantic validates

@@ -1,0 +1,85 @@
+{
+  "split_counts": {
+    "train": 215,
+    "validation": 36,
+    "test": 68
+  },
+  "training": {
+    "source_only": {
+      "best_epoch": 4,
+      "best_validation_mae": 68.31464385986328,
+      "epochs_run": 14
+    },
+    "synthetic": {
+      "best_epoch": 39,
+      "best_validation_mae": 96.96050262451172,
+      "epochs_run": 49
+    }
+  },
+  "heldout_metrics": {
+    "synthetic": {
+      "baseline": {
+        "n": 68,
+        "calorie_mae": 115.45653758882409,
+        "calories_within_20pct": 19.11764705882353,
+        "no_framing_flags_n": 55,
+        "no_framing_flags_calorie_mae": 111.81823954588069
+      },
+      "source_only": {
+        "n": 68,
+        "calorie_mae": 117.5507653401597,
+        "calories_within_20pct": 25.0,
+        "no_framing_flags_n": 55,
+        "no_framing_flags_calorie_mae": 114.41603370037288
+      },
+      "synthetic": {
+        "n": 68,
+        "calorie_mae": 111.14141080333756,
+        "calories_within_20pct": 27.941176470588236,
+        "no_framing_flags_n": 55,
+        "no_framing_flags_calorie_mae": 100.29983200617899
+      }
+    },
+    "reference": {
+      "baseline": {
+        "n": 68,
+        "calorie_mae": 51.883862890998394,
+        "calories_within_20pct": 44.11764705882353,
+        "no_framing_flags_n": 55,
+        "no_framing_flags_calorie_mae": 52.88989240617897
+      },
+      "source_only": {
+        "n": 68,
+        "calorie_mae": 52.844343316650395,
+        "calories_within_20pct": 41.17647058823529,
+        "no_framing_flags_n": 55,
+        "no_framing_flags_calorie_mae": 54.063271955095885
+      },
+      "synthetic": {
+        "n": 68,
+        "calorie_mae": 92.41434232362995,
+        "calories_within_20pct": 22.058823529411764,
+        "no_framing_flags_n": 55,
+        "no_framing_flags_calorie_mae": 93.36168127320667
+      }
+    }
+  },
+  "synthetic_test_paired_differences": {
+    "synthetic_minus_baseline": {
+      "mae_difference_first_minus_second": -4.315126785486558,
+      "ci95": [
+        -21.777269890211755,
+        14.691950806961588
+      ]
+    },
+    "synthetic_minus_source_only": {
+      "mae_difference_first_minus_second": -6.40935453682215,
+      "ci95": [
+        -23.53272783284661,
+        11.114704769806972
+      ]
+    }
+  },
+  "test_labels_used_for_training_or_selection": false,
+  "label_status": "synthetic calories are source-food portion-preservation proxies, not individually verified"
+}

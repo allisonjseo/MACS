@@ -1,0 +1,41 @@
+{
+  "attempted": 319,
+  "succeeded": 319,
+  "failed": 0,
+  "metrics": {
+    "calories_kcal": {
+      "count": 319,
+      "mae": 108.88418373981192,
+      "interval_count": 319,
+      "interval_coverage_pct": 55.172413793103445,
+      "mean_interval_width": 218.64576802507838
+    },
+    "protein_g": {
+      "count": 319,
+      "mae": 8.258675774294671,
+      "interval_count": 319,
+      "interval_coverage_pct": 57.05329153605015,
+      "mean_interval_width": 14.021943573667711
+    },
+    "carbs_g": {
+      "count": 319,
+      "mae": 14.196029025078369,
+      "interval_count": 319,
+      "interval_coverage_pct": 46.708463949843264,
+      "mean_interval_width": 22.398119122257054
+    },
+    "fat_g": {
+      "count": 319,
+      "mae": 6.368485655172414,
+      "interval_count": 319,
+      "interval_coverage_pct": 67.39811912225706,
+      "mean_interval_width": 12.980564263322885
+    }
+  },
+  "calories_within_20pct": {
+    "count": 96,
+    "eligible_successes": 318,
+    "percent": 30.18867924528302
+  },
+  "mean_latency_seconds": 7.262024435256484
+}

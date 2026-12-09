@@ -1,0 +1,3521 @@
+[
+ {
+  "id": "scene_001",
+  "photo": "IMG_3916.jpg",
+  "crop_fraction_xyxy": [
+   0.1066,
+   0.2513,
+   0.8433,
+   0.9954
+  ],
+  "nutrition5k_id": "dish_1566502573",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the golden fried spiral sweets on the white plate. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_002",
+  "photo": "IMG_3982.JPG",
+  "crop_fraction_xyxy": [
+   0.04,
+   0.15,
+   0.98,
+   0.93
+  ],
+  "nutrition5k_id": "dish_1565811139",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the pasta on the striped plate. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_003",
+  "photo": "IMG_3997.JPG",
+  "crop_fraction_xyxy": [
+   0.01,
+   0.02,
+   0.99,
+   0.99
+  ],
+  "nutrition5k_id": "dish_1562172643",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the burger and fries on the metal tray. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_004",
+  "photo": "IMG_4022.JPG",
+  "crop_fraction_xyxy": [
+   0.04,
+   0.18,
+   0.96,
+   0.98
+  ],
+  "nutrition5k_id": "dish_1563984242",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by all food in the red bento tray. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_005",
+  "photo": "IMG_4199.JPG",
+  "crop_fraction_xyxy": [
+   0.02,
+   0.27,
+   0.98,
+   0.98
+  ],
+  "nutrition5k_id": "dish_1566414412",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the meal on the round patterned plate. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_006",
+  "photo": "IMG_4073.JPG",
+  "crop_fraction_xyxy": [
+   0.02,
+   0.07,
+   0.98,
+   0.94
+  ],
+  "nutrition5k_id": "dish_1563305513",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the pizza in the open cardboard box. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_007",
+  "photo": "IMG_3631.JPG",
+  "crop_fraction_xyxy": [
+   0.0099,
+   0.124,
+   0.9888,
+   0.9028
+  ],
+  "nutrition5k_id": "dish_1565894858",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the cake slice on the patterned white plate. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_008",
+  "photo": "IMG_4530.JPG",
+  "crop_fraction_xyxy": [
+   0.03,
+   0.25,
+   0.97,
+   0.96
+  ],
+  "nutrition5k_id": "dish_1565035802",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the food in the white ceramic bowl. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_009",
+  "photo": "IMG_4828.HEIC",
+  "crop_fraction_xyxy": [
+   0.6,
+   0.68,
+   0.98,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561577848",
+  "prompt": "Input 1 is the face-free original scene crop. Input 2 is the Nutrition5k food reference. Create one photorealistic image with exactly Input 1's framing and aspect ratio. FIRST remove ALL food originally visible anywhere in Input 1, including every original ingredient, sauce, dressing, topping, garnish, crumb, grease drip, and smear on any plate, container, paper, or nearby surface. Reconstruct the now-empty original vessels and exposed surfaces naturally. THEN place ONLY the food visible in Input 2 in the place previously occupied by the pasta on the white plate at the lower right. Match the Nutrition5k reference serving size, the relative amount of every component, and the number of pieces as closely as possible. No original base food or residue may remain. Do not duplicate, enlarge, omit, or invent reference food. Preserve Input 1's plates, containers, paper, table, nonfood objects, camera view, daylight or indoor light, shadows, depth of field, and any existing hands or clothing. Do not copy the Nutrition5k plate, scanner, or backdrop. Do not add faces, people, dishes, or text; preserve any existing text unchanged. Leave natural empty space if the reference serving is smaller. The result is a candid photograph, not a collage."
+ },
+ {
+  "id": "scene_010",
+  "photo": "068E15C3-11B2-4C53-920F-FAA90C47A9BA.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.53,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566850099"
+ },
+ {
+  "id": "scene_011",
+  "photo": "2905021D-8BD9-48E2-AD57-3C9B46F23F52.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563984296"
+ },
+ {
+  "id": "scene_012",
+  "photo": "5868A65B-1A33-4B77-8DF7-4BF195AC6A26.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558376734"
+ },
+ {
+  "id": "scene_013",
+  "photo": "6DF5E236-F919-419B-A7BE-9B8A6C3E28CA.heic.jpeg",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.68,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561667238"
+ },
+ {
+  "id": "scene_014",
+  "photo": "93199F5D-78C5-4561-A2F8-8D22A42935C0.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564773903"
+ },
+ {
+  "id": "scene_015",
+  "photo": "97E521C4-B0A0-419A-AC8C-3C0C7B2D9389.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.53,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567007848"
+ },
+ {
+  "id": "scene_016",
+  "photo": "att.KUPWKfQtcAVIwPRAZgcSsXgAn4vkUFcpXM95M2GfFRs.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.55,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562703382"
+ },
+ {
+  "id": "scene_017",
+  "photo": "image-3g3pg1e5ufg6xmu3sxcujncgno.PNG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563551164"
+ },
+ {
+  "id": "scene_019",
+  "photo": "IMG_0384.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557936599"
+ },
+ {
+  "id": "scene_020",
+  "photo": "IMG_0385.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564773847"
+ },
+ {
+  "id": "scene_021",
+  "photo": "IMG_0699.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557937335"
+ },
+ {
+  "id": "scene_022",
+  "photo": "IMG_0814.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565986702"
+ },
+ {
+  "id": "scene_023",
+  "photo": "IMG_0816.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565811091"
+ },
+ {
+  "id": "scene_024",
+  "photo": "IMG_0817.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563897087"
+ },
+ {
+  "id": "scene_025",
+  "photo": "IMG_0818.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565638550"
+ },
+ {
+  "id": "scene_026",
+  "photo": "IMG_0819.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563909580"
+ },
+ {
+  "id": "scene_027",
+  "photo": "IMG_0821.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565117429"
+ },
+ {
+  "id": "scene_028",
+  "photo": "IMG_0822.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558635489"
+ },
+ {
+  "id": "scene_029",
+  "photo": "IMG_0823.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563221086"
+ },
+ {
+  "id": "scene_030",
+  "photo": "IMG_0824.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566328724"
+ },
+ {
+  "id": "scene_031",
+  "photo": "IMG_0833.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563208412"
+ },
+ {
+  "id": "scene_032",
+  "photo": "IMG_0834.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558641320"
+ },
+ {
+  "id": "scene_033",
+  "photo": "IMG_0835.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563984199"
+ },
+ {
+  "id": "scene_034",
+  "photo": "IMG_0836.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561393764"
+ },
+ {
+  "id": "scene_035",
+  "photo": "IMG_0837.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557862345"
+ },
+ {
+  "id": "scene_036",
+  "photo": "IMG_0839.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562168673"
+ },
+ {
+  "id": "scene_037",
+  "photo": "IMG_0840.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563220987"
+ },
+ {
+  "id": "scene_038",
+  "photo": "IMG_0845.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564428181"
+ },
+ {
+  "id": "scene_039",
+  "photo": "IMG_0847.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563551105"
+ },
+ {
+  "id": "scene_040",
+  "photo": "IMG_0850.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568305257"
+ },
+ {
+  "id": "scene_041",
+  "photo": "IMG_0878.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560526552"
+ },
+ {
+  "id": "scene_042",
+  "photo": "IMG_0881.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561393741"
+ },
+ {
+  "id": "scene_043",
+  "photo": "IMG_0883.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558719570"
+ },
+ {
+  "id": "scene_044",
+  "photo": "IMG_0884.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563208439"
+ },
+ {
+  "id": "scene_045",
+  "photo": "IMG_0885.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558549413"
+ },
+ {
+  "id": "scene_046",
+  "photo": "IMG_0886.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563897938"
+ },
+ {
+  "id": "scene_047",
+  "photo": "IMG_0887 2.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563897047"
+ },
+ {
+  "id": "scene_048",
+  "photo": "IMG_0887.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564689168"
+ },
+ {
+  "id": "scene_049",
+  "photo": "IMG_0889.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558376437"
+ },
+ {
+  "id": "scene_053",
+  "photo": "IMG_1165.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558722125"
+ },
+ {
+  "id": "scene_054",
+  "photo": "IMG_1167.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565638478"
+ },
+ {
+  "id": "scene_055",
+  "photo": "IMG_1168.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.74,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563221157"
+ },
+ {
+  "id": "scene_056",
+  "photo": "IMG_1171.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566850142"
+ },
+ {
+  "id": "scene_057",
+  "photo": "IMG_1172.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558461760"
+ },
+ {
+  "id": "scene_058",
+  "photo": "IMG_1315.jpg",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560368019"
+ },
+ {
+  "id": "scene_059",
+  "photo": "IMG_1588.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562790855"
+ },
+ {
+  "id": "scene_060",
+  "photo": "IMG_1684.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557861216"
+ },
+ {
+  "id": "scene_061",
+  "photo": "IMG_1685.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558639787"
+ },
+ {
+  "id": "scene_062",
+  "photo": "IMG_1797.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562009894"
+ },
+ {
+  "id": "scene_063",
+  "photo": "IMG_2161.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565123816",
+  "prompt": "Input 1 is the original face-free restaurant scene. Input 2 is ONLY a reference for the replacement food. Produce an edit of Input 1, maintaining its original portrait framing, the original large white square plate, patterned small bowl, silver spoon, dark placemat, camera angle, lighting, and surrounding table exactly. First erase ALL original brown curry from the patterned bowl and ALL fried bread from the large plate, including sauce, crumbs, grease, and smears; reconstruct clean vessels. Then put ONLY the two food components visible in Input 2\u2014the small pizza portion and meat portion\u2014on the large white plate, matching their reference serving size, component amounts, and piece counts. Leave the patterned bowl empty. Never copy Input 2's white scanner plate, gray scanner background, or scanner lighting. No original curry or bread may remain anywhere. Do not add or enlarge food, add faces or text, or change the original scene."
+ },
+ {
+  "id": "scene_064",
+  "photo": "IMG_2752.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.57,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558639440"
+ },
+ {
+  "id": "scene_065",
+  "photo": "IMG_2862.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562009810"
+ },
+ {
+  "id": "scene_066",
+  "photo": "IMG_3060.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562774206"
+ },
+ {
+  "id": "scene_067",
+  "photo": "IMG_3131.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560801829"
+ },
+ {
+  "id": "scene_068",
+  "photo": "IMG_3377.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561578775"
+ },
+ {
+  "id": "scene_069",
+  "photo": "IMG_3402.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563389548"
+ },
+ {
+  "id": "scene_070",
+  "photo": "IMG_3430.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566587102"
+ },
+ {
+  "id": "scene_071",
+  "photo": "IMG_3431.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558635546"
+ },
+ {
+  "id": "scene_072",
+  "photo": "IMG_3432.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562008936"
+ },
+ {
+  "id": "scene_073",
+  "photo": "IMG_3448.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566414225"
+ },
+ {
+  "id": "scene_074",
+  "photo": "IMG_3461.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562690917"
+ },
+ {
+  "id": "scene_075",
+  "photo": "IMG_3463 2.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565034681"
+ },
+ {
+  "id": "scene_076",
+  "photo": "IMG_3463.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565123845"
+ },
+ {
+  "id": "scene_077",
+  "photo": "IMG_3541.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558718610"
+ },
+ {
+  "id": "scene_078",
+  "photo": "IMG_3625.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563998323"
+ },
+ {
+  "id": "scene_079",
+  "photo": "IMG_3634.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558375732"
+ },
+ {
+  "id": "scene_080",
+  "photo": "IMG_3641.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566851677"
+ },
+ {
+  "id": "scene_081",
+  "photo": "IMG_3647.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566849955"
+ },
+ {
+  "id": "scene_082",
+  "photo": "IMG_3648.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566501594"
+ },
+ {
+  "id": "scene_083",
+  "photo": "IMG_3650.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559849497"
+ },
+ {
+  "id": "scene_084",
+  "photo": "IMG_3668.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564687090"
+ },
+ {
+  "id": "scene_085",
+  "photo": "IMG_3670 2.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560801773"
+ },
+ {
+  "id": "scene_086",
+  "photo": "IMG_3670.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561662190"
+ },
+ {
+  "id": "scene_087",
+  "photo": "IMG_3680.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559841950"
+ },
+ {
+  "id": "scene_088",
+  "photo": "IMG_3686.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563898019"
+ },
+ {
+  "id": "scene_089",
+  "photo": "IMG_3709.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565811025"
+ },
+ {
+  "id": "scene_090",
+  "photo": "IMG_3737.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561654392"
+ },
+ {
+  "id": "scene_091",
+  "photo": "IMG_3754.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559578579"
+ },
+ {
+  "id": "scene_092",
+  "photo": "IMG_3790.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557936645"
+ },
+ {
+  "id": "scene_093",
+  "photo": "IMG_3825.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558031133"
+ },
+ {
+  "id": "scene_094",
+  "photo": "IMG_3826.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563295044"
+ },
+ {
+  "id": "scene_095",
+  "photo": "IMG_3869.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558110385"
+ },
+ {
+  "id": "scene_096",
+  "photo": "IMG_3870.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565898361"
+ },
+ {
+  "id": "scene_097",
+  "photo": "IMG_3871.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563389626"
+ },
+ {
+  "id": "scene_098",
+  "photo": "IMG_3886.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558641253"
+ },
+ {
+  "id": "scene_099",
+  "photo": "IMG_3898.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566416701"
+ },
+ {
+  "id": "scene_100",
+  "photo": "IMG_3900.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558114284"
+ },
+ {
+  "id": "scene_101",
+  "photo": "IMG_3901.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560526408"
+ },
+ {
+  "id": "scene_102",
+  "photo": "IMG_3902.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558110335"
+ },
+ {
+  "id": "scene_103",
+  "photo": "IMG_3903.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566587182"
+ },
+ {
+  "id": "scene_104",
+  "photo": "IMG_3904.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560368395"
+ },
+ {
+  "id": "scene_105",
+  "photo": "IMG_3906.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558639555"
+ },
+ {
+  "id": "scene_106",
+  "photo": "IMG_3907.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558031351"
+ },
+ {
+  "id": "scene_107",
+  "photo": "IMG_3908.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567107839"
+ },
+ {
+  "id": "scene_108",
+  "photo": "IMG_3909.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558031302"
+ },
+ {
+  "id": "scene_109",
+  "photo": "IMG_3913.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565898128"
+ },
+ {
+  "id": "scene_110",
+  "photo": "IMG_3915.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566502505"
+ },
+ {
+  "id": "scene_111",
+  "photo": "IMG_3917.jpg",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561393715"
+ },
+ {
+  "id": "scene_112",
+  "photo": "IMG_3975.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565034661"
+ },
+ {
+  "id": "scene_113",
+  "photo": "IMG_3976.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559844323"
+ },
+ {
+  "id": "scene_114",
+  "photo": "IMG_3977.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563221054"
+ },
+ {
+  "id": "scene_115",
+  "photo": "IMG_3978.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562788536"
+ },
+ {
+  "id": "scene_116",
+  "photo": "IMG_3979.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561405411"
+ },
+ {
+  "id": "scene_117",
+  "photo": "IMG_3981.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558461792"
+ },
+ {
+  "id": "scene_118",
+  "photo": "IMG_3984.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558546558"
+ },
+ {
+  "id": "scene_119",
+  "photo": "IMG_3985.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562963325"
+ },
+ {
+  "id": "scene_120",
+  "photo": "IMG_3989.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566849987"
+ },
+ {
+  "id": "scene_121",
+  "photo": "IMG_3990.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558718587"
+ },
+ {
+  "id": "scene_122",
+  "photo": "IMG_3991.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565020895"
+ },
+ {
+  "id": "scene_123",
+  "photo": "IMG_3994.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559849053"
+ },
+ {
+  "id": "scene_124",
+  "photo": "IMG_3995.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565898193"
+ },
+ {
+  "id": "scene_125",
+  "photo": "IMG_3996.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558461692"
+ },
+ {
+  "id": "scene_126",
+  "photo": "IMG_3999.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560444985"
+ },
+ {
+  "id": "scene_127",
+  "photo": "IMG_4002.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566851549"
+ },
+ {
+  "id": "scene_128",
+  "photo": "IMG_4003.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565896701"
+ },
+ {
+  "id": "scene_129",
+  "photo": "IMG_4005.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561148042"
+ },
+ {
+  "id": "scene_130",
+  "photo": "IMG_4008.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565898432"
+ },
+ {
+  "id": "scene_131",
+  "photo": "IMG_4009.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568401199"
+ },
+ {
+  "id": "scene_132",
+  "photo": "IMG_4010.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558030289"
+ },
+ {
+  "id": "scene_133",
+  "photo": "IMG_4012.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566838351"
+ },
+ {
+  "id": "scene_134",
+  "photo": "IMG_4013.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561405389"
+ },
+ {
+  "id": "scene_135",
+  "photo": "IMG_4014.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559233756"
+ },
+ {
+  "id": "scene_136",
+  "photo": "IMG_4015.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567785778"
+ },
+ {
+  "id": "scene_137",
+  "photo": "IMG_4031.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560975628"
+ },
+ {
+  "id": "scene_138",
+  "photo": "IMG_4032.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561577947"
+ },
+ {
+  "id": "scene_139",
+  "photo": "IMG_4033.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561574456"
+ },
+ {
+  "id": "scene_140",
+  "photo": "IMG_4036.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560801041"
+ },
+ {
+  "id": "scene_141",
+  "photo": "IMG_4037.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558373159"
+ },
+ {
+  "id": "scene_142",
+  "photo": "IMG_4040.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565118729"
+ },
+ {
+  "id": "scene_143",
+  "photo": "IMG_4041.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565020926"
+ },
+ {
+  "id": "scene_144",
+  "photo": "IMG_4044.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562876531"
+ },
+ {
+  "id": "scene_145",
+  "photo": "IMG_4045.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560800951"
+ },
+ {
+  "id": "scene_146",
+  "photo": "IMG_4048.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565898331"
+ },
+ {
+  "id": "scene_147",
+  "photo": "IMG_4054.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558718680"
+ },
+ {
+  "id": "scene_148",
+  "photo": "IMG_4056.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562617939"
+ },
+ {
+  "id": "scene_149",
+  "photo": "IMG_4057.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558114209"
+ },
+ {
+  "id": "scene_150",
+  "photo": "IMG_4059.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560367980"
+ },
+ {
+  "id": "scene_151",
+  "photo": "IMG_4060.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567007751"
+ },
+ {
+  "id": "scene_152",
+  "photo": "IMG_4061.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557862783"
+ },
+ {
+  "id": "scene_153",
+  "photo": "IMG_4071.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558544663"
+ },
+ {
+  "id": "scene_154",
+  "photo": "IMG_4074.JPG",
+  "crop_fraction_xyxy": [
+   0.2334,
+   0.6779,
+   0.5417,
+   0.9666
+  ],
+  "nutrition5k_id": "dish_1563998244"
+ },
+ {
+  "id": "scene_155",
+  "photo": "IMG_4075.JPG",
+  "crop_fraction_xyxy": [
+   0.5417,
+   0.7999,
+   0.8125,
+   0.9944
+  ],
+  "nutrition5k_id": "dish_1560368464"
+ },
+ {
+  "id": "scene_156",
+  "photo": "IMG_4092.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558641200"
+ },
+ {
+  "id": "scene_157",
+  "photo": "IMG_4093.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559850314"
+ },
+ {
+  "id": "scene_158",
+  "photo": "IMG_4095.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559850283"
+ },
+ {
+  "id": "scene_159",
+  "photo": "IMG_4096.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558722247"
+ },
+ {
+  "id": "scene_160",
+  "photo": "IMG_4097.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564160043"
+ },
+ {
+  "id": "scene_161",
+  "photo": "IMG_4098.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559239369"
+ },
+ {
+  "id": "scene_162",
+  "photo": "IMG_4099.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560445004"
+ },
+ {
+  "id": "scene_163",
+  "photo": "IMG_4100.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563996509"
+ },
+ {
+  "id": "scene_164",
+  "photo": "IMG_4101.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558031394"
+ },
+ {
+  "id": "scene_165",
+  "photo": "IMG_4102.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561578839"
+ },
+ {
+  "id": "scene_166",
+  "photo": "IMG_4104.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568401302"
+ },
+ {
+  "id": "scene_167",
+  "photo": "IMG_4105.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568401233"
+ },
+ {
+  "id": "scene_168",
+  "photo": "IMG_4106.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560368506"
+ },
+ {
+  "id": "scene_169",
+  "photo": "IMG_4107.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558718906"
+ },
+ {
+  "id": "scene_170",
+  "photo": "IMG_4108.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562774180"
+ },
+ {
+  "id": "scene_171",
+  "photo": "IMG_4109.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566851584"
+ },
+ {
+  "id": "scene_172",
+  "photo": "IMG_4121.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562776465"
+ },
+ {
+  "id": "scene_173",
+  "photo": "IMG_4122.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566589933"
+ },
+ {
+  "id": "scene_174",
+  "photo": "IMG_4125.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558720236"
+ },
+ {
+  "id": "scene_175",
+  "photo": "IMG_4144.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565811000"
+ },
+ {
+  "id": "scene_176",
+  "photo": "IMG_4146.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563478751"
+ },
+ {
+  "id": "scene_177",
+  "photo": "IMG_4151.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558630288"
+ },
+ {
+  "id": "scene_178",
+  "photo": "IMG_4157.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566920304"
+ },
+ {
+  "id": "scene_179",
+  "photo": "IMG_4158.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564686966"
+ },
+ {
+  "id": "scene_180",
+  "photo": "IMG_4160.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561405356"
+ },
+ {
+  "id": "scene_181",
+  "photo": "IMG_4161.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561654346"
+ },
+ {
+  "id": "scene_182",
+  "photo": "IMG_4162.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565020822"
+ },
+ {
+  "id": "scene_183",
+  "photo": "IMG_4167.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565123881"
+ },
+ {
+  "id": "scene_184",
+  "photo": "IMG_4171.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563565323"
+ },
+ {
+  "id": "scene_185",
+  "photo": "IMG_4172.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564675380"
+ },
+ {
+  "id": "scene_186",
+  "photo": "IMG_4174.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565030350"
+ },
+ {
+  "id": "scene_187",
+  "photo": "IMG_4187.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560975572"
+ },
+ {
+  "id": "scene_188",
+  "photo": "IMG_4194.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1556575327"
+ },
+ {
+  "id": "scene_189",
+  "photo": "IMG_4197.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561574394"
+ },
+ {
+  "id": "scene_190",
+  "photo": "IMG_4201.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561574815"
+ },
+ {
+  "id": "scene_191",
+  "photo": "IMG_4231.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562788506"
+ },
+ {
+  "id": "scene_192",
+  "photo": "IMG_4232.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558722207"
+ },
+ {
+  "id": "scene_193",
+  "photo": "IMG_4233.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561654326"
+ },
+ {
+  "id": "scene_194",
+  "photo": "IMG_4234.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562099134"
+ },
+ {
+  "id": "scene_195",
+  "photo": "IMG_4243.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558630325"
+ },
+ {
+  "id": "scene_196",
+  "photo": "IMG_4244.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563565289"
+ },
+ {
+  "id": "scene_197",
+  "photo": "IMG_4250.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564588889"
+ },
+ {
+  "id": "scene_198",
+  "photo": "IMG_4252.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559578551"
+ },
+ {
+  "id": "scene_199",
+  "photo": "IMG_4253.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561578865"
+ },
+ {
+  "id": "scene_200",
+  "photo": "IMG_4254.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563909507"
+ },
+ {
+  "id": "scene_201",
+  "photo": "IMG_4255.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558373008"
+ },
+ {
+  "id": "scene_202",
+  "photo": "IMG_4256.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566589967"
+ },
+ {
+  "id": "scene_203",
+  "photo": "IMG_4257.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.56,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568401167"
+ },
+ {
+  "id": "scene_204",
+  "photo": "IMG_4258.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.56,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563984167"
+ },
+ {
+  "id": "scene_205",
+  "photo": "IMG_4259.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564428144"
+ },
+ {
+  "id": "scene_206",
+  "photo": "IMG_4260.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561662216"
+ },
+ {
+  "id": "scene_207",
+  "photo": "IMG_4261.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560526490"
+ },
+ {
+  "id": "scene_208",
+  "photo": "IMG_4262.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558635618"
+ },
+ {
+  "id": "scene_209",
+  "photo": "IMG_4263.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563551134"
+ },
+ {
+  "id": "scene_210",
+  "photo": "IMG_4264.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563996441"
+ },
+ {
+  "id": "scene_211",
+  "photo": "IMG_4267.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568401261"
+ },
+ {
+  "id": "scene_212",
+  "photo": "IMG_4274.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561739238"
+ },
+ {
+  "id": "scene_213",
+  "photo": "IMG_4275.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557862696"
+ },
+ {
+  "id": "scene_214",
+  "photo": "IMG_4277.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567785654"
+ },
+ {
+  "id": "scene_215",
+  "photo": "IMG_4281.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.61,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562691032"
+ },
+ {
+  "id": "scene_216",
+  "photo": "IMG_4283.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562788601"
+ },
+ {
+  "id": "scene_217",
+  "photo": "IMG_4284.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559849020"
+ },
+ {
+  "id": "scene_218",
+  "photo": "IMG_4289.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558031237"
+ },
+ {
+  "id": "scene_219",
+  "photo": "IMG_4290.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558114145"
+ },
+ {
+  "id": "scene_220",
+  "photo": "IMG_4291.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566502537"
+ },
+ {
+  "id": "scene_221",
+  "photo": "IMG_4294.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558639526"
+ },
+ {
+  "id": "scene_222",
+  "photo": "IMG_4298.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562618000"
+ },
+ {
+  "id": "scene_223",
+  "photo": "IMG_4299.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561574783"
+ },
+ {
+  "id": "scene_224",
+  "photo": "IMG_4300.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561574848"
+ },
+ {
+  "id": "scene_225",
+  "photo": "IMG_4304.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561663541"
+ },
+ {
+  "id": "scene_226",
+  "photo": "IMG_4308.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557937037"
+ },
+ {
+  "id": "scene_227",
+  "photo": "IMG_4309.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559849537"
+ },
+ {
+  "id": "scene_228",
+  "photo": "IMG_4345.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559157454"
+ },
+ {
+  "id": "scene_229",
+  "photo": "IMG_4347.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561663606"
+ },
+ {
+  "id": "scene_230",
+  "photo": "IMG_4350.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562776497"
+ },
+ {
+  "id": "scene_231",
+  "photo": "IMG_4358.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563565454"
+ },
+ {
+  "id": "scene_232",
+  "photo": "IMG_4359.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558373074"
+ },
+ {
+  "id": "scene_233",
+  "photo": "IMG_4360.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566501575"
+ },
+ {
+  "id": "scene_234",
+  "photo": "IMG_4374.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563998210"
+ },
+ {
+  "id": "scene_235",
+  "photo": "IMG_4375.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560367952"
+ },
+ {
+  "id": "scene_236",
+  "photo": "IMG_4380.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558110297"
+ },
+ {
+  "id": "scene_237",
+  "photo": "IMG_4402.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560801883"
+ },
+ {
+  "id": "scene_238",
+  "photo": "IMG_4411.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560526472"
+ },
+ {
+  "id": "scene_239",
+  "photo": "IMG_4416.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562099053"
+ },
+ {
+  "id": "scene_240",
+  "photo": "IMG_4434.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566502437"
+ },
+ {
+  "id": "scene_241",
+  "photo": "IMG_4459.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562774129"
+ },
+ {
+  "id": "scene_242",
+  "photo": "IMG_4460.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565894910"
+ },
+ {
+  "id": "scene_243",
+  "photo": "IMG_4469.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558375886"
+ },
+ {
+  "id": "scene_244",
+  "photo": "IMG_4481.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561654374"
+ },
+ {
+  "id": "scene_245",
+  "photo": "IMG_4482.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557862738"
+ },
+ {
+  "id": "scene_246",
+  "photo": "IMG_4484.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566316726"
+ },
+ {
+  "id": "scene_247",
+  "photo": "IMG_4487.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565986733"
+ },
+ {
+  "id": "scene_248",
+  "photo": "IMG_4488.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564687013"
+ },
+ {
+  "id": "scene_249",
+  "photo": "IMG_4492.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563551194"
+ },
+ {
+  "id": "scene_250",
+  "photo": "IMG_4495.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563898107"
+ },
+ {
+  "id": "scene_251",
+  "photo": "IMG_4501.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558720133"
+ },
+ {
+  "id": "scene_252",
+  "photo": "IMG_4502.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564427455"
+ },
+ {
+  "id": "scene_253",
+  "photo": "IMG_4503.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562774159"
+ },
+ {
+  "id": "scene_254",
+  "photo": "IMG_4512.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561739212"
+ },
+ {
+  "id": "scene_255",
+  "photo": "IMG_4513.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562703447"
+ },
+ {
+  "id": "scene_256",
+  "photo": "IMG_4514.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565894889"
+ },
+ {
+  "id": "scene_257",
+  "photo": "IMG_4517.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561739188"
+ },
+ {
+  "id": "scene_258",
+  "photo": "IMG_4518.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567007783"
+ },
+ {
+  "id": "scene_259",
+  "photo": "IMG_4521.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560800918"
+ },
+ {
+  "id": "scene_260",
+  "photo": "IMG_4528.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565020796"
+ },
+ {
+  "id": "scene_261",
+  "photo": "IMG_4529.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560367926"
+ },
+ {
+  "id": "scene_262",
+  "photo": "IMG_4531.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558639818"
+ },
+ {
+  "id": "scene_263",
+  "photo": "IMG_4532.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566414342"
+ },
+ {
+  "id": "scene_264",
+  "photo": "IMG_4558.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558635400"
+ },
+ {
+  "id": "scene_265",
+  "photo": "IMG_4570.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558719994"
+ },
+ {
+  "id": "scene_266",
+  "photo": "IMG_4578.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564689219"
+ },
+ {
+  "id": "scene_267",
+  "photo": "IMG_4580.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566328805"
+ },
+ {
+  "id": "scene_268",
+  "photo": "IMG_4584.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560444892"
+ },
+ {
+  "id": "scene_269",
+  "photo": "IMG_4597.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562703408"
+ },
+ {
+  "id": "scene_270",
+  "photo": "IMG_4601.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565711498"
+ },
+ {
+  "id": "scene_271",
+  "photo": "IMG_4644.JPEG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566328776"
+ },
+ {
+  "id": "scene_272",
+  "photo": "IMG_4647.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559849412"
+ },
+ {
+  "id": "scene_273",
+  "photo": "IMG_4648.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558639412"
+ },
+ {
+  "id": "scene_274",
+  "photo": "IMG_4649.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563566939"
+ },
+ {
+  "id": "scene_275",
+  "photo": "IMG_4650.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562168648"
+ },
+ {
+  "id": "scene_276",
+  "photo": "IMG_4659.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1567785709"
+ },
+ {
+  "id": "scene_277",
+  "photo": "IMG_4660.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558376984"
+ },
+ {
+  "id": "scene_278",
+  "photo": "IMG_4677.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566590007"
+ },
+ {
+  "id": "scene_279",
+  "photo": "IMG_4685.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566920339"
+ },
+ {
+  "id": "scene_280",
+  "photo": "IMG_4696.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558375667"
+ },
+ {
+  "id": "scene_281",
+  "photo": "IMG_4706.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566838407"
+ },
+ {
+  "id": "scene_282",
+  "photo": "IMG_4718 2.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559233627"
+ },
+ {
+  "id": "scene_283",
+  "photo": "IMG_4720.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566316757"
+ },
+ {
+  "id": "scene_284",
+  "photo": "IMG_4722.JPG",
+  "crop_fraction_xyxy": [
+   0.2416,
+   0.6888,
+   0.5459,
+   0.9722
+  ],
+  "nutrition5k_id": "dish_1558549773"
+ },
+ {
+  "id": "scene_285",
+  "photo": "IMG_4740.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559844490"
+ },
+ {
+  "id": "scene_286",
+  "photo": "IMG_4741.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565035746"
+ },
+ {
+  "id": "scene_287",
+  "photo": "IMG_4745.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565896662"
+ },
+ {
+  "id": "scene_288",
+  "photo": "IMG_4747.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558461431"
+ },
+ {
+  "id": "scene_289",
+  "photo": "IMG_4748.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564588820"
+ },
+ {
+  "id": "scene_290",
+  "photo": "IMG_4753.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.73,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561662869"
+ },
+ {
+  "id": "scene_291",
+  "photo": "IMG_4754.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558717604"
+ },
+ {
+  "id": "scene_292",
+  "photo": "IMG_4756.JPG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563389600"
+ },
+ {
+  "id": "scene_293",
+  "photo": "IMG_4758.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560801797"
+ },
+ {
+  "id": "scene_294",
+  "photo": "IMG_4789.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558376483"
+ },
+ {
+  "id": "scene_295",
+  "photo": "IMG_4793.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561663580"
+ },
+ {
+  "id": "scene_296",
+  "photo": "IMG_4798.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1565123783"
+ },
+ {
+  "id": "scene_297",
+  "photo": "IMG_4799.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557937758"
+ },
+ {
+  "id": "scene_298",
+  "photo": "IMG_4800.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560444869"
+ },
+ {
+  "id": "scene_299",
+  "photo": "IMG_4821.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561667207"
+ },
+ {
+  "id": "scene_300",
+  "photo": "IMG_4829.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.57,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561147997"
+ },
+ {
+  "id": "scene_301",
+  "photo": "IMG_4830.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.57,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558722171"
+ },
+ {
+  "id": "scene_302",
+  "photo": "IMG_4895.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.57,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562691064"
+ },
+ {
+  "id": "scene_303",
+  "photo": "IMG_4896.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.57,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1557937079"
+ },
+ {
+  "id": "scene_304",
+  "photo": "IMG_4898.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558372948"
+ },
+ {
+  "id": "scene_305",
+  "photo": "IMG_4899.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1559841979"
+ },
+ {
+  "id": "scene_306",
+  "photo": "IMG_4900.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558720097"
+ },
+ {
+  "id": "scene_307",
+  "photo": "IMG_4901.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.72,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1560203424"
+ },
+ {
+  "id": "scene_308",
+  "photo": "IMG_4904.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1561662814"
+ },
+ {
+  "id": "scene_309",
+  "photo": "IMG_4917.PNG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.62,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564427406"
+ },
+ {
+  "id": "scene_310",
+  "photo": "IMG_4919.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1564773826"
+ },
+ {
+  "id": "scene_311",
+  "photo": "IMG_4920.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562099076"
+ },
+ {
+  "id": "scene_312",
+  "photo": "IMG_4936.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562774099"
+ },
+ {
+  "id": "scene_313",
+  "photo": "IMG_4942.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563221025"
+ },
+ {
+  "id": "scene_314",
+  "photo": "IMG_4944.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562691000"
+ },
+ {
+  "id": "scene_315",
+  "photo": "IMG_4954.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558461607"
+ },
+ {
+  "id": "scene_316",
+  "photo": "IMG_4958.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558110436"
+ },
+ {
+  "id": "scene_317",
+  "photo": "IMG_4973.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562700593"
+ },
+ {
+  "id": "scene_318",
+  "photo": "IMG_61F35B7A-B871-4CAC-B961-1BD3EB13758A.JPEG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1566838286"
+ },
+ {
+  "id": "scene_319",
+  "photo": "IMG_7445.heic",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.58,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558030383"
+ },
+ {
+  "id": "scene_320",
+  "photo": "IMG_7579.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1563294987"
+ },
+ {
+  "id": "scene_321",
+  "photo": "IMG_7580.HEIC",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.6,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1558545738"
+ },
+ {
+  "id": "scene_322",
+  "photo": "IMG_9890.jpeg",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1568305198"
+ },
+ {
+  "id": "scene_323",
+  "photo": "IMG_A6391118-CD65-4001-BE8D-2A27C2D0AD4B.JPEG",
+  "crop_fraction_xyxy": [
+   0.0,
+   0.0,
+   1.0,
+   1.0
+  ],
+  "nutrition5k_id": "dish_1562776428"
+ }
+]

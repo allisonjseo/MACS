@@ -1,0 +1,357 @@
+{
+  "subset": "existing no-framing-flag screen excluding scene_029, intersected with seed-42 held-out test IDs",
+  "n": 54,
+  "excluded": {
+    "recorded_framing_flags": [
+      "scene_012",
+      "scene_014",
+      "scene_034",
+      "scene_035",
+      "scene_038",
+      "scene_039",
+      "scene_040",
+      "scene_041",
+      "scene_042",
+      "scene_043",
+      "scene_044",
+      "scene_045",
+      "scene_046",
+      "scene_047",
+      "scene_048",
+      "scene_049",
+      "scene_064",
+      "scene_075",
+      "scene_076",
+      "scene_148",
+      "scene_200",
+      "scene_201",
+      "scene_215",
+      "scene_229",
+      "scene_230",
+      "scene_232",
+      "scene_233",
+      "scene_247",
+      "scene_257",
+      "scene_258",
+      "scene_268",
+      "scene_283",
+      "scene_285",
+      "scene_286",
+      "scene_287",
+      "scene_288",
+      "scene_289",
+      "scene_291",
+      "scene_292",
+      "scene_296",
+      "scene_297",
+      "scene_298",
+      "scene_299",
+      "scene_300",
+      "scene_301",
+      "scene_302",
+      "scene_303",
+      "scene_304",
+      "scene_305",
+      "scene_306",
+      "scene_307",
+      "scene_321"
+    ],
+    "visually_confirmed_original_food_carryover": [
+      "scene_029"
+    ]
+  },
+  "source_manifest_sha256": "50827f09e7f9def084955d0e282271abe5676f183cfe7f601b93da1918fc5a35",
+  "pairing_sha256": "057f5577523db32085bdad4fcf6b3c996ae7f66271923a55bf78b3d65bb73c7e",
+  "plan_sha256": "a4dcec0a55db244a7b3070b43b9ec163f030e02b1f85f8b6f6abdf2848d2bd4b",
+  "sample_ids": [
+    "scene_006",
+    "scene_013",
+    "scene_016",
+    "scene_023",
+    "scene_027",
+    "scene_036",
+    "scene_053",
+    "scene_054",
+    "scene_056",
+    "scene_057",
+    "scene_058",
+    "scene_062",
+    "scene_068",
+    "scene_085",
+    "scene_086",
+    "scene_089",
+    "scene_096",
+    "scene_103",
+    "scene_109",
+    "scene_115",
+    "scene_116",
+    "scene_124",
+    "scene_127",
+    "scene_131",
+    "scene_139",
+    "scene_146",
+    "scene_151",
+    "scene_164",
+    "scene_165",
+    "scene_168",
+    "scene_173",
+    "scene_175",
+    "scene_179",
+    "scene_183",
+    "scene_185",
+    "scene_188",
+    "scene_191",
+    "scene_192",
+    "scene_193",
+    "scene_199",
+    "scene_216",
+    "scene_218",
+    "scene_219",
+    "scene_223",
+    "scene_227",
+    "scene_234",
+    "scene_236",
+    "scene_241",
+    "scene_256",
+    "scene_262",
+    "scene_280",
+    "scene_284",
+    "scene_294",
+    "scene_317"
+  ],
+  "model_order_by_synthetic_mae": [
+    "dino",
+    "gaussian-dino",
+    "gaussian-resnet",
+    "resnet",
+    "point-dino",
+    "luna",
+    "point-resnet",
+    "swin",
+    "gaussian-swin",
+    "mean",
+    "point-swin"
+  ],
+  "metrics": {
+    "dino": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 53.655914689091425,
+        "mae_ci95_kcal": [
+          40.31527284000516,
+          68.51944082619536
+        ],
+        "within_20pct": 42.592592592592595
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 101.77297099122903,
+        "mae_ci95_kcal": [
+          82.27159992477439,
+          123.6766700489963
+        ],
+        "within_20pct": 20.37037037037037
+      }
+    },
+    "gaussian-dino": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 53.69414099135561,
+        "mae_ci95_kcal": [
+          39.61889317453703,
+          69.27024850399984
+        ],
+        "within_20pct": 55.55555555555556
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 102.69974236709707,
+        "mae_ci95_kcal": [
+          83.5492772751569,
+          124.55225858433023
+        ],
+        "within_20pct": 22.22222222222222
+      }
+    },
+    "point-dino": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 57.48750047864222,
+        "mae_ci95_kcal": [
+          42.742205171417915,
+          73.2732588164153
+        ],
+        "within_20pct": 42.592592592592595
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 109.72592416587095,
+        "mae_ci95_kcal": [
+          88.76986045012568,
+          132.77562599149846
+        ],
+        "within_20pct": 22.22222222222222
+      }
+    },
+    "resnet": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 78.27307374582246,
+        "mae_ci95_kcal": [
+          58.790702903935184,
+          99.33173046344714
+        ],
+        "within_20pct": 33.33333333333333
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 108.40208682523149,
+        "mae_ci95_kcal": [
+          83.37722989416504,
+          134.01685912183066
+        ],
+        "within_20pct": 31.48148148148148
+      }
+    },
+    "gaussian-resnet": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 84.56995944292534,
+        "mae_ci95_kcal": [
+          64.47496901436315,
+          106.03339828696468
+        ],
+        "within_20pct": 31.48148148148148
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 107.12879893086301,
+        "mae_ci95_kcal": [
+          83.056646527894,
+          132.26669434961389
+        ],
+        "within_20pct": 29.629629629629626
+      }
+    },
+    "point-resnet": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 74.66259867925348,
+        "mae_ci95_kcal": [
+          55.87565695008319,
+          94.35660956710923
+        ],
+        "within_20pct": 38.88888888888889
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 118.6828380679977,
+        "mae_ci95_kcal": [
+          92.39638171154242,
+          146.515707118202
+        ],
+        "within_20pct": 24.074074074074073
+      }
+    },
+    "swin": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 60.280592644712094,
+        "mae_ci95_kcal": [
+          44.62236532071396,
+          77.64331698243227
+        ],
+        "within_20pct": 50.0
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 156.05703738165508,
+        "mae_ci95_kcal": [
+          126.25369784249087,
+          191.4540326560682
+        ],
+        "within_20pct": 20.37037037037037
+      }
+    },
+    "gaussian-swin": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 62.85002720811631,
+        "mae_ci95_kcal": [
+          47.119108088319216,
+          80.32117454253745
+        ],
+        "within_20pct": 46.2962962962963
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 158.23412832347728,
+        "mae_ci95_kcal": [
+          130.29288168844855,
+          190.28094398086114
+        ],
+        "within_20pct": 12.962962962962962
+      }
+    },
+    "point-swin": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 67.75874318232783,
+        "mae_ci95_kcal": [
+          48.30251045070169,
+          88.61089727917567
+        ],
+        "within_20pct": 44.44444444444444
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 164.8855209422924,
+        "mae_ci95_kcal": [
+          129.72350550720574,
+          205.38310833945718
+        ],
+        "within_20pct": 14.814814814814813
+      }
+    },
+    "mean": {
+      "source": {
+        "n": 54,
+        "calorie_mae_kcal": 162.411132989826,
+        "mae_ci95_kcal": [
+          134.62937210032806,
+          191.3994374863197
+        ],
+        "within_20pct": 16.666666666666664
+      },
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 162.411132989826,
+        "mae_ci95_kcal": [
+          134.62937210032806,
+          191.3994374863197
+        ],
+        "within_20pct": 16.666666666666664
+      }
+    },
+    "luna": {
+      "synthetic": {
+        "n": 54,
+        "calorie_mae_kcal": 117.63930214814816,
+        "mae_ci95_kcal": [
+          79.3022392763889,
+          166.7351129439814
+        ],
+        "within_20pct": 31.48148148148148
+      }
+    }
+  },
+  "luna_minus_selected_dino_paired_error_kcal": {
+    "mean": 15.866331156919127,
+    "ci95": [
+      -28.57160423105017,
+      68.1210536440728
+    ]
+  },
+  "label_status": "Nutrition5k source-food proxies; remaining portions have not been individually verified",
+  "selection_status": "Post hoc quality screening; exploratory comparison, not an untouched benchmark"
+}

@@ -1,0 +1,85 @@
+{
+  "n": 54,
+  "sample_ids": [
+    "scene_006",
+    "scene_013",
+    "scene_016",
+    "scene_023",
+    "scene_027",
+    "scene_036",
+    "scene_053",
+    "scene_054",
+    "scene_056",
+    "scene_057",
+    "scene_058",
+    "scene_062",
+    "scene_068",
+    "scene_085",
+    "scene_086",
+    "scene_089",
+    "scene_096",
+    "scene_103",
+    "scene_109",
+    "scene_115",
+    "scene_116",
+    "scene_124",
+    "scene_127",
+    "scene_131",
+    "scene_139",
+    "scene_146",
+    "scene_151",
+    "scene_164",
+    "scene_165",
+    "scene_168",
+    "scene_173",
+    "scene_175",
+    "scene_179",
+    "scene_183",
+    "scene_185",
+    "scene_188",
+    "scene_191",
+    "scene_192",
+    "scene_193",
+    "scene_199",
+    "scene_216",
+    "scene_218",
+    "scene_219",
+    "scene_223",
+    "scene_227",
+    "scene_234",
+    "scene_236",
+    "scene_241",
+    "scene_256",
+    "scene_262",
+    "scene_280",
+    "scene_284",
+    "scene_294",
+    "scene_317"
+  ],
+  "calorie_mae_kcal": {
+    "untrained_head": 162.3618986578595,
+    "baseline": 101.77295884071181,
+    "source_only": 103.73365024300128,
+    "synthetic": 89.1393671227575
+  },
+  "mae_ci95_kcal": {
+    "untrained_head": [
+      136.09892322543175,
+      189.5184682556979
+    ],
+    "baseline": [
+      82.27159535420192,
+      123.67662257720811
+    ],
+    "source_only": [
+      84.18131753871393,
+      126.38332369074753
+    ],
+    "synthetic": [
+      67.43053483009892,
+      113.97932105682912
+    ]
+  },
+  "screened_report": "docs/results/food-scene-eval-v1/screened-test-54-report.json",
+  "label_status": "Nutrition5k source-food proxies; portions not individually verified"
+}
