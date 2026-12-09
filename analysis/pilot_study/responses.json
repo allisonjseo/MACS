@@ -1,24 +1,897 @@
 [
-{"code":"5no9jv","done":true,"trust":5,"would_use":"maybe","comment":"","answers":[
-{"scene":"scene_110","label":454,"model":520,"random":523,"order":["random","label","model"],"rank":{"label":3,"model":1,"random":2},"ms":24719},
-{"scene":"scene_068","label":295,"model":280,"random":337,"order":["model","label","random"],"rank":{"label":2,"model":3,"random":1},"ms":12021},
-{"scene":"scene_200","label":118,"model":260,"random":1210,"order":["random","label","model"],"rank":{"label":2,"model":1,"random":3},"ms":21031},
-{"scene":"scene_094","label":242,"model":573,"random":1081,"order":["model","random","label"],"rank":{"label":3,"model":2,"random":1},"ms":31634},
-{"scene":"scene_304","label":688,"model":434,"random":149,"order":["label","model","random"],"rank":{"label":3,"model":2,"random":1},"ms":16444},
-{"scene":"scene_205","label":205,"model":208,"random":1282,"order":["random","label","model"],"rank":{"label":1,"model":2,"random":3},"ms":11696},
-{"scene":"scene_111","label":17,"model":174,"random":1380,"order":["label","random","model"],"rank":{"label":1,"model":2,"random":3},"ms":18072},
-{"scene":"scene_239","label":98,"model":275,"random":1306,"order":["label","model","random"],"rank":{"label":2,"model":1,"random":3},"ms":8884},
-{"scene":"scene_174","label":888,"model":1094,"random":1180,"order":["random","model","label"],"rank":{"label":1,"model":2,"random":3},"ms":17325},
-{"scene":"scene_266","label":507,"model":720,"random":1477,"order":["random","label","model"],"rank":{"label":2,"model":1,"random":3},"ms":11625}]},
-{"code":"efs83n","done":true,"trust":6,"would_use":"yes","comment":"","answers":[
-{"scene":"scene_110","label":454,"model":520,"random":731,"order":["label","model","random"],"rank":{"label":1,"model":2,"random":3},"ms":175591},
-{"scene":"scene_219","label":57,"model":216,"random":987,"order":["label","model","random"],"rank":{"label":1,"model":2,"random":3},"ms":6432},
-{"scene":"scene_174","label":888,"model":1094,"random":129,"order":["label","random","model"],"rank":{"label":1,"model":3,"random":2},"ms":10316},
-{"scene":"scene_048","label":353,"model":556,"random":405,"order":["model","random","label"],"rank":{"label":3,"model":2,"random":1},"ms":10673},
-{"scene":"scene_190","label":75,"model":206,"random":784,"order":["label","random","model"],"rank":{"label":2,"model":1,"random":3},"ms":9135},
-{"scene":"scene_025","label":278,"model":606,"random":635,"order":["label","model","random"],"rank":{"label":1,"model":2,"random":3},"ms":6186},
-{"scene":"scene_228","label":35,"model":128,"random":1174,"order":["random","model","label"],"rank":{"label":1,"model":2,"random":3},"ms":120331},
-{"scene":"scene_142","label":436,"model":605,"random":347,"order":["label","model","random"],"rank":{"label":2,"model":3,"random":1},"ms":7096},
-{"scene":"scene_200","label":118,"model":260,"random":893,"order":["random","label","model"],"rank":{"label":1,"model":2,"random":3},"ms":7215},
-{"scene":"scene_239","label":98,"model":275,"random":1451,"order":["model","label","random"],"rank":{"label":1,"model":2,"random":3},"ms":3766}]}
+ {
+  "code": "5no9jv",
+  "done": true,
+  "trust": 5,
+  "would_use": "maybe",
+  "comment": "",
+  "answers": [
+   {
+    "scene": "scene_110",
+    "label": 454,
+    "model": 520,
+    "random": 523,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 24719
+   },
+   {
+    "scene": "scene_068",
+    "label": 295,
+    "model": 280,
+    "random": 337,
+    "order": [
+     "model",
+     "label",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 3,
+     "random": 1
+    },
+    "ms": 12021
+   },
+   {
+    "scene": "scene_200",
+    "label": 118,
+    "model": 260,
+    "random": 1210,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 21031
+   },
+   {
+    "scene": "scene_094",
+    "label": 242,
+    "model": 573,
+    "random": 1081,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 2,
+     "random": 1
+    },
+    "ms": 31634
+   },
+   {
+    "scene": "scene_304",
+    "label": 688,
+    "model": 434,
+    "random": 149,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 2,
+     "random": 1
+    },
+    "ms": 16444
+   },
+   {
+    "scene": "scene_205",
+    "label": 205,
+    "model": 208,
+    "random": 1282,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 11696
+   },
+   {
+    "scene": "scene_111",
+    "label": 17,
+    "model": 174,
+    "random": 1380,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 18072
+   },
+   {
+    "scene": "scene_239",
+    "label": 98,
+    "model": 275,
+    "random": 1306,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 8884
+   },
+   {
+    "scene": "scene_174",
+    "label": 888,
+    "model": 1094,
+    "random": 1180,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 17325
+   },
+   {
+    "scene": "scene_266",
+    "label": 507,
+    "model": 720,
+    "random": 1477,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 11625
+   }
+  ]
+ },
+ {
+  "code": "efs83n",
+  "done": true,
+  "trust": 6,
+  "would_use": "yes",
+  "comment": "",
+  "answers": [
+   {
+    "scene": "scene_110",
+    "label": 454,
+    "model": 520,
+    "random": 731,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 175591
+   },
+   {
+    "scene": "scene_219",
+    "label": 57,
+    "model": 216,
+    "random": 987,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 6432
+   },
+   {
+    "scene": "scene_174",
+    "label": 888,
+    "model": 1094,
+    "random": 129,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 3,
+     "random": 2
+    },
+    "ms": 10316
+   },
+   {
+    "scene": "scene_048",
+    "label": 353,
+    "model": 556,
+    "random": 405,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 2,
+     "random": 1
+    },
+    "ms": 10673
+   },
+   {
+    "scene": "scene_190",
+    "label": 75,
+    "model": 206,
+    "random": 784,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 9135
+   },
+   {
+    "scene": "scene_025",
+    "label": 278,
+    "model": 606,
+    "random": 635,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 6186
+   },
+   {
+    "scene": "scene_228",
+    "label": 35,
+    "model": 128,
+    "random": 1174,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 120331
+   },
+   {
+    "scene": "scene_142",
+    "label": 436,
+    "model": 605,
+    "random": 347,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 3,
+     "random": 1
+    },
+    "ms": 7096
+   },
+   {
+    "scene": "scene_200",
+    "label": 118,
+    "model": 260,
+    "random": 893,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 7215
+   },
+   {
+    "scene": "scene_239",
+    "label": 98,
+    "model": 275,
+    "random": 1451,
+    "order": [
+     "model",
+     "label",
+     "random"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 3766
+   }
+  ]
+ },
+ {
+  "code": "fo2owl",
+  "done": true,
+  "trust": 6,
+  "would_use": "yes",
+  "comment": "Occasionally some were way too high but generally the range is believable and useful especially if it tries to not overrestimate",
+  "answers": [
+   {
+    "scene": "scene_254",
+    "label": 134,
+    "model": 462,
+    "random": 329,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 7589
+   },
+   {
+    "scene": "scene_094",
+    "label": 242,
+    "model": 573,
+    "random": 424,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 7873
+   },
+   {
+    "scene": "scene_048",
+    "label": 353,
+    "model": 556,
+    "random": 728,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 31353
+   },
+   {
+    "scene": "scene_111",
+    "label": 17,
+    "model": 174,
+    "random": 890,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 10327
+   },
+   {
+    "scene": "scene_219",
+    "label": 57,
+    "model": 216,
+    "random": 1293,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 3787
+   },
+   {
+    "scene": "scene_200",
+    "label": 118,
+    "model": 260,
+    "random": 982,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 5821
+   },
+   {
+    "scene": "scene_025",
+    "label": 278,
+    "model": 606,
+    "random": 796,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 2,
+     "random": 1
+    },
+    "ms": 11306
+   },
+   {
+    "scene": "scene_266",
+    "label": 507,
+    "model": 720,
+    "random": 128,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 8039
+   },
+   {
+    "scene": "scene_179",
+    "label": 153,
+    "model": 398,
+    "random": 320,
+    "order": [
+     "model",
+     "label",
+     "random"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 8487
+   },
+   {
+    "scene": "scene_228",
+    "label": 35,
+    "model": 128,
+    "random": 218,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 10667
+   }
+  ]
+ },
+ {
+  "code": "qspz02",
+  "done": true,
+  "trust": 2,
+  "would_use": "maybe",
+  "comment": "",
+  "answers": [
+   {
+    "scene": "scene_068",
+    "label": 295,
+    "model": 280,
+    "random": 572,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 14119
+   },
+   {
+    "scene": "scene_231",
+    "label": 351,
+    "model": 334,
+    "random": 744,
+    "order": [
+     "random",
+     "label",
+     "model"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 6677
+   },
+   {
+    "scene": "scene_239",
+    "label": 98,
+    "model": 275,
+    "random": 489,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 3646
+   },
+   {
+    "scene": "scene_190",
+    "label": 75,
+    "model": 206,
+    "random": 495,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 5581
+   },
+   {
+    "scene": "scene_228",
+    "label": 35,
+    "model": 128,
+    "random": 910,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 3903
+   },
+   {
+    "scene": "scene_111",
+    "label": 17,
+    "model": 174,
+    "random": 90,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 5216
+   },
+   {
+    "scene": "scene_226",
+    "label": 26,
+    "model": 77,
+    "random": 1412,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 3607
+   },
+   {
+    "scene": "scene_219",
+    "label": 57,
+    "model": 216,
+    "random": 814,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 4763
+   },
+   {
+    "scene": "scene_048",
+    "label": 353,
+    "model": 556,
+    "random": 745,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 2,
+     "random": 1
+    },
+    "ms": 14543
+   },
+   {
+    "scene": "scene_110",
+    "label": 454,
+    "model": 520,
+    "random": 1192,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 5725
+   }
+  ]
+ },
+ {
+  "code": "hqhfmc",
+  "done": true,
+  "trust": 1,
+  "would_use": "no",
+  "comment": "which one was the omdel's estimate",
+  "answers": [
+   {
+    "scene": "scene_200",
+    "label": 118,
+    "model": 260,
+    "random": 428,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 19442
+   },
+   {
+    "scene": "scene_304",
+    "label": 688,
+    "model": 434,
+    "random": 1433,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 7281
+   },
+   {
+    "scene": "scene_219",
+    "label": 57,
+    "model": 216,
+    "random": 297,
+    "order": [
+     "label",
+     "model",
+     "random"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 21156
+   },
+   {
+    "scene": "scene_254",
+    "label": 134,
+    "model": 462,
+    "random": 350,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 2,
+     "random": 1
+    },
+    "ms": 8996
+   },
+   {
+    "scene": "scene_025",
+    "label": 278,
+    "model": 606,
+    "random": 955,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 12737
+   },
+   {
+    "scene": "scene_142",
+    "label": 436,
+    "model": 605,
+    "random": 1000,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 6732
+   },
+   {
+    "scene": "scene_266",
+    "label": 507,
+    "model": 720,
+    "random": 1326,
+    "order": [
+     "model",
+     "random",
+     "label"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 7147
+   },
+   {
+    "scene": "scene_239",
+    "label": 98,
+    "model": 275,
+    "random": 894,
+    "order": [
+     "model",
+     "label",
+     "random"
+    ],
+    "rank": {
+     "label": 1,
+     "model": 2,
+     "random": 3
+    },
+    "ms": 3807
+   },
+   {
+    "scene": "scene_205",
+    "label": 205,
+    "model": 208,
+    "random": 1497,
+    "order": [
+     "label",
+     "random",
+     "model"
+    ],
+    "rank": {
+     "label": 2,
+     "model": 1,
+     "random": 3
+    },
+    "ms": 7918
+   },
+   {
+    "scene": "scene_048",
+    "label": 353,
+    "model": 556,
+    "random": 730,
+    "order": [
+     "random",
+     "model",
+     "label"
+    ],
+    "rank": {
+     "label": 3,
+     "model": 1,
+     "random": 2
+    },
+    "ms": 8811
+   }
+  ]
+ }
 ]
