@@ -84,8 +84,8 @@ test photos:
 | DINOv3 + CLIPSeg | 0.902 | 11.2% (8.4 to 14.7%) | 98.9 (90.8 to 107.6) | 55.1 |
 | Training-label Gaussian | 0.886 | 8.9% (6.5 to 12.1%) | 307.0 (292.0 to 321.7) | 159.0 |
 
-CLIPSeg rows use the default (unswept) runs at epochs 5, 8 and 15; the 9 test
-photos with an empty mask fall back to the unmasked image.
+The CLIPSeg rows use the default checkpoints from epochs 5, 8, and 15. The nine
+test photos with an empty mask fall back to the unmasked image.
 
 Paired bootstrap: DINOv3's mean excess is 12.3 kcal below Swin V2 (95% CI 3.8 to
 21.3) and 39.3 kcal below ResNet-152 (28.6 to 50.6); DINOv3 + CLIPSeg is tied with

@@ -98,6 +98,26 @@ standard deviations live in `backend_metadata.gaussian_std`, while
 MAE, coverage, interval width, and runtime. Do not tune prompts or thresholds on
 the official test partition. No accuracy or calibration improvement is assumed.
 
+## Tune the Gaussian heads with Optuna
+
+The [CLIPSeg sweep spec](../configs/sweep-clipseg-gaussian.toml) uses the
+[Optuna pilot protocol](optuna-sweep.md) to tune head learning rate, weight decay,
+hidden width, and dropout on CLIPSeg-masked images. All trials use the same frozen
+CLIPSeg revision, `food` prompt, and 0.05 threshold. The spec fingerprints the
+`exclude43` manifest from the original CLIPSeg reference runs, which has 2,167
+training images and 545 validation images.
+
+```sh
+uv sync --locked --extra vision --extra segmentation --extra sweep
+.venv/bin/python sweep.py plan --spec configs/sweep-clipseg-gaussian.toml \
+  --output runs/optuna-clipseg-plan.json
+.venv/bin/python sweep.py run runs/optuna-clipseg-plan.json resnet \
+  data/nutrition5k-training-clipseg005-exclude43/manifest.json \
+  runs/optuna-clipseg/resnet
+```
+
+Use `swin` and `dino` with their own output directories to run the other studies.
+
 ## Download selected checkpoints
 
 Each archive contains the original `best.pt`, its SHA-256, and the backbone

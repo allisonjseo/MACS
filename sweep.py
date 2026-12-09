@@ -7,6 +7,7 @@ import gc
 import hashlib
 import json
 import math
+import re
 import time
 import tomllib
 from importlib.metadata import version
@@ -28,6 +29,7 @@ SOURCES = (
     "checkpointing.py",
     "vision.py",
     "vision_data.py",
+    "segmentation.py",
     "tracking.py",
     "timing.py",
     "determinism.py",
@@ -54,7 +56,17 @@ def suggest(trial, search):
 
 
 def overrides_for(values):
-    return [f"{key}={json.dumps(value)}" for key, value in values.items()]
+    overrides = []
+    for key, value in values.items():
+        if isinstance(value, dict):
+            fields = ", ".join(
+                f"{json.dumps(name)} = {json.dumps(setting, ensure_ascii=False)}"
+                for name, setting in value.items()
+            )
+            overrides.append(f"{key}={{ {fields} }}")
+        else:
+            overrides.append(f"{key}={json.dumps(value)}")
+    return overrides
 
 
 def make_plan(spec: Path):
@@ -68,10 +80,28 @@ def make_plan(spec: Path):
         != {"head_lr", "weight_decay", "hidden_dim", "dropout"}
     ):
         raise ValueError("Unsupported pilot protocol; update implementation explicitly")
+    clipseg_revision = settings.get("clipseg_revision")
+    if clipseg_revision is not None and (
+        not isinstance(clipseg_revision, str)
+        or not re.fullmatch(r"[0-9a-f]{40}", clipseg_revision)
+    ):
+        raise ValueError(
+            "clipseg_revision must be an immutable 40-character commit SHA"
+        )
+    variant = "clipseg-gaussian" if clipseg_revision is not None else "gaussian"
     studies = {}
     for backbone in settings["backbones"]:
-        reference_path = PROJECT / f"configs/{backbone}-gaussian.toml"
+        reference_path = PROJECT / f"configs/{backbone}-{variant}.toml"
         reference, _ = load_config(reference_path, [])
+        fixed_overrides = settings["overrides"].copy()
+        if clipseg_revision is not None:
+            if reference.segmentation is None:
+                raise ValueError(
+                    f"CLIPSeg reference has no segmentation: {reference_path}"
+                )
+            fixed_overrides["segmentation"] = reference.segmentation.model_copy(
+                update={"revision": clipseg_revision}
+            ).model_dump(mode="json")
         study = optuna.create_study(
             sampler=optuna.samplers.RandomSampler(seed=settings["seed"]),
             direction="minimize",
@@ -82,7 +112,7 @@ def make_plan(spec: Path):
         for _ in range(settings["trials_per_backbone"]):
             trial = study.ask()
             params = suggest(trial, settings["search"])
-            overrides = {**settings["overrides"], **params}
+            overrides = {**fixed_overrides, **params}
             chosen, changes = load_config(reference_path, overrides_for(overrides))
             if not (
                 chosen.freeze_backbone
@@ -359,8 +389,11 @@ def execute_study(plan_file, backbone, manifest, output, resume):
     else:
         output.mkdir(parents=True, exist_ok=True)
     save_json(output / "plan.json", chosen)
+    study_prefix = (
+        "clipseg-gaussian-pilot" if "clipseg_revision" in settings else "gaussian-pilot"
+    )
     study = optuna.create_study(
-        study_name=f"gaussian-pilot-{backbone}",
+        study_name=f"{study_prefix}-{backbone}",
         storage=f"sqlite:///{output.resolve() / 'study.db'}",
         direction="minimize",
         sampler=optuna.samplers.RandomSampler(seed=settings["seed"]),
