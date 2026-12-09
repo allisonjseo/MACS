@@ -1,0 +1,41 @@
+{
+  "participants": 2,
+  "rankings": 20,
+  "primary_model_above_random": 0.7,
+  "primary_ci95": [
+    0.7,
+    0.7
+  ],
+  "model_above_label": 0.4,
+  "model_above_label_ci95": [
+    0.2,
+    0.6
+  ],
+  "label_above_random": 0.7,
+  "model_ranked_first": 0.25,
+  "mean_trust_1to7": 5.5,
+  "would_use": {
+    "yes": 1,
+    "maybe": 1,
+    "no": 0
+  },
+  "median_seconds_per_meal": 11.7,
+  "icc_observed": 0.0,
+  "icc_planning": 0.1,
+  "design_effect": 1.9,
+  "power_plan": {
+    "pilot_estimate": {
+      "p1": 0.7,
+      "independent_rankings": 47,
+      "rankings_after_design_effect": 89,
+      "participants": 9
+    },
+    "minimum_effect": {
+      "p1": 0.6,
+      "independent_rankings": 194,
+      "rankings_after_design_effect": 369,
+      "participants": 37
+    }
+  },
+  "comments": []
+}

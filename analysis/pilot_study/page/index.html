@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meal Estimate Study</title>
+<meta name="claude:search" content="A short study page where a participant looks at ten meal photos and ranks three calorie estimates for each by how much they would trust it for logging, then answers two questions about a calorie app. It is a single calm column with a large photo, three tappable estimate cards and a progress count. Also called a ranking survey or user study form.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;750&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, neutral research form; nothing that nudges a choice
+   IDEA: a paper rating card clipped to a photo
+   PICTURE: the meal photo itself, large, with the three estimate cards under it
+   COLOUR and TYPE: white ground, ink near-black, one green accent from the app; Figtree
+   LAYOUT: one column up to 640px, sticky nothing, stacks naturally on phones */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121412);--ink:light-dark(#1b1d1b,#eceeea);--mute:light-dark(#5e645f,#a6ada7);--line:light-dark(#dfe3df,#2e332f);--card:light-dark(#f6f7f5,#1b1f1c);--acc:light-dark(#3f6b4f,#8cc49f);--accInk:light-dark(#ffffff,#0f1a13)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+main{max-width:640px;margin:0 auto;padding:clamp(20px,4vw,48px) 16px 64px}
+h1{font-size:clamp(28px,5vw,40px);line-height:1.05;margin:0 0 12px;text-wrap:balance;font-weight:750}
+h2{font-size:22px;line-height:1.2;margin:0 0 8px;font-weight:750}
+p{margin:0 0 14px;max-width:62ch}.mute{color:var(--mute);font-size:14px}
+.screen{display:none}.screen.on{display:block}
+button{font:inherit;font-size:16px;min-height:44px;padding:0 20px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+button.primary{background:var(--acc);color:var(--accInk);border-color:var(--acc);font-weight:600}
+button:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,.est:focus-visible,label:focus-within{outline:3px solid var(--acc);outline-offset:2px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.spread{justify-content:space-between}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:6px 0 18px}.bar i{display:block;height:100%;background:var(--acc);transition:width .3s}
+.photo{width:100%;aspect-ratio:4/3;object-fit:contain;background:var(--card);border-radius:14px;border:1px solid var(--line);display:block}
+.ests{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0}
+.est{position:relative;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:14px 10px;text-align:center;cursor:pointer;user-select:none}
+.est .k{font-size:13px;color:var(--mute)}.est .v{font-size:clamp(22px,5vw,30px);font-weight:750;white-space:nowrap}.est .u{font-size:14px;color:var(--mute)}
+.est.ranked{border-color:var(--acc)}
+.est .b{position:absolute;top:-10px;right:-8px;background:var(--acc);color:var(--accInk);border-radius:999px;font-size:13px;font-weight:600;padding:2px 9px;display:none}
+.est.ranked .b{display:block}
+.likert{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:8px 0 4px}
+.likert label,.yn label{display:flex;align-items:center;justify-content:center;min-height:44px;border:1px solid var(--line);border-radius:10px;background:var(--card);cursor:pointer;font-weight:600}
+.likert input,.yn input{position:absolute;opacity:0;pointer-events:none}
+.likert label:has(input:checked),.yn label:has(input:checked){background:var(--acc);color:var(--accInk);border-color:var(--acc)}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-bottom:18px}
+.yn{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:8px 0 18px}
+textarea{width:100%;min-height:90px;font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.shot{width:100%;max-width:360px;border-radius:12px;border:1px solid var(--line);display:block;margin:6px 0 18px}
+.note{border-left:3px solid var(--acc);padding:4px 0 4px 12px;margin:18px 0}
+.err{color:#b3261e;font-size:14px;min-height:20px}
+@media (prefers-reduced-motion:reduce){.bar i{transition:none}}
+@media(max-width:420px){.ests{gap:7px}.est{padding:12px 4px}}
+</style>
+</head>
+<body>
+<main>
+  <section class="screen on" id="s-intro">
+    <h1>Which calorie estimate would you trust?</h1>
+    <p>You'll see 10 photos of meals. Each comes with three calorie estimates. Tap them in order from the one you'd trust most to log in a calorie tracker to the one you'd trust least.</p>
+    <p>There are no right answers and you don't need to know nutrition. Go with your gut. It takes about 5 minutes.</p>
+    <p class="mute">Part of a class project (10-718, Team MACS). Your answers are saved to your claude.ai account so you can pick up where you left off, and are analyzed only in aggregate. You can stop at any time.</p>
+    <div class="row"><button class="primary" id="start" disabled>Loading…</button></div>
+    <p class="err" id="introErr"></p>
+  </section>
+
+  <section class="screen" id="s-meal">
+    <div class="row spread"><strong id="count">Meal 1 of 10</strong><button id="reset">Reset ranking</button></div>
+    <div class="bar"><i id="prog" style="width:0"></i></div>
+    <img class="photo" id="photo" alt="Photo of a meal">
+    <p style="margin-top:14px">Tap the estimates in order of how much you'd trust each for logging this meal.</p>
+    <div class="ests" id="ests"></div>
+    <div class="row spread"><span class="mute" id="hint">Tap your most trusted estimate first.</span><button class="primary" id="next" disabled>Next meal</button></div>
+    <p class="err" id="mealErr"></p>
+  </section>
+
+  <section class="screen" id="s-final">
+    <h2>Two last questions</h2>
+    <p>One of the estimates you saw came from this app, which estimates calories from a single photo and suggests a slightly high number to log so you rarely go over budget.</p>
+    <img class="shot" src="app.png" alt="Screenshot of the Meal Nutrition Assistant app showing a 206 kcal estimate">
+    <p><strong>How much would you trust an app like this to estimate your meals?</strong></p>
+    <div class="likert" id="likert"></div>
+    <div class="ends"><span>Not at all</span><span>Completely</span></div>
+    <p><strong>Would you use it to log meals without a nutrition label?</strong></p>
+    <div class="yn" id="yn"></div>
+    <p><strong>Anything else?</strong> <span class="mute">(optional)</span></p>
+    <textarea id="comment" maxlength="1000" placeholder="What made an estimate feel trustworthy or not?"></textarea>
+    <div class="row" style="margin-top:16px"><button class="primary" id="submit" disabled>Submit</button></div>
+    <p class="err" id="finalErr"></p>
+  </section>
+
+  <section class="screen" id="s-done">
+    <h1>Thank you</h1>
+    <p>Your answers are saved. You can close this page.</p>
+  </section>
+</main>
+<script>
+{
+const MEALS=[{"id":"scene_111","img":"meals/scene_111.jpg","label":17,"model":174},{"id":"scene_226","img":"meals/scene_226.jpg","label":26,"model":77},{"id":"scene_228","img":"meals/scene_228.jpg","label":35,"model":128},{"id":"scene_219","img":"meals/scene_219.jpg","label":57,"model":216},{"id":"scene_190","img":"meals/scene_190.jpg","label":75,"model":206},{"id":"scene_239","img":"meals/scene_239.jpg","label":98,"model":275},{"id":"scene_200","img":"meals/scene_200.jpg","label":118,"model":260},{"id":"scene_254","img":"meals/scene_254.jpg","label":134,"model":462},{"id":"scene_179","img":"meals/scene_179.jpg","label":153,"model":398},{"id":"scene_205","img":"meals/scene_205.jpg","label":205,"model":208},{"id":"scene_094","img":"meals/scene_094.jpg","label":242,"model":573},{"id":"scene_025","img":"meals/scene_025.jpg","label":278,"model":606},{"id":"scene_068","img":"meals/scene_068.jpg","label":295,"model":280},{"id":"scene_231","img":"meals/scene_231.jpg","label":351,"model":334},{"id":"scene_048","img":"meals/scene_048.jpg","label":353,"model":556},{"id":"scene_142","img":"meals/scene_142.jpg","label":436,"model":605},{"id":"scene_110","img":"meals/scene_110.jpg","label":454,"model":520},{"id":"scene_266","img":"meals/scene_266.jpg","label":507,"model":720},{"id":"scene_304","img":"meals/scene_304.jpg","label":688,"model":434},{"id":"scene_174","img":"meals/scene_174.jpg","label":888,"model":1094}];
+const N=10, byId=Object.fromEntries(MEALS.map(m=>[m.id,m]));
+const $=id=>document.getElementById(id);
+const show=id=>{for(const s of document.querySelectorAll('.screen'))s.classList.toggle('on',s.id===id);window.scrollTo(0,0)};
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+let db=null, ref=null, state=null, order=[], picked=[], shownAt=0, saving=false;
+
+function newPlan(){
+  return shuffle(MEALS.map(m=>m.id)).slice(0,N).map(id=>({
+    scene:id, random:Math.round(50+Math.random()*1450), order:shuffle(['label','model','random'])}));
+}
+async function save(){
+  saving=true;
+  try{await ref.set(state)}finally{saving=false}
+}
+function renderMeal(){
+  const i=state.answers.length, p=state.plan[i], m=byId[p.scene];
+  $('count').textContent=`Meal ${i+1} of ${N}`;
+  $('prog').style.width=(i/N*100)+'%';
+  $('photo').src=m.img;
+  const val={label:m.label,model:m.model,random:p.random};
+  order=p.order; picked=[];
+  $('ests').innerHTML=order.map((src,k)=>`<div class="est" role="button" tabindex="0" data-k="${k}"><span class="b"></span><div class="k">Estimate ${'ABC'[k]}</div><div class="v">${Number(val[src]).toLocaleString()}</div><div class="u">kcal</div></div>`).join('');
+  for(const el of $('ests').children){
+    el.addEventListener('click',()=>pick(+el.dataset.k));
+    el.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();pick(+el.dataset.k)}});
+  }
+  updateRanks(); shownAt=Date.now(); $('mealErr').textContent='';
+}
+function pick(k){if(picked.includes(k)||picked.length>=3)return;picked.push(k);if(picked.length===2){picked.push([0,1,2].find(x=>!picked.includes(x)))}updateRanks()}
+function updateRanks(){
+  [...$('ests').children].forEach((el,k)=>{const r=picked.indexOf(k);el.classList.toggle('ranked',r>=0);el.querySelector('.b').textContent=r>=0?['1st','2nd','3rd'][r]:''});
+  $('next').disabled=picked.length<3;
+  $('hint').textContent=picked.length===0?'Tap your most trusted estimate first.':picked.length<3?'Now tap your next most trusted.':'Ranked. You can reset or go on.';
+  $('next').textContent=state&&state.answers.length===N-1?'Finish meals':'Next meal';
+}
+$('reset').addEventListener('click',()=>{picked=[];updateRanks()});
+$('next').addEventListener('click',async()=>{
+  if(picked.length<3||saving)return;
+  const p=state.plan[state.answers.length], m=byId[p.scene];
+  const rank={}; picked.forEach((k,r)=>rank[order[k]]=r+1);
+  const ans={scene:p.scene,label:m.label,model:m.model,random:p.random,order:p.order,rank,ms:Date.now()-shownAt};
+  state.answers.push(ans); $('next').disabled=true;
+  try{await save()}catch(e){state.answers.pop();$('mealErr').textContent='Could not save. Check your connection and try again.';updateRanks();return}
+  state.answers.length>=N?show('s-final'):renderMeal();
+});
+$('likert').innerHTML=[1,2,3,4,5,6,7].map(n=>`<label><input type="radio" name="trust" value="${n}">${n}</label>`).join('');
+$('yn').innerHTML=['Yes','Maybe','No'].map(v=>`<label><input type="radio" name="use" value="${v.toLowerCase()}">${v}</label>`).join('');
+document.addEventListener('change',()=>{$('submit').disabled=!(document.querySelector('[name=trust]:checked')&&document.querySelector('[name=use]:checked'))});
+$('submit').addEventListener('click',async()=>{
+  if(saving)return;
+  state.trust=+document.querySelector('[name=trust]:checked').value;
+  state.would_use=document.querySelector('[name=use]:checked').value;
+  state.comment=$('comment').value.trim().slice(0,1000);
+  state.done=true; state.finished=new Date().toString();
+  $('submit').disabled=true;
+  try{await save();show('s-done')}catch(e){state.done=false;$('finalErr').textContent='Could not save. Try again.';$('submit').disabled=false}
+});
+$('start').addEventListener('click',async()=>{
+  if(!state){state={code:Math.random().toString(36).slice(2,8),started:new Date().toString(),plan:newPlan(),answers:[],done:false};
+    try{await save()}catch(e){state=null;$('introErr').textContent='Could not start. Try again.';return}}
+  state.answers.length>=N?show('s-final'):(show('s-meal'),renderMeal());
+});
+const fail=msg=>{$('start').textContent='Unavailable';$('introErr').textContent=msg};
+const timer=setTimeout(()=>{if(!db)fail('Could not connect. Open this page signed in to claude.ai and reload.')},10000);
+(async()=>{
+  try{
+    const user=window.claude&&await claude.use('user'); db=window.claude&&await claude.use('db');
+    if(!db||!user){clearTimeout(timer);fail('Open this page signed in to claude.ai to take part.');return}
+    const uid=await user.id(); ref=db.doc('responses/'+uid);
+    const snap=await ref.get(); clearTimeout(timer);
+    if(snap.exists){state=JSON.parse(JSON.stringify(snap.data()));if(state.done){show('s-done');return}}
+    $('start').disabled=false; $('start').textContent=state&&state.answers.length?'Continue':'Start';
+  }catch(e){clearTimeout(timer);fail('Could not load the study. Reload to try again.')}
+})();
+}
+</script>
+</body>
+</html>
