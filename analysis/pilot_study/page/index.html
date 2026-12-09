@@ -152,7 +152,7 @@ $('submit').addEventListener('click',async()=>{
 });
 $('start').addEventListener('click',async()=>{
   if(!state){state={code:Math.random().toString(36).slice(2,8),started:new Date().toString(),plan:newPlan(),answers:[],done:false};
-    try{await save()}catch(e){state=null;$('introErr').textContent='Could not start. Try again.';return}}
+    try{await save()}catch(e){state=null;$('introErr').textContent='Could not save your answers. You may only have view access: ask the person who sent you the link to invite you with permission to respond.';return}}
   state.answers.length>=N?show('s-final'):(show('s-meal'),renderMeal());
 });
 const fail=msg=>{$('start').textContent='Unavailable';$('introErr').textContent=msg};
@@ -160,7 +160,7 @@ const timer=setTimeout(()=>{if(!db)fail('Could not connect. Open this page signe
 (async()=>{
   try{
     const user=window.claude&&await claude.use('user'); db=window.claude&&await claude.use('db');
-    if(!db||!user){clearTimeout(timer);fail('Open this page signed in to claude.ai to take part.');return}
+    if(!db||!user){clearTimeout(timer);fail('To take part you need to be signed in to claude.ai and invited to this page with permission to respond. Ask the person who sent you the link to invite your account.');return}
     const uid=await user.id(); ref=db.doc('responses/'+uid);
     const snap=await ref.get(); clearTimeout(timer);
     if(snap.exists){state=JSON.parse(JSON.stringify(snap.data()));if(state.done){show('s-done');return}}
